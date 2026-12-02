@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 22 July 2011
+Testname: 
+
+Tester: Zarggg
+
+1R = Sample01\Sample01_5.wav
+2R = Sample01\Sample01_4.wav
+3R = Sample01\Sample01_1.wav
+4L = Sample01\Sample01_3.wav
+5R = Sample01\Sample01_2.wav
+6R = Sample01\Sample01_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+6R File: Sample01\Sample01_6.wav
+6R Rating: 2.0
+6R Comment: Loss of clarity cymbals was noticible. Sample demonstrates stereotypical "low quality/resolution" distortion overall.
+---------------------------------------
+
+ABX Results:

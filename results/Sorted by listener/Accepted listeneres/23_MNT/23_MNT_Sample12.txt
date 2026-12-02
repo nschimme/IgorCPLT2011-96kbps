@@ -1,0 +1,124 @@
+ABC/HR for Java, Version 0.53a, 16 August 2011
+Testname: 
+
+Tester: /mnt
+
+1L = Sample12\Sample12_6.wav
+2R = Sample12\Sample12_1.wav
+3L = Sample12\Sample12_4.wav
+4L = Sample12\Sample12_5.wav
+5R = Sample12\Sample12_3.wav
+6R = Sample12\Sample12_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: A good sample to test pre-echo /  block usage.
+---------------------------------------
+1L File: Sample12\Sample12_6.wav
+1L Rating: 1.0
+1L Comment: Low anchor
+---------------------------------------
+2R File: Sample12\Sample12_1.wav
+2R Rating: 2.0
+2R Comment: Pre-echo at the start caused the drums to sound soft also the pre-echo is very obvious at the hi-hats.
+---------------------------------------
+3L File: Sample12\Sample12_4.wav
+3L Rating: 3.0
+3L Comment: Pre-echo on hi-hats.
+---------------------------------------
+4L File: Sample12\Sample12_5.wav
+4L Rating: 2.5
+4L Comment: Drums at start sound splashy (pre-echo).
+
+Hi-hats sound terrible.
+
+I won't be suprised if this is Nero AAC.
+---------------------------------------
+5R File: Sample12\Sample12_3.wav
+5R Rating: 4.0
+5R Comment: Hi-hats are smeared.
+---------------------------------------
+
+ABX Results:
+Original vs Sample12\Sample12_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample12\Sample12_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample12\Sample12_2.wav
+    3 out of 8, pval = 0.855
+Original vs Sample12\Sample12_6.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample12\Sample12_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample12\Sample12_5.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample12\Sample12_3.wav
+Playback Range: 02.740 to 06.471
+    7:08:43 PM p 1/1 pval = 0.5
+    7:08:48 PM p 2/2 pval = 0.25
+    7:09:01 PM p 3/3 pval = 0.125
+    7:09:03 PM p 4/4 pval = 0.062
+    7:09:12 PM p 5/5 pval = 0.031
+    7:09:15 PM p 6/6 pval = 0.015
+    7:09:18 PM p 7/7 pval = 0.0070
+    7:09:31 PM p 8/8 pval = 0.0030
+
+Original vs Sample12\Sample12_1.wav
+Playback Range: 02.411 to 04.365
+    7:01:09 PM p 1/1 pval = 0.5
+    7:01:11 PM p 2/2 pval = 0.25
+    7:01:14 PM p 3/3 pval = 0.125
+    7:01:17 PM p 4/4 pval = 0.062
+    7:01:19 PM p 5/5 pval = 0.031
+    7:01:23 PM p 6/6 pval = 0.015
+    7:01:26 PM p 7/7 pval = 0.0070
+    7:01:29 PM p 8/8 pval = 0.0030
+
+Original vs Sample12\Sample12_2.wav
+Playback Range: 06.014 to 09.771
+    7:13:35 PM p 1/1 pval = 0.5
+    7:13:40 PM p 2/2 pval = 0.25
+    7:13:44 PM f 2/3 pval = 0.5
+    7:13:49 PM f 2/4 pval = 0.687
+    7:13:54 PM f 2/5 pval = 0.812
+    7:13:59 PM p 3/6 pval = 0.656
+    7:14:03 PM f 3/7 pval = 0.773
+    7:14:17 PM f 3/8 pval = 0.855
+
+Original vs Sample12\Sample12_6.wav
+Playback Range: 00.000 to 14.441
+    6:59:12 PM p 1/1 pval = 0.5
+    6:59:14 PM p 2/2 pval = 0.25
+    6:59:18 PM p 3/3 pval = 0.125
+    6:59:20 PM p 4/4 pval = 0.062
+    6:59:27 PM p 5/5 pval = 0.031
+    6:59:30 PM p 6/6 pval = 0.015
+    6:59:35 PM p 7/7 pval = 0.0070
+    6:59:38 PM p 8/8 pval = 0.0030
+
+Original vs Sample12\Sample12_4.wav
+Playback Range: 06.903 to 12.512
+    7:03:05 PM p 1/1 pval = 0.5
+    7:03:10 PM p 2/2 pval = 0.25
+    7:03:15 PM p 3/3 pval = 0.125
+    7:03:19 PM p 4/4 pval = 0.062
+    7:03:25 PM p 5/5 pval = 0.031
+    7:03:30 PM p 6/6 pval = 0.015
+    7:03:36 PM p 7/7 pval = 0.0070
+    7:03:52 PM p 8/8 pval = 0.0030
+
+Original vs Sample12\Sample12_5.wav
+Playback Range: 06.903 to 12.512
+    7:04:36 PM p 1/1 pval = 0.5
+    7:04:42 PM p 2/2 pval = 0.25
+    7:04:46 PM p 3/3 pval = 0.125
+    7:05:06 PM p 4/4 pval = 0.062
+    7:05:09 PM p 5/5 pval = 0.031
+    7:05:14 PM p 6/6 pval = 0.015
+    7:05:20 PM p 7/7 pval = 0.0070
+    7:05:26 PM p 8/8 pval = 0.0030
+

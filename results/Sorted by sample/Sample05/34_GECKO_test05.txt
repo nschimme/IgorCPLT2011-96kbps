@@ -1,0 +1,71 @@
+ABC/HR for Java, Version 0.53a, 31 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1R = Sample05\Sample05_5.wav
+2L = Sample05\Sample05_2.wav
+3L = Sample05\Sample05_4.wav
+4L = Sample05\Sample05_6.wav
+5L = Sample05\Sample05_1.wav
+6R = Sample05\Sample05_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: the warble in sample 3 was the first thing I picked up, then the trumpet at 16s becomes all fizzy on all samples. almost seems like a chorus effect. this fizziness occurs at other times as well.
+---------------------------------------
+1R File: Sample05\Sample05_5.wav
+1R Rating: 3.5
+1R Comment: 
+---------------------------------------
+2L File: Sample05\Sample05_2.wav
+2L Rating: 3.5
+2L Comment: 
+---------------------------------------
+3L File: Sample05\Sample05_4.wav
+3L Rating: 3.0
+3L Comment: warble around trumpets e.g. at 3.7s
+---------------------------------------
+4L File: Sample05\Sample05_6.wav
+4L Rating: 1.0
+4L Comment: low anchor
+---------------------------------------
+5L File: Sample05\Sample05_1.wav
+5L Rating: 2.5
+5L Comment: 
+---------------------------------------
+6R File: Sample05\Sample05_3.wav
+6R Rating: 3.5
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample05\Sample05_4.wav
+    20 out of 20, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample05\Sample05_4.wav
+Playback Range: 03.411 to 04.837
+    11:45:48 AM p 1/1 pval = 0.5
+    11:46:08 AM p 2/2 pval = 0.25
+    11:46:23 AM p 3/3 pval = 0.125
+    11:46:30 AM p 4/4 pval = 0.062
+    11:46:35 AM p 5/5 pval = 0.031
+    11:46:40 AM p 6/6 pval = 0.015
+    11:46:50 AM p 7/7 pval = 0.0070
+    11:46:53 AM p 8/8 pval = 0.0030
+    11:46:55 AM p 9/9 pval = 0.0010
+    11:46:57 AM p 10/10 pval < 0.001
+    11:46:59 AM p 11/11 pval < 0.001
+    11:47:01 AM p 12/12 pval < 0.001
+    11:47:03 AM p 13/13 pval < 0.001
+    11:47:05 AM p 14/14 pval < 0.001
+    11:47:07 AM p 15/15 pval < 0.001
+    11:47:11 AM p 16/16 pval < 0.001
+    11:47:15 AM p 17/17 pval < 0.001
+    11:47:19 AM p 18/18 pval < 0.001
+    11:47:21 AM p 19/19 pval < 0.001
+    11:47:23 AM p 20/20 pval < 0.001
+

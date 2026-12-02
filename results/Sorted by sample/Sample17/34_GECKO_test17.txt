@@ -1,0 +1,63 @@
+ABC/HR for Java, Version 0.53a, 06 August 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample17\Sample17_3.wav
+2R = Sample17\Sample17_6.wav
+3R = Sample17\Sample17_2.wav
+4R = Sample17\Sample17_4.wav
+5R = Sample17\Sample17_5.wav
+6R = Sample17\Sample17_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Successfully ABXed 1 vs. 6 12/12. Wouldn't know where to start ABXing 1, 3, 4, and 5, they all sound alike: slight lowpassing noticeable in the percussion and brass instruments.
+---------------------------------------
+1L File: Sample17\Sample17_3.wav
+1L Rating: 3.0
+1L Comment: 
+---------------------------------------
+2R File: Sample17\Sample17_6.wav
+2R Rating: 1.0
+2R Comment: 
+---------------------------------------
+3R File: Sample17\Sample17_2.wav
+3R Rating: 3.0
+3R Comment: 
+---------------------------------------
+4R File: Sample17\Sample17_4.wav
+4R Rating: 3.0
+4R Comment: 
+---------------------------------------
+5R File: Sample17\Sample17_5.wav
+5R Rating: 3.0
+5R Comment: 
+---------------------------------------
+6R File: Sample17\Sample17_1.wav
+6R Rating: 2.5
+6R Comment: Seems to have more pre-echo and than the others. Also sounds more metallic.
+---------------------------------------
+
+ABX Results:
+Sample17\Sample17_3.wav vs Sample17\Sample17_1.wav
+    12 out of 12, pval < 0.001
+
+
+---- Detailed ABX results ----
+Sample17\Sample17_3.wav vs Sample17\Sample17_1.wav
+Playback Range: 00.000 to 04.572
+    1:45:46 PM p 1/1 pval = 0.5
+    1:45:51 PM p 2/2 pval = 0.25
+    1:45:58 PM p 3/3 pval = 0.125
+    1:46:02 PM p 4/4 pval = 0.062
+    1:46:08 PM p 5/5 pval = 0.031
+    1:46:13 PM p 6/6 pval = 0.015
+    1:46:19 PM p 7/7 pval = 0.0070
+    1:46:24 PM p 8/8 pval = 0.0030
+    1:46:39 PM p 9/9 pval = 0.0010
+    1:46:50 PM p 10/10 pval < 0.001
+    1:47:00 PM p 11/11 pval < 0.001
+    1:47:17 PM p 12/12 pval < 0.001
+

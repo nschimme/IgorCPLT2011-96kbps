@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 19 July 2011
+Testname: 
+
+Tester: IgorC
+
+1L = ..\ABC-HR_bin\Sample03\Sample03_5.wav
+2R = ..\ABC-HR_bin\Sample03\Sample03_3.wav
+3L = ..\ABC-HR_bin\Sample03\Sample03_6.wav
+4R = ..\ABC-HR_bin\Sample03\Sample03_2.wav
+5L = ..\ABC-HR_bin\Sample03\Sample03_4.wav
+6R = ..\ABC-HR_bin\Sample03\Sample03_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: ..\ABC-HR_bin\Sample03\Sample03_5.wav
+1L Rating: 3.9
+1L Comment: 
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample03\Sample03_3.wav
+2R Rating: 4.1
+2R Comment: 
+---------------------------------------
+3L File: ..\ABC-HR_bin\Sample03\Sample03_6.wav
+3L Rating: 1.0
+3L Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample03\Sample03_2.wav
+4R Rating: 4.2
+4R Comment: 
+---------------------------------------
+5L File: ..\ABC-HR_bin\Sample03\Sample03_4.wav
+5L Rating: 4.0
+5L Comment: 
+---------------------------------------
+6R File: ..\ABC-HR_bin\Sample03\Sample03_1.wav
+6R Rating: 4.0
+6R Comment: 
+---------------------------------------
+
+ABX Results:

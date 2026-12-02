@@ -1,0 +1,56 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample05\Sample05_2.wav
+2L = Sample05\Sample05_4.wav
+3R = Sample05\Sample05_6.wav
+4L = Sample05\Sample05_5.wav
+5L = Sample05\Sample05_3.wav
+6L = Sample05\Sample05_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample05\Sample05_2.wav
+1L Rating: 4.5
+1L Comment: 
+---------------------------------------
+2L File: Sample05\Sample05_4.wav
+2L Rating: 4.5
+2L Comment: 
+---------------------------------------
+3R File: Sample05\Sample05_6.wav
+3R Rating: 1.0
+3R Comment: 
+---------------------------------------
+4L File: Sample05\Sample05_5.wav
+4L Rating: 4.6
+4L Comment: bells 21 sec flattened slightly ? lowpass
+---------------------------------------
+5L File: Sample05\Sample05_3.wav
+5L Rating: 4.5
+5L Comment: 
+---------------------------------------
+6L File: Sample05\Sample05_1.wav
+6L Rating: 4.1
+6L Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample05\Sample05_3.wav
+    2 out of 5, pval = 0.812
+
+
+---- Detailed ABX results ----
+Original vs Sample05\Sample05_3.wav
+Playback Range: 20.169 to 21.948
+    12:35:13 PM f 0/1 pval = 1.0
+    12:35:43 PM p 1/2 pval = 0.75
+    12:35:55 PM f 1/3 pval = 0.875
+    12:36:08 PM p 2/4 pval = 0.687
+    12:36:42 PM f 2/5 pval = 0.812
+

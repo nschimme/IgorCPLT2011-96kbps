@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 31 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample10\Sample10_4.wav
+2R = Sample10\Sample10_6.wav
+3R = Sample10\Sample10_5.wav
+4L = Sample10\Sample10_1.wav
+5L = Sample10\Sample10_2.wav
+6L = Sample10\Sample10_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Main focus: crash cymbals again. This sample is interesting as it has different crash cymbals spread across the stereo space. But basically each hit tells the same story. Couldn't find anything wrong with the rest of the percussion, voice or synth bass.
+---------------------------------------
+1L File: Sample10\Sample10_4.wav
+1L Rating: 3.0
+1L Comment: lowpassing, smearing. less warble than 3 and 4.
+---------------------------------------
+2R File: Sample10\Sample10_6.wav
+2R Rating: 1.0
+2R Comment: low anchor
+---------------------------------------
+3R File: Sample10\Sample10_5.wav
+3R Rating: 2.5
+3R Comment: lowpassing, smearing and significant warble of crash cymbals
+---------------------------------------
+4L File: Sample10\Sample10_1.wav
+4L Rating: 2.0
+4L Comment: lowpassing (strongest of the bunch), smearing and significant warble of crash cymbals
+---------------------------------------
+5L File: Sample10\Sample10_2.wav
+5L Rating: 3.0
+5L Comment: lowpassing, smearing. less warble than 3 and 4.
+---------------------------------------
+6L File: Sample10\Sample10_3.wav
+6L Rating: 3.0
+6L Comment: lowpassing, smearing. less warble than 3 and 4.
+---------------------------------------
+
+ABX Results:

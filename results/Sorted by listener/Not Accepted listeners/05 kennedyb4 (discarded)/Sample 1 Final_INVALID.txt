@@ -1,0 +1,69 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1R = Sample01\Sample01_6.wav
+2L = Sample01\Sample01_3.wav
+3R = Sample01\Sample01_2.wav
+4L = Sample01\Sample01_5.wav
+5R = Sample01\Sample01_4.wav
+6R = Sample01\Sample01_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Difficult to even detect lowpass. Was just at Rockfest in Cadott Wisconsin and ears still ringing a bit :)
+
+Testing at 128 would be very difficult
+---------------------------------------
+1R File: Sample01\Sample01_6.wav
+1R Rating: 1.5
+1R Comment: obvious artifacts
+---------------------------------------
+2L File: Sample01\Sample01_3.wav
+2L Rating: 4.8
+2L Comment: 
+---------------------------------------
+3L File: Sample01\Sample01.wav
+3L Rating: 4.6
+3L Comment: 
+---------------------------------------
+4L File: Sample01\Sample01_5.wav
+4L Rating: 3.9
+4L Comment: 
+---------------------------------------
+5R File: Sample01\Sample01_4.wav
+5R Rating: 3.8
+5R Comment: warbling sound on piano in first 10 seconds?
+---------------------------------------
+6R File: Sample01\Sample01_1.wav
+6R Rating: 4.2
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_6.wav
+    5 out of 5, pval = 0.031
+Original vs Sample01\Sample01_3.wav
+    3 out of 5, pval = 0.5
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_6.wav
+Playback Range: 00.000 to 28.976
+    8:58:25 AM p 1/1 pval = 0.5
+    8:58:56 AM p 2/2 pval = 0.25
+    8:59:15 AM p 3/3 pval = 0.125
+    9:00:02 AM p 4/4 pval = 0.062
+    9:00:23 AM p 5/5 pval = 0.031
+
+Original vs Sample01\Sample01_3.wav
+Playback Range: 00.000 to 28.976
+    9:17:48 AM p 1/1 pval = 0.5
+Playback Range: 15.311 to 22.744
+    9:18:54 AM p 2/2 pval = 0.25
+    9:19:38 AM f 2/3 pval = 0.5
+    9:19:55 AM p 3/4 pval = 0.312
+    9:20:05 AM f 3/5 pval = 0.5
+

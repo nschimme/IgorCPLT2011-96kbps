@@ -1,0 +1,35 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: 
+
+1L = Sample04\Sample04_1.wav
+2R = Sample04\Sample04_3.wav
+3L = Sample04\Sample04_6.wav
+4L = Sample04\Sample04_2.wav
+5L = Sample04\Sample04_5.wav
+6R = Sample04\Sample04_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample04\Sample04_1.wav
+1L Rating: 4.5
+1L Comment: hihats shifted in frequency
+---------------------------------------
+2R File: Sample04\Sample04_3.wav
+2R Rating: 4.8
+2R Comment: barely noticable hihat dulling
+---------------------------------------
+3L File: Sample04\Sample04_6.wav
+3L Rating: 1.5
+3L Comment: horrific
+---------------------------------------
+4L File: Sample04\Sample04_2.wav
+4L Rating: 4.4
+4L Comment: hihats dull
+---------------------------------------
+
+ABX Results:

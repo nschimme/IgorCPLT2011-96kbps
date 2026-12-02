@@ -1,0 +1,45 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample07\Sample07_6.wav
+2R = Sample07\Sample07_5.wav
+3L = Sample07\Sample07_2.wav
+4R = Sample07\Sample07_4.wav
+5R = Sample07\Sample07_1.wav
+6R = Sample07\Sample07_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: focused on high hat alot.
+
+slight smearing on some samples but very difficult except sample 1 and at times 5.
+---------------------------------------
+1L File: Sample07\Sample07_6.wav
+1L Rating: 2.0
+1L Comment: 
+---------------------------------------
+2R File: Sample07\Sample07_5.wav
+2R Rating: 4.3
+2R Comment: 
+---------------------------------------
+3L File: Sample07\Sample07_2.wav
+3L Rating: 4.6
+3L Comment: 
+---------------------------------------
+4R File: Sample07\Sample07_4.wav
+4R Rating: 4.2
+4R Comment: 
+---------------------------------------
+5R File: Sample07\Sample07_1.wav
+5R Rating: 3.7
+5R Comment: 
+---------------------------------------
+6R File: Sample07\Sample07_3.wav
+6R Rating: 4.7
+6R Comment: 
+---------------------------------------
+
+ABX Results:

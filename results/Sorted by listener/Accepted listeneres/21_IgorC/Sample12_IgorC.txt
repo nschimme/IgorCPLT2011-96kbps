@@ -1,0 +1,84 @@
+ABC/HR for Java, Version 0.53a, 24 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample12\Sample12_5.wav
+2R = ..\ABC-HR_bin\Sample12\Sample12_4.wav
+3L = ..\ABC-HR_bin\Sample12\Sample12_1.wav
+4L = ..\ABC-HR_bin\Sample12\Sample12_3.wav
+5R = ..\ABC-HR_bin\Sample12\Sample12_6.wav
+6R = ..\ABC-HR_bin\Sample12\Sample12_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Sample 6º isn't transparent but I don't want to risk by  guessing anything. So it's 5.0. Anyway it has good quality. The most part of other samples presented clearly inferior quality comparing to Sample 6º
+
+Though I managed to ABX it easily in training mode.
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample12\Sample12_5.wav
+1R Rating: 3.0
+1R Comment: The intro wasn't bad but then artifacts appeared on plates.
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample12\Sample12_4.wav
+2R Rating: 3.7
+2R Comment: 
+---------------------------------------
+3L File: ..\ABC-HR_bin\Sample12\Sample12_1.wav
+3L Rating: 2.8
+3L Comment: Warbling + echo.
+---------------------------------------
+4L File: ..\ABC-HR_bin\Sample12\Sample12_3.wav
+4L Rating: 3.7
+4L Comment: some dusty noise
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample12\Sample12_6.wav
+5R Rating: 1.0
+5R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample12\Sample12_3.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample12\Sample12_2.wav
+    4 out of 5, pval = 0.187
+Original vs ..\ABC-HR_bin\Sample12\Sample12_1.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample12\Sample12_4.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample12\Sample12_3.wav
+Playback Range: 04.986 to 08.051
+    5:29:57 AM p 1/1 pval = 0.5
+    5:30:01 AM p 2/2 pval = 0.25
+    5:30:04 AM p 3/3 pval = 0.125
+    5:30:07 AM p 4/4 pval = 0.062
+    5:30:10 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample12\Sample12_2.wav
+Playback Range: 04.986 to 13.045
+    5:33:27 AM p 1/1 pval = 0.5
+    5:33:31 AM f 1/2 pval = 0.75
+    5:33:36 AM p 2/3 pval = 0.5
+    5:33:40 AM p 3/4 pval = 0.312
+    5:33:43 AM p 4/5 pval = 0.187
+
+Original vs ..\ABC-HR_bin\Sample12\Sample12_1.wav
+Playback Range: 04.986 to 08.051
+    5:28:54 AM p 1/1 pval = 0.5
+    5:28:57 AM p 2/2 pval = 0.25
+    5:29:00 AM p 3/3 pval = 0.125
+    5:29:04 AM p 4/4 pval = 0.062
+    5:29:07 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample12\Sample12_4.wav
+Playback Range: 06.044 to 09.238
+    5:26:30 AM p 1/1 pval = 0.5
+    5:26:34 AM p 2/2 pval = 0.25
+    5:26:38 AM p 3/3 pval = 0.125
+    5:26:41 AM p 4/4 pval = 0.062
+    5:26:44 AM p 5/5 pval = 0.031
+

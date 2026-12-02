@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 13 August 2011
+Testname: 
+
+Tester: Matthias
+
+1R = Sample17\Sample17_1.wav
+2R = Sample17\Sample17_4.wav
+3L = Sample17\Sample17_3.wav
+4R = Sample17\Sample17_5.wav
+5L = Sample17\Sample17_6.wav
+6R = Sample17\Sample17_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+5L File: Sample17\Sample17_6.wav
+5L Rating: 2.0
+5L Comment: pre echo in the rythm instruments
+---------------------------------------
+
+ABX Results:

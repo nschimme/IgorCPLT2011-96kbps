@@ -1,0 +1,98 @@
+ABC/HR for Java, Version 0.53a, 21 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1R = Sample16\Sample16_3.wav
+2R = Sample16\Sample16_6.wav
+3R = Sample16\Sample16_1.wav
+4L = Sample16\Sample16_4.wav
+5L = Sample16\Sample16_5.wav
+6R = Sample16\Sample16_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 1 hour spent
+
+frustrating. time for a break
+---------------------------------------
+1R File: Sample16\Sample16_3.wav
+1R Rating: 4.4
+1R Comment: abx 5/5
+---------------------------------------
+2R File: Sample16\Sample16_6.wav
+2R Rating: 2.8
+2R Comment: 
+---------------------------------------
+3R File: Sample16\Sample16_1.wav
+3R Rating: 4.5
+3R Comment: abx5/6 in practise mode. can't go back to testing mode
+---------------------------------------
+4R File: Sample16\Sample16.wav
+4R Rating: 4.6
+4R Comment: 
+---------------------------------------
+5L File: Sample16\Sample16_5.wav
+5L Rating: 4.6
+5L Comment: 
+---------------------------------------
+6L File: Sample16\Sample16.wav
+6L Rating: 4.4
+6L Comment: abx 4/5 ?subtle graininess in piano decay
+---------------------------------------
+
+ABX Results:
+Original vs Sample16\Sample16_3.wav
+    5 out of 5, pval = 0.031
+Original vs Sample16\Sample16_2.wav
+    4 out of 5, pval = 0.187
+Original vs Sample16\Sample16_5.wav
+    2 out of 5, pval = 0.812
+Original vs Sample16\Sample16_4.wav
+    2 out of 5, pval = 0.812
+Original vs Sample16\Sample16_1.wav
+    3 out of 5, pval = 0.5
+
+
+---- Detailed ABX results ----
+Original vs Sample16\Sample16_3.wav
+Playback Range: 23.453 to 26.980
+    8:09:19 PM p 1/1 pval = 0.5
+    8:09:46 PM p 2/2 pval = 0.25
+    8:10:07 PM p 3/3 pval = 0.125
+    8:10:17 PM p 4/4 pval = 0.062
+    8:10:25 PM p 5/5 pval = 0.031
+
+Original vs Sample16\Sample16_2.wav
+Playback Range: 23.920 to 26.597
+    8:54:58 PM p 1/1 pval = 0.5
+    8:55:05 PM p 2/2 pval = 0.25
+    8:55:19 PM p 3/3 pval = 0.125
+    8:55:24 PM p 4/4 pval = 0.062
+    8:55:36 PM f 4/5 pval = 0.187
+
+Original vs Sample16\Sample16_5.wav
+Playback Range: 15.465 to 20.521
+    9:07:47 PM p 1/1 pval = 0.5
+    9:08:12 PM f 1/2 pval = 0.75
+    9:08:18 PM p 2/3 pval = 0.5
+    9:08:26 PM f 2/4 pval = 0.687
+    9:08:33 PM f 2/5 pval = 0.812
+
+Original vs Sample16\Sample16_4.wav
+Playback Range: 00.000 to 02.974
+    8:32:55 PM f 0/1 pval = 1.0
+    8:33:22 PM f 0/2 pval = 1.0
+    8:33:35 PM p 1/3 pval = 0.875
+    8:33:40 PM p 2/4 pval = 0.687
+    8:33:48 PM f 2/5 pval = 0.812
+
+Original vs Sample16\Sample16_1.wav
+Playback Range: 23.453 to 26.980
+    8:13:07 PM p 1/1 pval = 0.5
+    8:13:30 PM f 1/2 pval = 0.75
+    8:13:40 PM p 2/3 pval = 0.5
+    8:13:45 PM f 2/4 pval = 0.687
+    8:14:17 PM p 3/5 pval = 0.5
+

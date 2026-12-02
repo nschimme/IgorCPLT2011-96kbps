@@ -1,0 +1,57 @@
+ABC/HR for Java, Version 0.53a, 24 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample20\Sample20_2.wav
+2R = Sample20\Sample20_1.wav
+3L = Sample20\Sample20_4.wav
+4R = Sample20\Sample20_3.wav
+5L = Sample20\Sample20_6.wav
+6R = Sample20\Sample20_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample20\Sample20_2.wav
+1L Rating: 4.5
+1L Comment: Nearly imperceptible. Slight cutoff maybe? Listening to 19:30-21:40.
+---------------------------------------
+2R File: Sample20\Sample20_1.wav
+2R Rating: 2.7
+2R Comment: 
+---------------------------------------
+3L File: Sample20\Sample20_4.wav
+3L Rating: 2.7
+3L Comment: 
+---------------------------------------
+4R File: Sample20\Sample20_3.wav
+4R Rating: 3.5
+4R Comment: 
+---------------------------------------
+5L File: Sample20\Sample20_6.wav
+5L Rating: 1.0
+5L Comment: 
+---------------------------------------
+6R File: Sample20\Sample20_5.wav
+6R Rating: 3.5
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample20\Sample20_2.wav
+    6 out of 6, pval = 0.015
+
+
+---- Detailed ABX results ----
+Original vs Sample20\Sample20_2.wav
+Playback Range: 19.300 to 21.439
+    11:47:38 AM p 1/1 pval = 0.5
+    11:47:47 AM p 2/2 pval = 0.25
+    11:47:56 AM p 3/3 pval = 0.125
+    11:48:18 AM p 4/4 pval = 0.062
+    11:48:59 AM p 5/5 pval = 0.031
+    11:49:16 AM p 6/6 pval = 0.015
+

@@ -1,0 +1,56 @@
+ABC/HR for Java, Version 0.53a, 19 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample02\Sample02_3.wav
+2R = ..\ABC-HR_bin\Sample02\Sample02_4.wav
+3R = ..\ABC-HR_bin\Sample02\Sample02_1.wav
+4R = ..\ABC-HR_bin\Sample02\Sample02_6.wav
+5R = ..\ABC-HR_bin\Sample02\Sample02_2.wav
+6R = ..\ABC-HR_bin\Sample02\Sample02_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample02\Sample02_3.wav
+1R Rating: 3.5
+1R Comment: some background smearing but castanets are preserved quite good
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample02\Sample02_4.wav
+2R Rating: 4.8
+2R Comment: this encoder handles this sample very good.
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample02\Sample02_1.wav
+3R Rating: 3.0
+3R Comment: sharp artifacts.
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample02\Sample02_6.wav
+4R Rating: 1.0
+4R Comment: 
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample02\Sample02_2.wav
+5R Rating: 4.2
+5R Comment: artifacts on guitar intro
+---------------------------------------
+6R File: ..\ABC-HR_bin\Sample02\Sample02_5.wav
+6R Rating: 2.3
+6R Comment: strong pre-echo
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample02\Sample02_4.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample02\Sample02_4.wav
+Playback Range: 00.526 to 03.643
+    9:42:31 PM p 1/1 pval = 0.5
+    9:42:44 PM p 2/2 pval = 0.25
+    9:42:56 PM p 3/3 pval = 0.125
+    9:43:02 PM p 4/4 pval = 0.062
+    9:43:05 PM p 5/5 pval = 0.031
+

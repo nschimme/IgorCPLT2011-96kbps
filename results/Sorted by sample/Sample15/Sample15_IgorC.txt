@@ -1,0 +1,88 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample15\Sample15_1.wav
+2L = ..\ABC-HR_bin\Sample15\Sample15_3.wav
+3L = ..\ABC-HR_bin\Sample15\Sample15_6.wav
+4R = ..\ABC-HR_bin\Sample15\Sample15_4.wav
+5L = ..\ABC-HR_bin\Sample15\Sample15_2.wav
+6L = ..\ABC-HR_bin\Sample15\Sample15_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample15\Sample15_1.wav
+1R Rating: 3.0
+1R Comment: Far to be trasnparent but at least hadn't that strong overall smearing like 6º
+---------------------------------------
+2L File: ..\ABC-HR_bin\Sample15\Sample15_3.wav
+2L Rating: 4.9
+2L Comment: A bit Lossy stereo (?) but overall is very good.
+---------------------------------------
+3L File: ..\ABC-HR_bin\Sample15\Sample15_6.wav
+3L Rating: 1.0
+3L Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample15\Sample15_4.wav
+4R Rating: 4.2
+4R Comment: Lossy stereo (some common swing noise in both channels) but still acceptable on average.
+---------------------------------------
+5L File: ..\ABC-HR_bin\Sample15\Sample15_2.wav
+5L Rating: 4.7
+5L Comment: Some intermitent stereo variations.
+---------------------------------------
+6L File: ..\ABC-HR_bin\Sample15\Sample15_5.wav
+6L Rating: 2.5
+6L Comment: flanging + global smearing. Plates are wavy. Overall every instrument sounds bad.
+
+ it's similar to 1º but worse and with a bit different issues.
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample15\Sample15_5.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample15\Sample15_2.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample15\Sample15_3.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample15\Sample15_4.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample15\Sample15_5.wav
+Playback Range: 00.000 to 18.133
+    8:55:43 PM p 1/1 pval = 0.5
+    8:55:48 PM p 2/2 pval = 0.25
+    8:55:51 PM p 3/3 pval = 0.125
+    8:55:54 PM p 4/4 pval = 0.062
+    8:55:58 PM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample15\Sample15_2.wav
+Playback Range: 00.000 to 18.133
+    8:51:23 PM p 1/1 pval = 0.5
+    8:51:28 PM p 2/2 pval = 0.25
+    8:52:07 PM p 3/3 pval = 0.125
+    8:52:11 PM p 4/4 pval = 0.062
+    8:52:49 PM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample15\Sample15_3.wav
+Playback Range: 00.000 to 18.133
+    9:03:42 PM p 1/1 pval = 0.5
+    9:03:46 PM p 2/2 pval = 0.25
+    9:04:01 PM p 3/3 pval = 0.125
+    9:04:05 PM p 4/4 pval = 0.062
+    9:04:10 PM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample15\Sample15_4.wav
+Playback Range: 00.000 to 18.133
+    8:46:27 PM p 1/1 pval = 0.5
+    8:46:32 PM p 2/2 pval = 0.25
+    8:46:36 PM p 3/3 pval = 0.125
+    8:46:41 PM p 4/4 pval = 0.062
+    8:46:47 PM p 5/5 pval = 0.031
+

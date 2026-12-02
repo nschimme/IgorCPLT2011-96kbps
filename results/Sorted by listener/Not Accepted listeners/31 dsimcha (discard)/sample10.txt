@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 28 July 2011
+Testname: 
+
+Tester: dsimcha
+
+1L = Sample10\Sample10_2.wav
+2R = Sample10\Sample10_4.wav
+3R = Sample10\Sample10_3.wav
+4R = Sample10\Sample10_1.wav
+5R = Sample10\Sample10_6.wav
+6R = Sample10\Sample10_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample10\Sample10_2.wav
+1L Rating: 3.0
+1L Comment: Lacking high frequency content.
+---------------------------------------
+2R File: Sample10\Sample10_4.wav
+2R Rating: 4.2
+2R Comment: Mild lack of sharpness in percussion.
+---------------------------------------
+3R File: Sample10\Sample10_3.wav
+3R Rating: 4.2
+3R Comment: Almost the same as sample 2:  Slight lack of sharpness in percussion.
+---------------------------------------
+4R File: Sample10\Sample10_1.wav
+4R Rating: 3.5
+4R Comment: More severe problems with percussion sharpness.
+---------------------------------------
+5R File: Sample10\Sample10_6.wav
+5R Rating: 1.0
+5R Comment: Very severe warbling.  Unlistenable.
+---------------------------------------
+6R File: Sample10\Sample10_5.wav
+6R Rating: 3.8
+6R Comment: Loss of sharpness in percussion.
+---------------------------------------
+
+ABX Results:

@@ -1,0 +1,56 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample05\Sample05_3.wav
+2L = ..\ABC-HR_bin\Sample05\Sample05_1.wav
+3R = ..\ABC-HR_bin\Sample05\Sample05_2.wav
+4R = ..\ABC-HR_bin\Sample05\Sample05_4.wav
+5R = ..\ABC-HR_bin\Sample05\Sample05_6.wav
+6R = ..\ABC-HR_bin\Sample05\Sample05_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample05\Sample05_3.wav
+1R Rating: 4.3
+1R Comment: 
+---------------------------------------
+2L File: ..\ABC-HR_bin\Sample05\Sample05_1.wav
+2L Rating: 3.7
+2L Comment: hess
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample05\Sample05_2.wav
+3R Rating: 4.2
+3R Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample05\Sample05_4.wav
+4R Rating: 2.8
+4R Comment: quite strong hess
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample05\Sample05_6.wav
+5R Rating: 1.0
+5R Comment: 
+---------------------------------------
+6R File: ..\ABC-HR_bin\Sample05\Sample05_5.wav
+6R Rating: 3.9
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample05\Sample05_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample05\Sample05_3.wav
+Playback Range: 00.000 to 04.677
+    12:09:40 AM p 1/1 pval = 0.5
+    12:09:45 AM p 2/2 pval = 0.25
+    12:09:50 AM p 3/3 pval = 0.125
+    12:09:56 AM p 4/4 pval = 0.062
+    12:09:59 AM p 5/5 pval = 0.031
+

@@ -1,0 +1,131 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: /mnt
+
+1L = Sample07\Sample07_3.wav
+2R = Sample07\Sample07_1.wav
+3L = Sample07\Sample07_6.wav
+4R = Sample07\Sample07_4.wav
+5L = Sample07\Sample07_2.wav
+6L = Sample07\Sample07_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample07\Sample07_3.wav
+1L Rating: 3.5
+1L Comment: 
+---------------------------------------
+2R File: Sample07\Sample07_1.wav
+2R Rating: 2.5
+2R Comment: 
+---------------------------------------
+3L File: Sample07\Sample07_6.wav
+3L Rating: 1.0
+3L Comment: Low anchor.
+---------------------------------------
+4R File: Sample07\Sample07_4.wav
+4R Rating: 3.0
+4R Comment: 
+---------------------------------------
+5L File: Sample07\Sample07_2.wav
+5L Rating: 2.5
+5L Comment: Obvious warbling at 0:07 - 0:08.
+---------------------------------------
+6L File: Sample07\Sample07_5.wav
+6L Rating: 2.0
+6L Comment: Warbling throughout the whole sample.
+---------------------------------------
+
+ABX Results:
+Original vs Sample07\Sample07_2.wav
+    11 out of 11, pval < 0.001
+Original vs Sample07\Sample07_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample07\Sample07_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample07\Sample07_6.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample07\Sample07_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample07\Sample07_5.wav
+    11 out of 11, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample07\Sample07_2.wav
+Playback Range: 07.672 to 10.894
+    8:58:03 AM p 1/1 pval = 0.5
+    8:58:07 AM p 2/2 pval = 0.25
+Playback Range: 05.175 to 14.223
+    8:59:17 AM p 3/3 pval = 0.125
+    8:59:24 AM p 4/4 pval = 0.062
+    8:59:28 AM p 5/5 pval = 0.031
+    8:59:31 AM p 6/6 pval = 0.015
+    8:59:36 AM p 7/7 pval = 0.0070
+    8:59:42 AM p 8/8 pval = 0.0030
+    8:59:45 AM p 9/9 pval = 0.0010
+    8:59:48 AM p 10/10 pval < 0.001
+    8:59:51 AM p 11/11 pval < 0.001
+
+Original vs Sample07\Sample07_4.wav
+Playback Range: 07.672 to 10.894
+    8:56:05 AM p 1/1 pval = 0.5
+    8:56:12 AM p 2/2 pval = 0.25
+    8:56:16 AM p 3/3 pval = 0.125
+    8:56:19 AM p 4/4 pval = 0.062
+    8:56:23 AM p 5/5 pval = 0.031
+    8:56:27 AM p 6/6 pval = 0.015
+    8:56:33 AM p 7/7 pval = 0.0070
+    8:56:36 AM p 8/8 pval = 0.0030
+
+Original vs Sample07\Sample07_1.wav
+Playback Range: 01.737 to 09.989
+    8:53:26 AM p 1/1 pval = 0.5
+    8:53:32 AM p 2/2 pval = 0.25
+    8:53:38 AM p 3/3 pval = 0.125
+    8:53:46 AM p 4/4 pval = 0.062
+    8:53:55 AM p 5/5 pval = 0.031
+    8:54:11 AM p 6/6 pval = 0.015
+    8:54:13 AM p 7/7 pval = 0.0070
+    8:54:16 AM p 8/8 pval = 0.0030
+
+Original vs Sample07\Sample07_6.wav
+Playback Range: 01.737 to 09.989
+    8:54:26 AM p 1/1 pval = 0.5
+    8:54:30 AM p 2/2 pval = 0.25
+    8:54:32 AM p 3/3 pval = 0.125
+    8:54:35 AM p 4/4 pval = 0.062
+    8:54:37 AM p 5/5 pval = 0.031
+    8:54:39 AM p 6/6 pval = 0.015
+    8:54:44 AM p 7/7 pval = 0.0070
+    8:54:48 AM p 8/8 pval = 0.0030
+
+Original vs Sample07\Sample07_3.wav
+Playback Range: 01.737 to 09.989
+    8:51:45 AM p 1/1 pval = 0.5
+    8:51:51 AM p 2/2 pval = 0.25
+    8:51:59 AM p 3/3 pval = 0.125
+    8:52:08 AM p 4/4 pval = 0.062
+    8:52:16 AM p 5/5 pval = 0.031
+    8:52:25 AM p 6/6 pval = 0.015
+    8:52:33 AM p 7/7 pval = 0.0070
+    8:52:41 AM p 8/8 pval = 0.0030
+
+Original vs Sample07\Sample07_5.wav
+Playback Range: 00.000 to 14.223
+    9:01:55 AM p 1/1 pval = 0.5
+    9:02:02 AM p 2/2 pval = 0.25
+    9:02:17 AM p 3/3 pval = 0.125
+    9:02:22 AM p 4/4 pval = 0.062
+    9:02:28 AM p 5/5 pval = 0.031
+    9:02:39 AM p 6/6 pval = 0.015
+    9:02:42 AM p 7/7 pval = 0.0070
+    9:02:52 AM p 8/8 pval = 0.0030
+    9:02:56 AM p 9/9 pval = 0.0010
+    9:03:05 AM p 10/10 pval < 0.001
+    9:03:11 AM p 11/11 pval < 0.001
+

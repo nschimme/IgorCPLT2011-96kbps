@@ -1,0 +1,27 @@
+ABC/HR for Java, Version 0.53a, 27 July 2011
+Testname: 
+
+Tester: dsimcha
+
+1L = Sample05\Sample05_2.wav
+2L = Sample05\Sample05_4.wav
+3R = Sample05\Sample05_1.wav
+4R = Sample05\Sample05_5.wav
+5R = Sample05\Sample05_3.wav
+6L = Sample05\Sample05_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample05\Sample05_2.wav
+1L Rating: 3.5
+1L Comment: Severe loss of HF response, some dynamic range loss, too.
+---------------------------------------
+6L File: Sample05\Sample05_6.wav
+6L Rating: 1.0
+6L Comment: Sounds robotic.
+---------------------------------------
+
+ABX Results:

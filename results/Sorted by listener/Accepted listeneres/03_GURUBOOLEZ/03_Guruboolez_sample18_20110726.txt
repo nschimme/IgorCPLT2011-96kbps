@@ -1,0 +1,98 @@
+ABC/HR for Java, Version 0.53a, 26 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1L = Sample18\Sample18_2.wav
+2R = Sample18\Sample18_1.wav
+3L = Sample18\Sample18_3.wav
+4R = Sample18\Sample18_6.wav
+5R = Sample18\Sample18_4.wav
+6R = Sample18\Sample18_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: first impressions:
+- sample is rather hard for listeners
+- I immediately noticed three encodings: #2 (lowpassed - which I don't expect to notice on spoken voice - with artifacts) ; #3 (artefacts) ; #4 (priceless low anchor)
+
+after ABX:
+I heard minor difference with encoding #6, which was subtle and hard to ABX. I don't even try the two remaining files: they're excellent to my ears.
+---------------------------------------
+2R File: Sample18\Sample18_1.wav
+2R Rating: 2.5
+2R Comment: 
+---------------------------------------
+3L File: Sample18\Sample18_3.wav
+3L Rating: 3.0
+3L Comment: 
+---------------------------------------
+4R File: Sample18\Sample18_6.wav
+4R Rating: 1.0
+4R Comment: 
+---------------------------------------
+6R File: Sample18\Sample18_5.wav
+6R Rating: 4.5
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample18\Sample18_3.wav
+    10 out of 10, pval < 0.001
+Original vs Sample18\Sample18_1.wav
+    10 out of 10, pval < 0.001
+Original vs Sample18\Sample18_5.wav
+    12 out of 16, pval = 0.038
+
+
+---- Detailed ABX results ----
+Original vs Sample18\Sample18_3.wav
+Playback Range: 01.796 to 16.949
+    12:49:20 PM p 1/1 pval = 0.5
+    12:49:25 PM p 2/2 pval = 0.25
+    12:49:28 PM p 3/3 pval = 0.125
+    12:49:32 PM p 4/4 pval = 0.062
+    12:49:37 PM p 5/5 pval = 0.031
+    12:49:45 PM p 6/6 pval = 0.015
+    12:49:49 PM p 7/7 pval = 0.0070
+    12:49:53 PM p 8/8 pval = 0.0030
+    12:49:57 PM p 9/9 pval = 0.0010
+    12:50:01 PM p 10/10 pval < 0.001
+
+Original vs Sample18\Sample18_1.wav
+Playback Range: 03.124 to 08.409
+    12:47:59 PM p 1/1 pval = 0.5
+    12:48:01 PM p 2/2 pval = 0.25
+Playback Range: 04.764 to 06.795
+    12:48:12 PM p 3/3 pval = 0.125
+Playback Range: 00.000 to 16.949
+    12:48:21 PM p 4/4 pval = 0.062
+    12:48:25 PM p 5/5 pval = 0.031
+    12:48:29 PM p 6/6 pval = 0.015
+    12:48:32 PM p 7/7 pval = 0.0070
+    12:48:34 PM p 8/8 pval = 0.0030
+    12:48:37 PM p 9/9 pval = 0.0010
+    12:48:41 PM p 10/10 pval < 0.001
+
+Original vs Sample18\Sample18_5.wav
+Playback Range: 01.796 to 16.949
+    12:50:53 PM f 0/1 pval = 1.0
+Playback Range: 01.796 to 03.983
+    12:52:03 PM p 1/2 pval = 0.75
+Playback Range: 01.796 to 04.478
+    12:52:12 PM p 2/3 pval = 0.5
+    12:52:17 PM p 3/4 pval = 0.312
+    12:52:21 PM p 4/5 pval = 0.187
+    12:52:25 PM p 5/6 pval = 0.109
+    12:52:29 PM p 6/7 pval = 0.062
+    12:52:33 PM p 7/8 pval = 0.035
+    12:52:37 PM p 8/9 pval = 0.019
+    12:52:41 PM p 9/10 pval = 0.01
+    12:52:44 PM p 10/11 pval = 0.0050
+    12:52:57 PM f 10/12 pval = 0.019
+    12:53:17 PM p 11/13 pval = 0.011
+    12:53:20 PM p 12/14 pval = 0.0060
+    12:53:24 PM f 12/15 pval = 0.017
+    12:53:27 PM f 12/16 pval = 0.038
+

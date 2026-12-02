@@ -1,0 +1,53 @@
+ABC/HR for Java, Version 0.53a, 22 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample20\Sample20_6.wav
+2L = Sample20\Sample20_5.wav
+3L = Sample20\Sample20_2.wav
+4R = Sample20\Sample20_4.wav
+5L = Sample20\Sample20_3.wav
+6R = Sample20\Sample20_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Very subtle to me except low anchor.
+
+Overall the twenty samples are well encoded except anchor IMO with rare exceptions.
+
+I am concerned that my age (50) has affected my high frequency perception as I cannot detect lowpass on samples.
+
+I was at a 4 day Rockfest last weekend so my results may just be rubbish anyway. That would be unfortunate because I put in  at least 5 hours on this.
+
+Fairly grueling test with so many samples and the encoders are all quite good to my ears.
+
+Cant wait to see results. Thanks to all involved.
+---------------------------------------
+1L File: Sample20\Sample20_6.wav
+1L Rating: 1.4
+1L Comment: 
+---------------------------------------
+2L File: Sample20\Sample20_5.wav
+2L Rating: 4.6
+2L Comment: 
+---------------------------------------
+3L File: Sample20\Sample20_2.wav
+3L Rating: 4.6
+3L Comment: 
+---------------------------------------
+4R File: Sample20\Sample20_4.wav
+4R Rating: 4.8
+4R Comment: 
+---------------------------------------
+5R File: Sample20\Sample20.wav
+5R Rating: 4.6
+5R Comment: 
+---------------------------------------
+6R File: Sample20\Sample20_1.wav
+6R Rating: 4.7
+6R Comment: 
+---------------------------------------
+
+ABX Results:

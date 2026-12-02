@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 26 juillet 2011
+Testname: 
+
+Tester: 
+
+1L = Sample07\Sample07_5.wav
+2L = Sample07\Sample07_2.wav
+3L = Sample07\Sample07_6.wav
+4R = Sample07\Sample07_1.wav
+5R = Sample07\Sample07_3.wav
+6R = Sample07\Sample07_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Pretty good (except sample 3 obviously). Encoded samples tend to sound a tiny bit "muffled".
+---------------------------------------
+1L File: Sample07\Sample07_5.wav
+1L Rating: 4.8
+1L Comment: 
+---------------------------------------
+2L File: Sample07\Sample07_2.wav
+2L Rating: 4.9
+2L Comment: 
+---------------------------------------
+3L File: Sample07\Sample07_6.wav
+3L Rating: 2.0
+3L Comment: Lèse majesté?
+---------------------------------------
+4R File: Sample07\Sample07_1.wav
+4R Rating: 4.5
+4R Comment: 
+---------------------------------------
+5R File: Sample07\Sample07_3.wav
+5R Rating: 4.9
+5R Comment: 
+---------------------------------------
+6R File: Sample07\Sample07_4.wav
+6R Rating: 4.7
+6R Comment: 
+---------------------------------------
+
+ABX Results:

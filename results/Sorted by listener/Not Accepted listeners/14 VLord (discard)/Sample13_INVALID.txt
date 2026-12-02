@@ -1,0 +1,19 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1R = Sample13\Sample13_5.wav
+2R = Sample13\Sample13_3.wav
+3R = Sample13\Sample13_2.wav
+4R = Sample13\Sample13_4.wav
+5L = Sample13\Sample13_6.wav
+6L = Sample13\Sample13_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Hard to tell when the master sounds aliased to begin with... Cannot discern any encoding flaws
+---------------------------------------
+
+ABX Results:

@@ -1,0 +1,27 @@
+ABC/HR for Java, Version 0.53a, 27 July 2011
+Testname: 
+
+Tester: 
+
+1R = Sample06\Sample06_3.wav
+2L = Sample06\Sample06_4.wav
+3R = Sample06\Sample06_2.wav
+4R = Sample06\Sample06_6.wav
+5L = Sample06\Sample06_1.wav
+6R = Sample06\Sample06_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+4R File: Sample06\Sample06_6.wav
+4R Rating: 1.0
+4R Comment: 
+---------------------------------------
+5L File: Sample06\Sample06_1.wav
+5L Rating: 4.5
+5L Comment: Warbling in the background.
+---------------------------------------
+
+ABX Results:

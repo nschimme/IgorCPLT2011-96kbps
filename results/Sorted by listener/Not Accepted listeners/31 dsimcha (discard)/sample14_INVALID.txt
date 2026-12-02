@@ -1,0 +1,31 @@
+ABC/HR for Java, Version 0.53a, 02 August 2011
+Testname: 
+
+Tester: dsimcha
+
+1L = Sample14\Sample14_6.wav
+2R = Sample14\Sample14_5.wav
+3R = Sample14\Sample14_2.wav
+4L = Sample14\Sample14_3.wav
+5L = Sample14\Sample14_4.wav
+6L = Sample14\Sample14_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample14\Sample14_6.wav
+1L Rating: 1.0
+1L Comment: Sounds like there's water in the trumpet.
+---------------------------------------
+2L File: Sample14\Sample14.wav
+2L Rating: 4.5
+2L Comment: Tones sound maybe a little less pure than they should.
+---------------------------------------
+6L File: Sample14\Sample14_1.wav
+6L Rating: 4.0
+6L Comment: A little dropout in one spot.
+---------------------------------------
+
+ABX Results:

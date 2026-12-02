@@ -1,0 +1,31 @@
+ABC/HR for Java, Version 0.53a, 24 July 2011
+Testname: 
+
+Tester: globex
+
+1R = Sample08\Sample08_2.wav
+2R = Sample08\Sample08_5.wav
+3R = Sample08\Sample08_4.wav
+4R = Sample08\Sample08_1.wav
+5R = Sample08\Sample08_6.wav
+6L = Sample08\Sample08_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Can't tell any difference between any of these. Tried with high quality speakers in a noisy room, and in complete silence with high quality noise cancelling Bose headphones. Sample 4 has a slight dip the low ranges, but it's so tiny it's nearly impercebtible.
+---------------------------------------
+3L File: Sample08\Sample08.wav
+3L Rating: 4.9
+3L Comment: 
+---------------------------------------
+4L File: Sample08\Sample08.wav
+4L Rating: 4.8
+4L Comment: 
+---------------------------------------
+5L File: Sample08\Sample08.wav
+5L Rating: 4.9
+5L Comment: 
+---------------------------------------
+
+ABX Results:

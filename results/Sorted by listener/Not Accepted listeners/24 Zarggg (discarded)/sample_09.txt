@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: Zarggg
+
+1L = Sample09\Sample09_6.wav
+2R = Sample09\Sample09_4.wav
+3L = Sample09\Sample09_5.wav
+4L = Sample09\Sample09_1.wav
+5R = Sample09\Sample09_3.wav
+6R = Sample09\Sample09_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: I was not able to identify the low anchor on this test.
+---------------------------------------
+1L File: Sample09\Sample09_6.wav
+1L Rating: 4.5
+1L Comment: There seems to be some pre-echo on each pluck, but I cannot say for certain.
+---------------------------------------
+
+ABX Results:

@@ -1,0 +1,39 @@
+ABC/HR for Java, Version 0.53a, 02 August 2011
+Testname: 
+
+Tester: dsimcha
+
+1L = Sample13\Sample13_6.wav
+2R = Sample13\Sample13_4.wav
+3L = Sample13\Sample13_2.wav
+4R = Sample13\Sample13_3.wav
+5R = Sample13\Sample13_5.wav
+6R = Sample13\Sample13_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample13\Sample13_6.wav
+1L Rating: 4.0
+1L Comment: Stereo effect not quite right.
+---------------------------------------
+3R File: Sample13\Sample13.wav
+3R Rating: 3.0
+3R Comment: Stereo effect severely muted.
+---------------------------------------
+4R File: Sample13\Sample13_3.wav
+4R Rating: 4.5
+4R Comment: Very slight loss of stereo separation.
+---------------------------------------
+5R File: Sample13\Sample13_5.wav
+5R Rating: 4.2
+5R Comment: Slgiht loss of stereo separation.
+---------------------------------------
+6R File: Sample13\Sample13_1.wav
+6R Rating: 4.0
+6R Comment: Slight loss of stereo separation.
+---------------------------------------
+
+ABX Results:

@@ -1,0 +1,44 @@
+ABC/HR for Java, Version 0.53a, 07 August 2011
+Testname: 
+
+Tester: 
+
+1R = Sample18\Sample18_5.wav
+2R = Sample18\Sample18_3.wav
+3L = Sample18\Sample18_4.wav
+4L = Sample18\Sample18_6.wav
+5L = Sample18\Sample18_1.wav
+6R = Sample18\Sample18_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+4L File: Sample18\Sample18_6.wav
+4L Rating: 1.0
+4L Comment: 
+---------------------------------------
+5L File: Sample18\Sample18_1.wav
+5L Rating: 4.0
+5L Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample18\Sample18_1.wav
+    9 out of 9, pval = 0.0010
+
+
+---- Detailed ABX results ----
+Original vs Sample18\Sample18_1.wav
+Playback Range: 02.305 to 04.078
+    3:17:58 PM p 1/1 pval = 0.5
+    3:18:00 PM p 2/2 pval = 0.25
+    3:18:03 PM p 3/3 pval = 0.125
+    3:18:06 PM p 4/4 pval = 0.062
+    3:18:08 PM p 5/5 pval = 0.031
+    3:18:11 PM p 6/6 pval = 0.015
+    3:18:14 PM p 7/7 pval = 0.0070
+    3:18:16 PM p 8/8 pval = 0.0030
+    3:18:20 PM p 9/9 pval = 0.0010
+

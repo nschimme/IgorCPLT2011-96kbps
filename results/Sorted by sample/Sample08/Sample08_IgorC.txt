@@ -1,0 +1,96 @@
+ABC/HR for Java, Version 0.53a, 22 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample08\Sample08_6.wav
+2R = ..\ABC-HR_bin\Sample08\Sample08_1.wav
+3R = ..\ABC-HR_bin\Sample08\Sample08_5.wav
+4L = ..\ABC-HR_bin\Sample08\Sample08_3.wav
+5L = ..\ABC-HR_bin\Sample08\Sample08_2.wav
+6L = ..\ABC-HR_bin\Sample08\Sample08_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Interesting sample. Equivalent of ''Linchpin'' sample.
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample08\Sample08_6.wav
+1R Rating: 1.0
+1R Comment: 
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample08\Sample08_1.wav
+2R Rating: 2.5
+2R Comment: Bass drum is distorted as hell. Impulsive hi-hat is expanded in time.
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample08\Sample08_5.wav
+3R Rating: 3.8
+3R Comment: Not bad but plates are distorted.
+---------------------------------------
+4L File: ..\ABC-HR_bin\Sample08\Sample08_3.wav
+4L Rating: 2.7
+4L Comment: Wavy post-echo on each snare drum hit.
+---------------------------------------
+5L File: ..\ABC-HR_bin\Sample08\Sample08_2.wav
+5L Rating: 4.4
+5L Comment: mainly minor issues with bass drum (shaky sound) but it's not annoyning at all.
+---------------------------------------
+6L File: ..\ABC-HR_bin\Sample08\Sample08_4.wav
+6L Rating: 2.9
+6L Comment: similar issues to N4.
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample08\Sample08_4.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample08\Sample08_3.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample08\Sample08_2.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample08\Sample08_5.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample08\Sample08_1.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample08\Sample08_4.wav
+Playback Range: 02.297 to 05.016
+    5:10:19 AM p 1/1 pval = 0.5
+    5:10:22 AM p 2/2 pval = 0.25
+    5:10:24 AM p 3/3 pval = 0.125
+    5:10:26 AM p 4/4 pval = 0.062
+    5:10:29 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample08\Sample08_3.wav
+Playback Range: 00.000 to 06.061
+    4:58:14 AM p 1/1 pval = 0.5
+    4:58:25 AM p 2/2 pval = 0.25
+    4:58:30 AM p 3/3 pval = 0.125
+    4:58:50 AM p 4/4 pval = 0.062
+    4:59:07 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample08\Sample08_2.wav
+Playback Range: 00.000 to 06.061
+    5:04:05 AM p 1/1 pval = 0.5
+    5:04:13 AM p 2/2 pval = 0.25
+    5:04:19 AM p 3/3 pval = 0.125
+    5:04:26 AM p 4/4 pval = 0.062
+    5:04:33 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample08\Sample08_5.wav
+Playback Range: 00.000 to 06.061
+    4:55:35 AM p 1/1 pval = 0.5
+    4:55:42 AM p 2/2 pval = 0.25
+    4:56:08 AM p 3/3 pval = 0.125
+    4:56:15 AM p 4/4 pval = 0.062
+    4:56:21 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample08\Sample08_1.wav
+Playback Range: 00.000 to 06.061
+    4:50:29 AM p 1/1 pval = 0.5
+    4:50:37 AM p 2/2 pval = 0.25
+    4:50:40 AM p 3/3 pval = 0.125
+    4:50:42 AM p 4/4 pval = 0.062
+    4:50:46 AM p 5/5 pval = 0.031
+

@@ -1,0 +1,25 @@
+Participants who don't want to worry too much about the grading rules
+can simply ignore them. Listeners should do their best to rank the samples and 
+be careful to identify the hidden references. Listeners should ABX tests
+they are at all unsure.
+
+1) If the low anchor is not graded, or if any hidden reference is graded
+below 4.5-5 (see App.) the result is INVALID.
+
+2) For each sample with a ranked reference or an ungraded low anchor the
+listener will have a single chance to submit a replacement test run for
+that sample. The replacement test must cover all codecs, not just the
+codecs with the ranked reference. (This also covers cases where the
+reference is ranked but still at or above 4.5)
+
+3) If a listener submits 2/10 (3 for 20 samples submitted) or more INVALID
+results then only ABX results will be accepted, or the listener will be excluded
+completely in cases of apparently abusive behavior.
+
+App. These rules aren't extremely strict in order to allow for simple human
+error while still excluding careless participants.
+
+A stricter procedure to exclude all ranked references risks a systemic
+bias against any codec which are very good on a few samples and thus
+subject to more reference confusion by causing those samples to be excluded
+and weighing the test towards other samples.

@@ -1,0 +1,61 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: 
+
+1R = Sample03\Sample03_5.wav
+2R = Sample03\Sample03_3.wav
+3L = Sample03\Sample03_4.wav
+4L = Sample03\Sample03_6.wav
+5R = Sample03\Sample03_1.wav
+6L = Sample03\Sample03_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: maybe I should try harder, but I'm just going to submit this with 4 samples ranked at 5.0.  Two of the tracks stuck out and the rest were imperceptible.  I got real close on ABX'ing sample 6 but couldn't score low enough to reveal the reference in the main UI
+---------------------------------------
+1R File: Sample03\Sample03_5.wav
+1R Rating: 4.0
+1R Comment: loss of stereo image.  especially the left channel during 9-12 seconds
+---------------------------------------
+4L File: Sample03\Sample03_6.wav
+4L Rating: 2.0
+4L Comment: low anchor
+---------------------------------------
+
+ABX Results:
+Original vs Sample03\Sample03_6.wav
+    9 out of 9, pval = 0.0010
+Original vs Sample03\Sample03_5.wav
+    12 out of 12, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample03\Sample03_6.wav
+Playback Range: 09.144 to 12.072
+    3:58:13 PM p 1/1 pval = 0.5
+    3:58:15 PM p 2/2 pval = 0.25
+    3:58:17 PM p 3/3 pval = 0.125
+    3:58:18 PM p 4/4 pval = 0.062
+    3:58:19 PM p 5/5 pval = 0.031
+    3:58:21 PM p 6/6 pval = 0.015
+    3:58:23 PM p 7/7 pval = 0.0070
+    3:58:25 PM p 8/8 pval = 0.0030
+    3:58:27 PM p 9/9 pval = 0.0010
+
+Original vs Sample03\Sample03_5.wav
+Playback Range: 09.144 to 12.072
+    3:52:54 PM p 1/1 pval = 0.5
+    3:53:03 PM p 2/2 pval = 0.25
+    3:53:13 PM p 3/3 pval = 0.125
+    3:53:18 PM p 4/4 pval = 0.062
+    3:53:23 PM p 5/5 pval = 0.031
+    3:53:26 PM p 6/6 pval = 0.015
+    3:53:29 PM p 7/7 pval = 0.0070
+    3:53:31 PM p 8/8 pval = 0.0030
+    3:53:33 PM p 9/9 pval = 0.0010
+    3:53:36 PM p 10/10 pval < 0.001
+    3:53:39 PM p 11/11 pval < 0.001
+    3:53:41 PM p 12/12 pval < 0.001
+

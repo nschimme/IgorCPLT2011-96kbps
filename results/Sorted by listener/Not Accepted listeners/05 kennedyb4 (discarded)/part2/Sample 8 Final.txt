@@ -1,0 +1,96 @@
+ABC/HR for Java, Version 0.53a, 23 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample08\Sample08_1.wav
+2R = Sample08\Sample08_2.wav
+3R = Sample08\Sample08_3.wav
+4L = Sample08\Sample08_6.wav
+5R = Sample08\Sample08_5.wav
+6R = Sample08\Sample08_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample08\Sample08_1.wav
+1L Rating: 4.6
+1L Comment: some smearing of the cymbals. Sometimes it is very apparant but I could not abx
+---------------------------------------
+4L File: Sample08\Sample08_6.wav
+4L Rating: 1.8
+4L Comment: 
+---------------------------------------
+5R File: Sample08\Sample08_5.wav
+5R Rating: 4.4
+5R Comment: 11/11 abx flanging on cymbal  around 18 seconds
+---------------------------------------
+6R File: Sample08\Sample08_4.wav
+6R Rating: 4.8
+6R Comment: There is something,shifting back and forth like pumping. Did not successfully abx but I can't shake the feeling something is up.
+---------------------------------------
+
+ABX Results:
+Original vs Sample08\Sample08_3.wav
+    6 out of 10, pval = 0.376
+Original vs Sample08\Sample08_5.wav
+    11 out of 11, pval < 0.001
+Original vs Sample08\Sample08_1.wav
+    6 out of 8, pval = 0.144
+Original vs Sample08\Sample08_4.wav
+    6 out of 9, pval = 0.253
+
+
+---- Detailed ABX results ----
+Original vs Sample08\Sample08_3.wav
+Playback Range: 16.679 to 18.821
+    12:02:33 PM f 0/1 pval = 1.0
+    12:02:40 PM f 0/2 pval = 1.0
+    12:02:43 PM p 1/3 pval = 0.875
+    12:02:49 PM p 2/4 pval = 0.687
+    12:02:53 PM f 2/5 pval = 0.812
+    12:02:56 PM p 3/6 pval = 0.656
+    12:03:02 PM p 4/7 pval = 0.5
+    12:03:05 PM p 5/8 pval = 0.363
+    12:03:09 PM f 5/9 pval = 0.5
+    12:03:12 PM p 6/10 pval = 0.376
+
+Original vs Sample08\Sample08_5.wav
+Playback Range: 16.594 to 19.871
+    11:27:03 AM p 1/1 pval = 0.5
+    11:27:08 AM p 2/2 pval = 0.25
+    11:27:13 AM p 3/3 pval = 0.125
+    11:27:18 AM p 4/4 pval = 0.062
+    11:27:22 AM p 5/5 pval = 0.031
+    11:27:27 AM p 6/6 pval = 0.015
+    11:27:31 AM p 7/7 pval = 0.0070
+    11:27:37 AM p 8/8 pval = 0.0030
+    11:27:42 AM p 9/9 pval = 0.0010
+    11:27:46 AM p 10/10 pval < 0.001
+    11:27:50 AM p 11/11 pval < 0.001
+
+Original vs Sample08\Sample08_1.wav
+Playback Range: 16.679 to 18.821
+    12:13:47 PM p 1/1 pval = 0.5
+    12:14:00 PM f 1/2 pval = 0.75
+    12:14:15 PM p 2/3 pval = 0.5
+    12:15:02 PM f 2/4 pval = 0.687
+    12:15:07 PM p 3/5 pval = 0.5
+    12:15:25 PM p 4/6 pval = 0.343
+    12:15:30 PM p 5/7 pval = 0.226
+    12:15:34 PM p 6/8 pval = 0.144
+
+Original vs Sample08\Sample08_4.wav
+Playback Range: 16.679 to 18.821
+    12:07:10 PM p 1/1 pval = 0.5
+    12:07:23 PM f 1/2 pval = 0.75
+    12:07:27 PM f 1/3 pval = 0.875
+    12:07:34 PM f 1/4 pval = 0.937
+    12:07:37 PM p 2/5 pval = 0.812
+    12:07:41 PM p 3/6 pval = 0.656
+    12:07:46 PM p 4/7 pval = 0.5
+    12:07:50 PM p 5/8 pval = 0.363
+    12:07:54 PM p 6/9 pval = 0.253
+

@@ -1,0 +1,39 @@
+ABC/HR for Java, Version 0.53a, 27 July 2011
+Testname: 
+
+Tester: 
+
+1R = Sample04\Sample04_5.wav
+2L = Sample04\Sample04_2.wav
+3R = Sample04\Sample04_1.wav
+4R = Sample04\Sample04_4.wav
+5L = Sample04\Sample04_6.wav
+6R = Sample04\Sample04_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: Sample04\Sample04_5.wav
+1R Rating: 4.8
+1R Comment: Drums sound a little staticy.
+---------------------------------------
+2L File: Sample04\Sample04_2.wav
+2L Rating: 4.9
+2L Comment: Maybe a little muffled in parts. Hard to tell.
+---------------------------------------
+3R File: Sample04\Sample04_1.wav
+3R Rating: 2.5
+3R Comment: Noticeably lower fidelity.
+---------------------------------------
+5L File: Sample04\Sample04_6.wav
+5L Rating: 3.0
+5L Comment: Drums sound muffled.
+---------------------------------------
+6R File: Sample04\Sample04_3.wav
+6R Rating: 4.0
+6R Comment: Stereo image is likely offset (especially with the hi-hat). Perhaps due to muffling of high frequencies?
+---------------------------------------
+
+ABX Results:

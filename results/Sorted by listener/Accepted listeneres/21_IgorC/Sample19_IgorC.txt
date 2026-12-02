@@ -1,0 +1,56 @@
+ABC/HR for Java, Version 0.53a, 26 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample19\Sample19_6.wav
+2R = ..\ABC-HR_bin\Sample19\Sample19_1.wav
+3R = ..\ABC-HR_bin\Sample19\Sample19_4.wav
+4L = ..\ABC-HR_bin\Sample19\Sample19_2.wav
+5L = ..\ABC-HR_bin\Sample19\Sample19_3.wav
+6R = ..\ABC-HR_bin\Sample19\Sample19_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: The sample is noisy by itself. Not interesting for test.
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample19\Sample19_6.wav
+1R Rating: 1.0
+1R Comment: 
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample19\Sample19_1.wav
+2R Rating: 3.9
+2R Comment: 
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample19\Sample19_4.wav
+3R Rating: 4.0
+3R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample19\Sample19_1.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample19\Sample19_4.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample19\Sample19_1.wav
+Playback Range: 00.000 to 03.415
+    9:40:36 AM p 1/1 pval = 0.5
+    9:40:57 AM p 2/2 pval = 0.25
+    9:41:02 AM p 3/3 pval = 0.125
+Playback Range: 00.000 to 02.081
+    9:41:20 AM p 4/4 pval = 0.062
+    9:41:23 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample19\Sample19_4.wav
+Playback Range: 00.000 to 06.004
+    9:43:26 AM p 1/1 pval = 0.5
+Playback Range: 00.026 to 15.184
+    9:45:56 AM p 2/2 pval = 0.25
+    9:46:00 AM p 3/3 pval = 0.125
+    9:46:24 AM p 4/4 pval = 0.062
+    9:46:33 AM p 5/5 pval = 0.031
+

@@ -1,0 +1,68 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample04\Sample04_6.wav
+2R = Sample04\Sample04_1.wav
+3R = Sample04\Sample04_2.wav
+4L = Sample04\Sample04_3.wav
+5R = Sample04\Sample04_4.wav
+6L = Sample04\Sample04_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Nothing glaring except 1
+
+Must have listened to 5 100 times
+---------------------------------------
+1L File: Sample04\Sample04_6.wav
+1L Rating: 3.0
+1L Comment: I think this is the low anchor
+---------------------------------------
+2R File: Sample04\Sample04_1.wav
+2R Rating: 4.5
+2R Comment: ? warbling around 14 second mark
+---------------------------------------
+3R File: Sample04\Sample04_2.wav
+3R Rating: 4.3
+3R Comment: 
+---------------------------------------
+4L File: Sample04\Sample04_3.wav
+4L Rating: 4.6
+4L Comment: High hat after snares around 14 seconds is slightly moved in soundfield
+---------------------------------------
+5R File: Sample04\Sample04_4.wav
+5R Rating: 4.7
+5R Comment: 
+---------------------------------------
+6L File: Sample04\Sample04_5.wav
+6L Rating: 4.4
+6L Comment: Cymbal after the snare is moved to the right in the soundfield
+---------------------------------------
+
+ABX Results:
+Original vs Sample04\Sample04_3.wav
+    5 out of 5, pval = 0.031
+Original vs Sample04\Sample04_5.wav
+    4 out of 5, pval = 0.187
+
+
+---- Detailed ABX results ----
+Original vs Sample04\Sample04_3.wav
+Playback Range: 12.587 to 16.024
+    12:22:08 PM p 1/1 pval = 0.5
+    12:22:42 PM p 2/2 pval = 0.25
+    12:23:08 PM p 3/3 pval = 0.125
+    12:23:42 PM p 4/4 pval = 0.062
+    12:23:57 PM p 5/5 pval = 0.031
+
+Original vs Sample04\Sample04_5.wav
+Playback Range: 12.587 to 16.024
+    12:15:50 PM p 1/1 pval = 0.5
+    12:16:13 PM p 2/2 pval = 0.25
+    12:16:34 PM f 2/3 pval = 0.5
+    12:16:49 PM p 3/4 pval = 0.312
+    12:17:21 PM p 4/5 pval = 0.187
+

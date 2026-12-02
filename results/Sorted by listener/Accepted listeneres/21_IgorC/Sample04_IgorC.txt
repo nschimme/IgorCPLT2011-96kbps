@@ -1,0 +1,62 @@
+ABC/HR for Java, Version 0.53a, 19 July 2011
+Testname: 
+
+Tester: IgorC
+
+1L = ..\ABC-HR_bin\Sample04\Sample04_6.wav
+2R = ..\ABC-HR_bin\Sample04\Sample04_5.wav
+3R = ..\ABC-HR_bin\Sample04\Sample04_3.wav
+4R = ..\ABC-HR_bin\Sample04\Sample04_1.wav
+5R = ..\ABC-HR_bin\Sample04\Sample04_4.wav
+6L = ..\ABC-HR_bin\Sample04\Sample04_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: ..\ABC-HR_bin\Sample04\Sample04_6.wav
+1L Rating: 1.0
+1L Comment: 
+---------------------------------------
+2R File: ..\ABC-HR_bin\Sample04\Sample04_5.wav
+2R Rating: 4.1
+2R Comment: 
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample04\Sample04_3.wav
+3R Rating: 4.9
+3R Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample04\Sample04_1.wav
+4R Rating: 2.8
+4R Comment: Strong artifacts on continuous tones.
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample04\Sample04_4.wav
+5R Rating: 4.4
+5R Comment: mainly artifacts on drums.
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample04\Sample04_2.wav
+    3 out of 5, pval = 0.5
+Original vs ..\ABC-HR_bin\Sample04\Sample04_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample04\Sample04_2.wav
+Playback Range: 00.000 to 07.575
+    10:49:35 PM p 1/1 pval = 0.5
+    10:49:46 PM p 2/2 pval = 0.25
+    10:50:08 PM f 2/3 pval = 0.5
+    10:50:12 PM p 3/4 pval = 0.312
+    10:50:15 PM f 3/5 pval = 0.5
+
+Original vs ..\ABC-HR_bin\Sample04\Sample04_3.wav
+Playback Range: 00.000 to 27.281
+    10:43:12 PM p 1/1 pval = 0.5
+    10:43:17 PM p 2/2 pval = 0.25
+    10:43:23 PM p 3/3 pval = 0.125
+    10:43:35 PM p 4/4 pval = 0.062
+    10:43:39 PM p 5/5 pval = 0.031
+

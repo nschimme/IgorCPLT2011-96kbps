@@ -1,0 +1,121 @@
+ABC/HR for Java, Version 0.53a, 18 July 2011
+Testname: 
+
+Tester: 
+
+1R = Sample01\Sample01_3.wav
+2L = Sample01\Sample01_6.wav
+3L = Sample01\Sample01_2.wav
+4R = Sample01\Sample01_5.wav
+5L = Sample01\Sample01_1.wav
+6L = Sample01\Sample01_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+2L File: Sample01\Sample01_6.wav
+2L Rating: 2.0
+2L Comment: 
+---------------------------------------
+3L File: Sample01\Sample01_2.wav
+3L Rating: 4.0
+3L Comment: I failed the ABX on this one in 'testing' mode but not in 'training' mode (the feedback sometimes help :)  The piano here has some general washed-out-ness but it's hardly noticable (compared to sample 2 and 4, for example)
+---------------------------------------
+4R File: Sample01\Sample01_5.wav
+4R Rating: 2.9
+4R Comment: some general "washiness" of the piano.  especially noticable around the 7 second mark.  not nearly as bad as low-anchor though
+---------------------------------------
+5L File: Sample01\Sample01_1.wav
+5L Rating: 3.5
+5L Comment: something about the transients seems off
+---------------------------------------
+6L File: Sample01\Sample01_4.wav
+6L Rating: 4.2
+6L Comment: some more washiness on the piano.  maybe a bit of 'dirtiness' but it's hard to describe.  not as bad as sample 3, though.
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_3.wav
+    1 out of 2, pval = 0.75
+Original vs Sample01\Sample01_1.wav
+    9 out of 9, pval = 0.0010
+Original vs Sample01\Sample01_6.wav
+    10 out of 10, pval < 0.001
+Original vs Sample01\Sample01_2.wav
+    5 out of 9, pval = 0.5
+Original vs Sample01\Sample01_5.wav
+    12 out of 12, pval < 0.001
+Original vs Sample01\Sample01_4.wav
+    6 out of 7, pval = 0.062
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_3.wav
+Playback Range: 06.416 to 16.295
+    5:06:35 PM p 1/1 pval = 0.5
+    5:08:36 PM f 1/2 pval = 0.75
+
+Original vs Sample01\Sample01_1.wav
+Playback Range: 06.263 to 12.170
+    2:59:06 PM p 1/1 pval = 0.5
+    2:59:18 PM p 2/2 pval = 0.25
+    2:59:57 PM p 3/3 pval = 0.125
+    3:00:22 PM p 4/4 pval = 0.062
+    3:00:25 PM p 5/5 pval = 0.031
+    3:00:28 PM p 6/6 pval = 0.015
+    3:00:39 PM p 7/7 pval = 0.0070
+    3:00:45 PM p 8/8 pval = 0.0030
+    3:00:53 PM p 9/9 pval = 0.0010
+
+Original vs Sample01\Sample01_6.wav
+Playback Range: 00.000 to 28.976
+    2:02:09 PM p 1/1 pval = 0.5
+    2:02:24 PM p 2/2 pval = 0.25
+    2:02:27 PM p 3/3 pval = 0.125
+    2:02:32 PM p 4/4 pval = 0.062
+    2:02:35 PM p 5/5 pval = 0.031
+    2:02:46 PM p 6/6 pval = 0.015
+    2:02:50 PM p 7/7 pval = 0.0070
+    2:02:54 PM p 8/8 pval = 0.0030
+    2:03:02 PM p 9/9 pval = 0.0010
+    2:03:05 PM p 10/10 pval < 0.001
+
+Original vs Sample01\Sample01_2.wav
+Playback Range: 06.263 to 12.170
+    2:41:27 PM p 1/1 pval = 0.5
+    2:42:34 PM p 2/2 pval = 0.25
+    2:42:52 PM f 2/3 pval = 0.5
+    2:43:51 PM f 2/4 pval = 0.687
+    2:44:34 PM p 3/5 pval = 0.5
+    2:45:49 PM f 3/6 pval = 0.656
+    2:46:38 PM p 4/7 pval = 0.5
+    2:46:59 PM p 5/8 pval = 0.363
+    2:47:18 PM f 5/9 pval = 0.5
+
+Original vs Sample01\Sample01_5.wav
+Playback Range: 06.569 to 10.133
+    2:27:23 PM p 1/1 pval = 0.5
+    2:28:19 PM p 2/2 pval = 0.25
+    2:28:29 PM p 3/3 pval = 0.125
+    2:28:46 PM p 4/4 pval = 0.062
+    2:29:03 PM p 5/5 pval = 0.031
+    2:29:08 PM p 6/6 pval = 0.015
+    2:29:18 PM p 7/7 pval = 0.0070
+    2:29:29 PM p 8/8 pval = 0.0030
+    2:29:39 PM p 9/9 pval = 0.0010
+    2:29:44 PM p 10/10 pval < 0.001
+    2:29:47 PM p 11/11 pval < 0.001
+    2:29:53 PM p 12/12 pval < 0.001
+
+Original vs Sample01\Sample01_4.wav
+Playback Range: 06.263 to 12.170
+    2:53:44 PM p 1/1 pval = 0.5
+    2:53:52 PM p 2/2 pval = 0.25
+    2:54:15 PM f 2/3 pval = 0.5
+    2:54:30 PM p 3/4 pval = 0.312
+    2:54:49 PM p 4/5 pval = 0.187
+    2:55:51 PM p 5/6 pval = 0.109
+    2:56:01 PM p 6/7 pval = 0.062
+

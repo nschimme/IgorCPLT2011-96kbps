@@ -1,0 +1,115 @@
+ABC/HR for Java, Version 0.53a, 23 ???? 2011
+Testname: 
+
+Tester: 
+
+1R = Sample01\Sample01_2.wav
+2R = Sample01\Sample01_6.wav
+3R = Sample01\Sample01_5.wav
+4R = Sample01\Sample01_1.wav
+5R = Sample01\Sample01_3.wav
+6R = Sample01\Sample01_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: Sample01\Sample01_2.wav
+1R Rating: 4.0
+1R Comment: 
+---------------------------------------
+2R File: Sample01\Sample01_6.wav
+2R Rating: 1.0
+2R Comment: 
+---------------------------------------
+3R File: Sample01\Sample01_5.wav
+3R Rating: 2.0
+3R Comment: 
+---------------------------------------
+4R File: Sample01\Sample01_1.wav
+4R Rating: 3.0
+4R Comment: 
+---------------------------------------
+5R File: Sample01\Sample01_3.wav
+5R Rating: 4.0
+5R Comment: 
+---------------------------------------
+6R File: Sample01\Sample01_4.wav
+6R Rating: 3.0
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_2.wav
+    7 out of 8, pval = 0.035
+Original vs Sample01\Sample01_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample01\Sample01_6.wav
+    12 out of 12, pval < 0.001
+Original vs Sample01\Sample01_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample01\Sample01_5.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_2.wav
+Playback Range: 01.707 to 04.761
+    5:21:24 PM p 1/1 pval = 0.5
+    5:21:32 PM p 2/2 pval = 0.25
+    5:22:08 PM f 2/3 pval = 0.5
+    5:22:16 PM p 3/4 pval = 0.312
+    5:22:27 PM p 4/5 pval = 0.187
+    5:22:49 PM p 5/6 pval = 0.109
+    5:22:56 PM p 6/7 pval = 0.062
+    5:23:15 PM p 7/8 pval = 0.035
+
+Original vs Sample01\Sample01_3.wav
+Playback Range: 01.707 to 04.761
+    5:25:58 PM p 1/1 pval = 0.5
+    5:26:02 PM p 2/2 pval = 0.25
+    5:26:31 PM p 3/3 pval = 0.125
+    5:26:50 PM p 4/4 pval = 0.062
+    5:26:56 PM p 5/5 pval = 0.031
+    5:27:05 PM p 6/6 pval = 0.015
+    5:27:13 PM p 7/7 pval = 0.0070
+    5:27:22 PM p 8/8 pval = 0.0030
+
+Original vs Sample01\Sample01_6.wav
+Playback Range: 00.000 to 28.976
+    12:51:44 PM p 1/1 pval = 0.5
+    12:51:48 PM p 2/2 pval = 0.25
+    12:51:51 PM p 3/3 pval = 0.125
+    12:51:54 PM p 4/4 pval = 0.062
+    12:51:57 PM p 5/5 pval = 0.031
+    12:52:06 PM p 6/6 pval = 0.015
+    12:52:11 PM p 7/7 pval = 0.0070
+    12:52:16 PM p 8/8 pval = 0.0030
+    12:52:25 PM p 9/9 pval = 0.0010
+    12:52:33 PM p 10/10 pval < 0.001
+    12:52:37 PM p 11/11 pval < 0.001
+    12:52:45 PM p 12/12 pval < 0.001
+
+Original vs Sample01\Sample01_4.wav
+Playback Range: 00.000 to 05.660
+    5:12:03 PM p 1/1 pval = 0.5
+    5:12:14 PM p 2/2 pval = 0.25
+    5:12:20 PM p 3/3 pval = 0.125
+    5:12:24 PM p 4/4 pval = 0.062
+    5:12:29 PM p 5/5 pval = 0.031
+    5:12:35 PM p 6/6 pval = 0.015
+    5:12:46 PM p 7/7 pval = 0.0070
+    5:12:58 PM p 8/8 pval = 0.0030
+
+Original vs Sample01\Sample01_5.wav
+Playback Range: 00.000 to 03.773
+    2:20:38 PM p 1/1 pval = 0.5
+    2:20:43 PM p 2/2 pval = 0.25
+    2:20:48 PM p 3/3 pval = 0.125
+    2:21:21 PM p 4/4 pval = 0.062
+    2:21:26 PM p 5/5 pval = 0.031
+    2:21:37 PM p 6/6 pval = 0.015
+    2:21:52 PM p 7/7 pval = 0.0070
+    2:21:55 PM p 8/8 pval = 0.0030
+

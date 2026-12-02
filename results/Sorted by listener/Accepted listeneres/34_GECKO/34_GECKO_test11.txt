@@ -1,0 +1,49 @@
+ABC/HR for Java, Version 0.53a, 31 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample11\Sample11_1.wav
+2R = Sample11\Sample11_5.wav
+3L = Sample11\Sample11_4.wav
+4L = Sample11\Sample11_6.wav
+5L = Sample11\Sample11_3.wav
+6L = Sample11\Sample11_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Seems like different compromises of warbling and smearing in the 2nd half. Easy to grade, difficult to rank. Only sample 1 has noticeable artifacts around the guitar plucks in the 1st half.
+
+These are the prototype artifacts that so many metal fans loathe since the advent of lossy encoding. Back in the day, they would recommend using higher bitrates for metal because of artifacts like these. What may have come across as genre-snobbery then, still seems to be true today where we have "constant quality" VBR encoding delivering such bad results.
+---------------------------------------
+1L File: Sample11\Sample11_1.wav
+1L Rating: 1.2
+1L Comment: 2nd half: lowpass and smearing and warble. adds more metallic/chirping/whatever to warble than 2.
+
+1st half: metallic ringing around the guitar plucks in the first half.
+---------------------------------------
+2R File: Sample11\Sample11_5.wav
+2R Rating: 2.5
+2R Comment: 2nd half: lowpass and smearing but not so much warble. in my ears this is the best compromise.
+---------------------------------------
+3L File: Sample11\Sample11_4.wav
+3L Rating: 1.5
+3L Comment: 2nd half: lowpass and smearing. very pronounced warble.
+---------------------------------------
+4L File: Sample11\Sample11_6.wav
+4L Rating: 1.0
+4L Comment: this is low anchor
+teaches us low quality
+oh so hideous
+---------------------------------------
+5L File: Sample11\Sample11_3.wav
+5L Rating: 1.5
+5L Comment: 2nd half: horrible smearing and warble in crash cymbals. seems to be more smearing than warble.
+---------------------------------------
+6L File: Sample11\Sample11_2.wav
+6L Rating: 1.5
+6L Comment: 2nd half: horrible smearing and warble in crash cymbals. seems to be more smearing than warble.
+---------------------------------------
+
+ABX Results:

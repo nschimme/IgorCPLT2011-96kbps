@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 27 July 2011
+Testname: 
+
+Tester: 
+
+1L = Sample03\Sample03_2.wav
+2L = Sample03\Sample03_5.wav
+3R = Sample03\Sample03_3.wav
+4R = Sample03\Sample03_6.wav
+5L = Sample03\Sample03_1.wav
+6R = Sample03\Sample03_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample03\Sample03_2.wav
+1L Rating: 3.0
+1L Comment: Noticeably muffled.
+---------------------------------------
+2L File: Sample03\Sample03_5.wav
+2L Rating: 2.5
+2L Comment: Distorted, moreso than the reference. Background hissing noise.
+---------------------------------------
+3R File: Sample03\Sample03_3.wav
+3R Rating: 3.0
+3R Comment: Staticy noise throughout.
+---------------------------------------
+4R File: Sample03\Sample03_6.wav
+4R Rating: 1.0
+4R Comment: Unlistenable. Sounds monaural.
+---------------------------------------
+5L File: Sample03\Sample03_1.wav
+5L Rating: 2.0
+5L Comment: Hissing noise.
+---------------------------------------
+6R File: Sample03\Sample03_4.wav
+6R Rating: 2.0
+6R Comment: Distorted, hissing noise. Almost like clipping but not quite.
+---------------------------------------
+
+ABX Results:

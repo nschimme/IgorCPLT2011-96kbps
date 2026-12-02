@@ -1,0 +1,112 @@
+ABC/HR for Java, Version 0.53a, 18 August 2011
+Testname: 
+
+Tester: /mnt
+
+1R = Sample17\Sample17_2.wav
+2L = Sample17\Sample17_6.wav
+3L = Sample17\Sample17_4.wav
+4R = Sample17\Sample17_3.wav
+5L = Sample17\Sample17_1.wav
+6R = Sample17\Sample17_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: Sample17\Sample17_2.wav
+1R Rating: 3.0
+1R Comment: Disortion on trumpet at 0:07.
+---------------------------------------
+2L File: Sample17\Sample17_6.wav
+2L Rating: 1.0
+2L Comment: Low anchor.
+---------------------------------------
+5L File: Sample17\Sample17_1.wav
+5L Rating: 2.5
+5L Comment: Warbling on vocals.
+---------------------------------------
+
+ABX Results:
+Original vs Sample17\Sample17_4.wav
+    5 out of 8, pval = 0.363
+Original vs Sample17\Sample17_2.wav
+    7 out of 8, pval = 0.035
+Original vs Sample17\Sample17_3.wav
+    6 out of 8, pval = 0.144
+Original vs Sample17\Sample17_6.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample17\Sample17_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample17\Sample17_5.wav
+    6 out of 8, pval = 0.144
+
+
+---- Detailed ABX results ----
+Original vs Sample17\Sample17_4.wav
+Playback Range: 00.000 to 18.992
+    8:13:29 PM p 1/1 pval = 0.5
+    8:13:34 PM f 1/2 pval = 0.75
+    8:13:37 PM f 1/3 pval = 0.875
+    8:13:44 PM p 2/4 pval = 0.687
+    8:13:47 PM p 3/5 pval = 0.5
+    8:13:55 PM p 4/6 pval = 0.343
+    8:13:57 PM p 5/7 pval = 0.226
+    8:14:00 PM f 5/8 pval = 0.363
+
+Original vs Sample17\Sample17_2.wav
+Playback Range: 06.475 to 12.082
+    8:07:51 PM p 1/1 pval = 0.5
+    8:07:54 PM p 2/2 pval = 0.25
+    8:07:58 PM f 2/3 pval = 0.5
+    8:08:01 PM p 3/4 pval = 0.312
+    8:08:04 PM p 4/5 pval = 0.187
+    8:08:08 PM p 5/6 pval = 0.109
+    8:08:11 PM p 6/7 pval = 0.062
+    8:08:14 PM p 7/8 pval = 0.035
+
+Original vs Sample17\Sample17_3.wav
+Playback Range: 04.038 to 10.380
+    8:15:28 PM p 1/1 pval = 0.5
+    8:15:36 PM p 2/2 pval = 0.25
+    8:15:39 PM p 3/3 pval = 0.125
+    8:15:44 PM p 4/4 pval = 0.062
+    8:15:47 PM p 5/5 pval = 0.031
+    8:15:50 PM p 6/6 pval = 0.015
+    8:15:53 PM f 6/7 pval = 0.062
+    8:15:58 PM f 6/8 pval = 0.144
+
+Original vs Sample17\Sample17_6.wav
+Playback Range: 06.475 to 12.082
+    8:08:32 PM p 1/1 pval = 0.5
+    8:08:34 PM p 2/2 pval = 0.25
+    8:08:36 PM p 3/3 pval = 0.125
+    8:08:39 PM p 4/4 pval = 0.062
+    8:08:42 PM p 5/5 pval = 0.031
+    8:08:44 PM p 6/6 pval = 0.015
+    8:08:47 PM p 7/7 pval = 0.0070
+    8:08:49 PM p 8/8 pval = 0.0030
+
+Original vs Sample17\Sample17_1.wav
+Playback Range: 04.038 to 10.380
+    8:16:56 PM p 1/1 pval = 0.5
+    8:16:59 PM p 2/2 pval = 0.25
+    8:17:03 PM p 3/3 pval = 0.125
+    8:17:07 PM p 4/4 pval = 0.062
+    8:17:18 PM p 5/5 pval = 0.031
+    8:17:24 PM p 6/6 pval = 0.015
+    8:17:28 PM p 7/7 pval = 0.0070
+    8:17:31 PM p 8/8 pval = 0.0030
+
+Original vs Sample17\Sample17_5.wav
+Playback Range: 06.542 to 10.380
+    8:18:52 PM p 1/1 pval = 0.5
+    8:18:59 PM f 1/2 pval = 0.75
+    8:19:02 PM p 2/3 pval = 0.5
+    8:19:05 PM p 3/4 pval = 0.312
+    8:19:13 PM p 4/5 pval = 0.187
+    8:19:16 PM p 5/6 pval = 0.109
+    8:19:19 PM p 6/7 pval = 0.062
+    8:19:22 PM f 6/8 pval = 0.144
+

@@ -1,0 +1,19 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1L = Sample12\Sample12_1.wav
+2L = Sample12\Sample12_3.wav
+3R = Sample12\Sample12_4.wav
+4L = Sample12\Sample12_5.wav
+5L = Sample12\Sample12_6.wav
+6R = Sample12\Sample12_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Cannot discern encoding flaws
+---------------------------------------
+
+ABX Results:

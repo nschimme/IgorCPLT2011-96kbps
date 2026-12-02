@@ -1,0 +1,31 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1L = Sample01\Sample01_4.wav
+2R = Sample01\Sample01_5.wav
+3R = Sample01\Sample01_3.wav
+4R = Sample01\Sample01_6.wav
+5L = Sample01\Sample01_1.wav
+6R = Sample01\Sample01_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+3L File: Sample01\Sample01.wav
+3L Rating: 4.8
+3L Comment: Cant quite put my finger on it
+---------------------------------------
+4R File: Sample01\Sample01_6.wav
+4R Rating: 2.0
+4R Comment: Definite aliasing in Hi-Hats.
+---------------------------------------
+6R File: Sample01\Sample01_2.wav
+6R Rating: 4.8
+6R Comment: Hi-hats sound a *tad* brighter
+---------------------------------------
+
+ABX Results:

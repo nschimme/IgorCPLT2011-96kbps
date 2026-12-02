@@ -1,0 +1,77 @@
+ABC/HR for Java, Version 0.53a, 25 July 2011
+Testname: 
+
+Tester: IgorC
+
+1L = ..\ABC-HR_bin\Sample20\Sample20_6.wav
+2L = ..\ABC-HR_bin\Sample20\Sample20_4.wav
+3R = ..\ABC-HR_bin\Sample20\Sample20_2.wav
+4L = ..\ABC-HR_bin\Sample20\Sample20_3.wav
+5R = ..\ABC-HR_bin\Sample20\Sample20_1.wav
+6R = ..\ABC-HR_bin\Sample20\Sample20_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: ..\ABC-HR_bin\Sample20\Sample20_6.wav
+1L Rating: 1.0
+1L Comment: 
+---------------------------------------
+2L File: ..\ABC-HR_bin\Sample20\Sample20_4.wav
+2L Rating: 2.0
+2L Comment: Echo. Smearing. 
+Sample 2º and 5º have the same poor quality.
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample20\Sample20_2.wav
+3R Rating: 4.5
+3R Comment: Not trasnparent but enjoyness hasn't  gone.
+---------------------------------------
+4L File: ..\ABC-HR_bin\Sample20\Sample20_3.wav
+4L Rating: 4.4
+4L Comment: 
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample20\Sample20_1.wav
+5R Rating: 1.8
+5R Comment: Strong artifacts. Smearing on every  instrument. Crispy sounds.
+---------------------------------------
+6R File: ..\ABC-HR_bin\Sample20\Sample20_5.wav
+6R Rating: 4.0
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample20\Sample20_2.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample20\Sample20_5.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample20\Sample20_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample20\Sample20_2.wav
+Playback Range: 00.000 to 28.976
+    9:53:36 AM p 1/1 pval = 0.5
+    9:53:38 AM p 2/2 pval = 0.25
+    9:53:41 AM p 3/3 pval = 0.125
+    9:53:43 AM p 4/4 pval = 0.062
+    9:53:46 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample20\Sample20_5.wav
+Playback Range: 00.000 to 28.976
+    10:00:12 AM p 1/1 pval = 0.5
+    10:00:14 AM p 2/2 pval = 0.25
+    10:00:16 AM p 3/3 pval = 0.125
+    10:00:24 AM p 4/4 pval = 0.062
+    10:00:26 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample20\Sample20_3.wav
+Playback Range: 00.000 to 28.976
+    10:02:30 AM p 1/1 pval = 0.5
+    10:02:37 AM p 2/2 pval = 0.25
+    10:02:39 AM p 3/3 pval = 0.125
+    10:02:42 AM p 4/4 pval = 0.062
+    10:02:44 AM p 5/5 pval = 0.031
+

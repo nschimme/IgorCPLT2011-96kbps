@@ -1,0 +1,134 @@
+ABC/HR for Java, Version 0.53a, 06 August 2011
+Testname: 
+
+Tester: Gecko
+
+1R = Sample12\Sample12_3.wav
+2R = Sample12\Sample12_1.wav
+3L = Sample12\Sample12_2.wav
+4R = Sample12\Sample12_6.wav
+5L = Sample12\Sample12_4.wav
+6R = Sample12\Sample12_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Once you dig up an artifact in one sample, you start finding it in others.
+
+Revisit: ride cymbal around 7s reveals lowpassing but basically matches overall ranking. See also sample 5.
+---------------------------------------
+1R File: Sample12\Sample12_3.wav
+1R Rating: 3.5
+1R Comment: Decay portion of cymbal hits is warbly (13.3s). Better than 5 and 6 in this regard.
+---------------------------------------
+2R File: Sample12\Sample12_1.wav
+2R Rating: 2.2
+2R Comment: smearing and warble in crash cymbal (5.4s, 13.3s).
+---------------------------------------
+3L File: Sample12\Sample12_2.wav
+3L Rating: 3.5
+3L Comment: Decay portion of cymbal hits is warbly (13.3s). Better than 5 and 6.
+---------------------------------------
+4R File: Sample12\Sample12_6.wav
+4R Rating: 1.0
+4R Comment: 
+---------------------------------------
+5L File: Sample12\Sample12_4.wav
+5L Rating: 3.2
+5L Comment: Decay portion of cymbal hits is warbly (13.3s). Worse than 1 or 3.
+Revisit: The crash seems worse than sample 1, but the ride cymbal around 7s seems to be less lowpassed than 1. Raised rating from 3.0 to 3.2.
+---------------------------------------
+6R File: Sample12\Sample12_5.wav
+6R Rating: 3.0
+6R Comment: Decay portion of cymbal hits is warbly (13.3s). Worse than 1 or 3.
+---------------------------------------
+
+ABX Results:
+Original vs Sample12\Sample12_2.wav
+    13 out of 15, pval = 0.0030
+Original vs Sample12\Sample12_4.wav
+    14 out of 14, pval < 0.001
+Sample12\Sample12_2.wav vs Sample12\Sample12_5.wav
+    10 out of 10, pval < 0.001
+Original vs Sample12\Sample12_5.wav
+    16 out of 16, pval < 0.001
+Original vs Sample12\Sample12_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs Sample12\Sample12_2.wav
+Playback Range: 13.275 to 14.441
+    4:04:14 AM p 1/1 pval = 0.5
+    4:04:17 AM p 2/2 pval = 0.25
+    4:04:20 AM p 3/3 pval = 0.125
+    4:04:24 AM p 4/4 pval = 0.062
+    4:04:26 AM p 5/5 pval = 0.031
+    4:04:29 AM f 5/6 pval = 0.109
+    4:04:32 AM p 6/7 pval = 0.062
+    4:04:41 AM p 7/8 pval = 0.035
+    4:04:49 AM p 8/9 pval = 0.019
+    4:05:04 AM f 8/10 pval = 0.054
+    4:05:09 AM p 9/11 pval = 0.032
+    4:05:11 AM p 10/12 pval = 0.019
+    4:05:13 AM p 11/13 pval = 0.011
+    4:05:15 AM p 12/14 pval = 0.0060
+    4:05:24 AM p 13/15 pval = 0.0030
+
+Original vs Sample12\Sample12_4.wav
+Playback Range: 13.275 to 14.441
+    4:06:37 AM p 1/1 pval = 0.5
+    4:06:39 AM p 2/2 pval = 0.25
+    4:06:40 AM p 3/3 pval = 0.125
+    4:06:42 AM p 4/4 pval = 0.062
+    4:06:44 AM p 5/5 pval = 0.031
+    4:06:49 AM p 6/6 pval = 0.015
+    4:06:51 AM p 7/7 pval = 0.0070
+    4:06:53 AM p 8/8 pval = 0.0030
+    4:06:55 AM p 9/9 pval = 0.0010
+    4:07:00 AM p 10/10 pval < 0.001
+    4:07:02 AM p 11/11 pval < 0.001
+    4:07:04 AM p 12/12 pval < 0.001
+    4:07:14 AM p 13/13 pval < 0.001
+    4:07:18 AM p 14/14 pval < 0.001
+
+Sample12\Sample12_2.wav vs Sample12\Sample12_5.wav
+Playback Range: 13.275 to 14.441
+    4:10:47 AM p 1/1 pval = 0.5
+    4:10:50 AM p 2/2 pval = 0.25
+    4:10:52 AM p 3/3 pval = 0.125
+    4:10:54 AM p 4/4 pval = 0.062
+    4:10:56 AM p 5/5 pval = 0.031
+    4:10:58 AM p 6/6 pval = 0.015
+    4:11:00 AM p 7/7 pval = 0.0070
+    4:11:02 AM p 8/8 pval = 0.0030
+    4:11:07 AM p 9/9 pval = 0.0010
+    4:11:14 AM p 10/10 pval < 0.001
+
+Original vs Sample12\Sample12_5.wav
+Playback Range: 13.275 to 14.441
+    4:08:07 AM p 1/1 pval = 0.5
+    4:08:11 AM p 2/2 pval = 0.25
+    4:08:13 AM p 3/3 pval = 0.125
+    4:08:15 AM p 4/4 pval = 0.062
+    4:08:17 AM p 5/5 pval = 0.031
+    4:08:22 AM p 6/6 pval = 0.015
+    4:08:24 AM p 7/7 pval = 0.0070
+    4:08:27 AM p 8/8 pval = 0.0030
+    4:08:42 AM p 9/9 pval = 0.0010
+    4:08:44 AM p 10/10 pval < 0.001
+    4:08:46 AM p 11/11 pval < 0.001
+    4:08:48 AM p 12/12 pval < 0.001
+    4:08:50 AM p 13/13 pval < 0.001
+    4:08:51 AM p 14/14 pval < 0.001
+    4:08:54 AM p 15/15 pval < 0.001
+    4:08:58 AM p 16/16 pval < 0.001
+
+Original vs Sample12\Sample12_3.wav
+Playback Range: 13.275 to 14.441
+    4:00:46 AM p 1/1 pval = 0.5
+    4:00:52 AM p 2/2 pval = 0.25
+    4:00:56 AM p 3/3 pval = 0.125
+    4:01:01 AM p 4/4 pval = 0.062
+    4:01:08 AM p 5/5 pval = 0.031
+

@@ -1,0 +1,118 @@
+ABC/HR for Java, Version 0.53a, 21 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1L = Sample05\Sample05_5.wav
+2R = Sample05\Sample05_3.wav
+3L = Sample05\Sample05_4.wav
+4L = Sample05\Sample05_6.wav
+5L = Sample05\Sample05_2.wav
+6L = Sample05\Sample05_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Gustav Mahler & Pierre Boulez. Third Symphony. I submited this sample long ago. Brass are often discriminatory.
+
+First listening. None encoding was transparent. 
+Aside from low anchor, one competitor (#6) is clealry inferior to others. It has a stronger lowpass and I also notice additional artefacts.
+
+ABX. I focused on a short part between 12.5 and 15.5. #1, #3 & #6 are easily betrayed by smearing. But #2 and #5 are much closer to transparency and I decide to find another sequence for both.
+For #5, the big cymbal (24.5-27.0) is a real issue. A quick-ABX was done with success.
+I noticed that #6 fails on the same part but the problem is less pronounced.
+---------------------------------------
+1L File: Sample05\Sample05_5.wav
+1L Rating: 3.5
+1L Comment: not bad. Minor issues
+---------------------------------------
+2R File: Sample05\Sample05_3.wav
+2R Rating: 4.5
+2R Comment: really close to transparency to my ears. Nothing disturbing, really. Amazing!
+---------------------------------------
+3L File: Sample05\Sample05_4.wav
+3L Rating: 2.5
+3L Comment: serious distortions on brass
+---------------------------------------
+4L File: Sample05\Sample05_6.wav
+4L Rating: 1.0
+4L Comment: 
+---------------------------------------
+5L File: Sample05\Sample05_2.wav
+5L Rating: 4.0
+5L Comment: Very good, slightly inferior due to the issue on cymbals (see general comments)
+---------------------------------------
+6L File: Sample05\Sample05_1.wav
+6L Rating: 2.0
+6L Comment: lowpass is immediately noticable. Unfortunately the extra-bits saved in HF content don't immune the sound against artifacts. It's technically inferior to other implementation.
+---------------------------------------
+
+ABX Results:
+Original vs Sample05\Sample05_2.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample05\Sample05_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample05\Sample05_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample05\Sample05_5.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample05\Sample05_4.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample05\Sample05_2.wav
+Playback Range: 24.549 to 27.652
+    5:33:52 PM p 1/1 pval = 0.5
+    5:33:56 PM p 2/2 pval = 0.25
+    5:33:58 PM p 3/3 pval = 0.125
+    5:34:01 PM p 4/4 pval = 0.062
+    5:34:03 PM p 5/5 pval = 0.031
+    5:34:06 PM p 6/6 pval = 0.015
+    5:34:09 PM p 7/7 pval = 0.0070
+    5:34:11 PM p 8/8 pval = 0.0030
+
+Original vs Sample05\Sample05_1.wav
+Playback Range: 12.418 to 15.934
+    5:25:57 PM p 1/1 pval = 0.5
+    5:25:59 PM p 2/2 pval = 0.25
+    5:26:01 PM p 3/3 pval = 0.125
+    5:26:04 PM p 4/4 pval = 0.062
+    5:26:07 PM p 5/5 pval = 0.031
+    5:26:09 PM p 6/6 pval = 0.015
+    5:26:12 PM p 7/7 pval = 0.0070
+    5:26:14 PM p 8/8 pval = 0.0030
+
+Original vs Sample05\Sample05_3.wav
+Playback Range: 24.549 to 27.652
+    5:37:42 PM p 1/1 pval = 0.5
+    5:37:45 PM p 2/2 pval = 0.25
+    5:37:49 PM p 3/3 pval = 0.125
+    5:37:51 PM p 4/4 pval = 0.062
+    5:37:55 PM p 5/5 pval = 0.031
+    5:37:57 PM p 6/6 pval = 0.015
+    5:38:00 PM p 7/7 pval = 0.0070
+    5:38:03 PM p 8/8 pval = 0.0030
+
+Original vs Sample05\Sample05_5.wav
+Playback Range: 12.418 to 15.934
+    5:24:36 PM p 1/1 pval = 0.5
+    5:24:38 PM p 2/2 pval = 0.25
+    5:24:41 PM p 3/3 pval = 0.125
+    5:24:43 PM p 4/4 pval = 0.062
+    5:24:46 PM p 5/5 pval = 0.031
+    5:24:49 PM p 6/6 pval = 0.015
+    5:24:51 PM p 7/7 pval = 0.0070
+    5:24:54 PM p 8/8 pval = 0.0030
+
+Original vs Sample05\Sample05_4.wav
+Playback Range: 12.418 to 15.934
+    5:25:17 PM p 1/1 pval = 0.5
+    5:25:21 PM p 2/2 pval = 0.25
+    5:25:23 PM p 3/3 pval = 0.125
+    5:25:25 PM p 4/4 pval = 0.062
+    5:25:28 PM p 5/5 pval = 0.031
+    5:25:30 PM p 6/6 pval = 0.015
+    5:25:32 PM p 7/7 pval = 0.0070
+    5:25:35 PM p 8/8 pval = 0.0030
+

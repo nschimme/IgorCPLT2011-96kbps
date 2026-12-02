@@ -1,0 +1,81 @@
+ABC/HR for Java, Version 0.53a, 06 August 2011
+Testname: 
+
+Tester: Gecko
+
+1R = Sample16\Sample16_1.wav
+2R = Sample16\Sample16_6.wav
+3L = Sample16\Sample16_4.wav
+4R = Sample16\Sample16_3.wav
+5R = Sample16\Sample16_2.wav
+6R = Sample16\Sample16_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: Sample16\Sample16_1.wav
+1R Rating: 3.7
+1R Comment: Slight warble and smearing around piano attacks (e.g. ca. 20s seems to be almost two events)
+---------------------------------------
+2R File: Sample16\Sample16_6.wav
+2R Rating: 1.0
+2R Comment: oh, low anchor
+how i seek thee
+thou sure art
+abxable by newbie
+---------------------------------------
+3L File: Sample16\Sample16_4.wav
+3L Rating: 4.5
+3L Comment: Hard to notice. When you don't hear the piano and you can only hear the low strings (e.g. 9.31-10.20), there is some lack of "air". I don't know if it's background noise or part of the instruments' sound. Giving a quick listen I couldn't notice this on any other samples (save low anchor).
+---------------------------------------
+4R File: Sample16\Sample16_3.wav
+4R Rating: 4.5
+4R Comment: Slight distortion at 3.2s.
+---------------------------------------
+5R File: Sample16\Sample16_2.wav
+5R Rating: 4.5
+5R Comment: Slight distortion at 3.2s.
+---------------------------------------
+6R File: Sample16\Sample16_5.wav
+6R Rating: 4.0
+6R Comment: Very slight smearing of piano attacks.
+---------------------------------------
+
+ABX Results:
+Original vs Sample16\Sample16_4.wav
+    7 out of 7, pval = 0.0070
+Original vs Sample16\Sample16_2.wav
+    5 out of 5, pval = 0.031
+Original vs Sample16\Sample16_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs Sample16\Sample16_4.wav
+Playback Range: 09.315 to 11.574
+    4:55:21 AM p 1/1 pval = 0.5
+    4:55:31 AM p 2/2 pval = 0.25
+    4:55:36 AM p 3/3 pval = 0.125
+    4:55:51 AM p 4/4 pval = 0.062
+    4:55:57 AM p 5/5 pval = 0.031
+    4:56:05 AM p 6/6 pval = 0.015
+    4:56:13 AM p 7/7 pval = 0.0070
+
+Original vs Sample16\Sample16_2.wav
+Playback Range: 03.224 to 08.832
+    2:27:39 PM p 1/1 pval = 0.5
+    2:27:44 PM p 2/2 pval = 0.25
+    2:27:51 PM p 3/3 pval = 0.125
+    2:28:02 PM p 4/4 pval = 0.062
+    2:28:06 PM p 5/5 pval = 0.031
+
+Original vs Sample16\Sample16_3.wav
+Playback Range: 03.224 to 08.832
+    2:26:15 PM p 1/1 pval = 0.5
+    2:26:19 PM p 2/2 pval = 0.25
+    2:26:23 PM p 3/3 pval = 0.125
+    2:26:30 PM p 4/4 pval = 0.062
+    2:26:35 PM p 5/5 pval = 0.031
+

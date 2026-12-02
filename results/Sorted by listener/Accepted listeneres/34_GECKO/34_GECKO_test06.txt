@@ -1,0 +1,180 @@
+ABC/HR for Java, Version 0.53a, 06 August 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample06\Sample06_5.wav
+2R = Sample06\Sample06_4.wav
+3L = Sample06\Sample06_2.wav
+4L = Sample06\Sample06_1.wav
+5R = Sample06\Sample06_6.wav
+6L = Sample06\Sample06_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Would have expected to be able to pick them apart on the sibilance right at the beginning. This part already has a weird sound especially on the left channel. But there is only a very slight difference on sample 1 at this part. Too fatigued to pay the same attention to samples 2, 3 and 6.
+
+After a revisit ABXing 2, 3 and 6 on the starting sibilance was doable but the artifact is benign IMO. 4 seems to have this too.
+---------------------------------------
+1L File: Sample06\Sample06_5.wav
+1L Rating: 4.0
+1L Comment: hm, ABX seems to be a sensitive instrument. I forced myself through 40 trials and would have been delighted to score 30/40. But here it says 38/40. focus was on the sibilance in the first second. not sure what is different, perhaps the highs are a tiny bit muted due to lowpass or some type of phasing?
+---------------------------------------
+2R File: Sample06\Sample06_4.wav
+2R Rating: 4.0
+2R Comment: The sibilance at the start seems slightly lowpassed.
+---------------------------------------
+3L File: Sample06\Sample06_2.wav
+3L Rating: 4.0
+3L Comment: The sibilance at the start seems slightly lowpassed.
+---------------------------------------
+4L File: Sample06\Sample06_1.wav
+4L Rating: 2.5
+4L Comment: lacks air. strange metallic ringing around "for THE MAN to pour [...] before _I_ even" and others. the original has some noise going on there as well but is less metallic. generally this sounds a little metallic.
+---------------------------------------
+5R File: Sample06\Sample06_6.wav
+5R Rating: 1.0
+5R Comment: low anchor
+---------------------------------------
+6L File: Sample06\Sample06_3.wav
+6L Rating: 4.0
+6L Comment: The sibilance at the start seems slightly lowpassed.
+---------------------------------------
+
+ABX Results:
+Original vs Sample06\Sample06_5.wav
+    38 out of 40, pval < 0.001
+Original vs Sample06\Sample06_3.wav
+    12 out of 12, pval < 0.001
+Original vs Sample06\Sample06_2.wav
+    17 out of 20, pval = 0.0010
+Original vs Sample06\Sample06_4.wav
+    18 out of 20, pval < 0.001
+Original vs Sample06\Sample06_1.wav
+    12 out of 12, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample06\Sample06_5.wav
+Playback Range: 00.000 to 18.853
+    11:25:15 AM p 1/1 pval = 0.5
+    11:25:17 AM p 2/2 pval = 0.25
+    11:25:24 AM f 2/3 pval = 0.5
+    11:25:35 AM p 3/4 pval = 0.312
+    11:25:37 AM p 4/5 pval = 0.187
+    11:25:39 AM f 4/6 pval = 0.343
+    11:25:48 AM p 5/7 pval = 0.226
+    11:25:51 AM p 6/8 pval = 0.144
+    11:25:57 AM p 7/9 pval = 0.089
+    11:26:00 AM p 8/10 pval = 0.054
+Playback Range: 00.000 to 01.225
+    11:26:18 AM p 9/11 pval = 0.032
+    11:26:27 AM p 10/12 pval = 0.019
+Playback Range: 00.000 to 18.853
+    11:27:06 AM p 11/13 pval = 0.011
+    11:27:07 AM p 12/14 pval = 0.0060
+    11:27:15 AM p 13/15 pval = 0.0030
+    11:27:35 AM p 14/16 pval = 0.0020
+Playback Range: 00.000 to 00.728
+    11:27:56 AM p 15/17 pval = 0.0010
+    11:27:59 AM p 16/18 pval < 0.001
+    11:28:16 AM p 17/19 pval < 0.001
+    11:28:33 AM p 18/20 pval < 0.001
+    11:28:36 AM p 19/21 pval < 0.001
+    11:28:40 AM p 20/22 pval < 0.001
+    11:28:42 AM p 21/23 pval < 0.001
+    11:28:44 AM p 22/24 pval < 0.001
+    11:28:46 AM p 23/25 pval < 0.001
+    11:28:55 AM p 24/26 pval < 0.001
+    11:29:14 AM p 25/27 pval < 0.001
+    11:29:23 AM p 26/28 pval < 0.001
+    11:29:48 AM p 27/29 pval < 0.001
+    11:30:00 AM p 28/30 pval < 0.001
+    11:30:15 AM p 29/31 pval < 0.001
+    11:30:30 AM p 30/32 pval < 0.001
+    11:31:02 AM p 31/33 pval < 0.001
+    11:31:15 AM p 32/34 pval < 0.001
+    11:31:31 AM p 33/35 pval < 0.001
+    11:31:56 AM p 34/36 pval < 0.001
+    11:32:01 AM p 35/37 pval < 0.001
+    11:32:06 AM p 36/38 pval < 0.001
+    11:32:09 AM p 37/39 pval < 0.001
+    11:32:14 AM p 38/40 pval < 0.001
+
+Original vs Sample06\Sample06_3.wav
+Playback Range: 00.000 to 18.853
+    2:13:11 PM p 1/1 pval = 0.5
+    2:13:16 PM p 2/2 pval = 0.25
+    2:13:22 PM p 3/3 pval = 0.125
+    2:13:25 PM p 4/4 pval = 0.062
+    2:13:28 PM p 5/5 pval = 0.031
+    2:13:31 PM p 6/6 pval = 0.015
+    2:13:33 PM p 7/7 pval = 0.0070
+    2:13:36 PM p 8/8 pval = 0.0030
+    2:13:39 PM p 9/9 pval = 0.0010
+    2:13:48 PM p 10/10 pval < 0.001
+    2:14:00 PM p 11/11 pval < 0.001
+    2:14:08 PM p 12/12 pval < 0.001
+
+Original vs Sample06\Sample06_2.wav
+Playback Range: 00.000 to 18.853
+    2:10:59 PM p 1/1 pval = 0.5
+    2:11:01 PM p 2/2 pval = 0.25
+    2:11:03 PM p 3/3 pval = 0.125
+    2:11:06 PM p 4/4 pval = 0.062
+    2:11:09 PM p 5/5 pval = 0.031
+    2:11:13 PM p 6/6 pval = 0.015
+    2:11:18 PM p 7/7 pval = 0.0070
+    2:11:20 PM p 8/8 pval = 0.0030
+    2:11:23 PM f 8/9 pval = 0.019
+    2:11:26 PM f 8/10 pval = 0.054
+    2:11:29 PM p 9/11 pval = 0.032
+    2:11:32 PM p 10/12 pval = 0.019
+    2:11:35 PM p 11/13 pval = 0.011
+    2:11:39 PM p 12/14 pval = 0.0060
+    2:11:41 PM p 13/15 pval = 0.0030
+    2:11:44 PM f 13/16 pval = 0.01
+    2:11:49 PM p 14/17 pval = 0.0060
+    2:11:56 PM p 15/18 pval = 0.0030
+    2:11:59 PM p 16/19 pval = 0.0020
+    2:12:08 PM p 17/20 pval = 0.0010
+
+Original vs Sample06\Sample06_4.wav
+Playback Range: 00.000 to 18.853
+    11:39:59 AM p 1/1 pval = 0.5
+    11:40:01 AM p 2/2 pval = 0.25
+    11:40:13 AM p 3/3 pval = 0.125
+    2:08:25 PM p 4/4 pval = 0.062
+    2:08:29 PM f 4/5 pval = 0.187
+    2:08:34 PM p 5/6 pval = 0.109
+    2:08:37 PM p 6/7 pval = 0.062
+    2:08:41 PM p 7/8 pval = 0.035
+    2:08:45 PM p 8/9 pval = 0.019
+    2:08:47 PM p 9/10 pval = 0.01
+    2:08:48 PM p 10/11 pval = 0.0050
+    2:08:50 PM p 11/12 pval = 0.0030
+    2:08:51 PM f 11/13 pval = 0.011
+    2:08:56 PM p 12/14 pval = 0.0060
+    2:08:59 PM p 13/15 pval = 0.0030
+    2:09:02 PM p 14/16 pval = 0.0020
+    2:09:07 PM p 15/17 pval = 0.0010
+    2:09:12 PM p 16/18 pval < 0.001
+    2:09:13 PM p 17/19 pval < 0.001
+    2:09:17 PM p 18/20 pval < 0.001
+
+Original vs Sample06\Sample06_1.wav
+Playback Range: 16.006 to 18.853
+    9:34:49 AM p 1/1 pval = 0.5
+    9:34:55 AM p 2/2 pval = 0.25
+    9:35:01 AM p 3/3 pval = 0.125
+    9:35:08 AM p 4/4 pval = 0.062
+    9:35:16 AM p 5/5 pval = 0.031
+    9:35:22 AM p 6/6 pval = 0.015
+    9:35:27 AM p 7/7 pval = 0.0070
+    9:35:29 AM p 8/8 pval = 0.0030
+    9:35:30 AM p 9/9 pval = 0.0010
+    9:35:32 AM p 10/10 pval < 0.001
+    9:35:42 AM p 11/11 pval < 0.001
+    9:35:44 AM p 12/12 pval < 0.001
+

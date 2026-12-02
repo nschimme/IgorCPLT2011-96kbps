@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1R = Sample19\Sample19_1.wav
+2L = Sample19\Sample19_3.wav
+3L = Sample19\Sample19_2.wav
+4R = Sample19\Sample19_4.wav
+5R = Sample19\Sample19_5.wav
+6R = Sample19\Sample19_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+6R File: Sample19\Sample19_6.wav
+6R Rating: 3.3
+6R Comment: Slight aliasing on the cymbals at 8 or so
+---------------------------------------
+
+ABX Results:

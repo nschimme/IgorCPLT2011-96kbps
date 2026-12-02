@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1R = Sample02\Sample02_2.wav
+2L = Sample02\Sample02_1.wav
+3R = Sample02\Sample02_6.wav
+4R = Sample02\Sample02_4.wav
+5R = Sample02\Sample02_5.wav
+6L = Sample02\Sample02_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Apart from that one codec, I can't tell the samples apart.
+---------------------------------------
+3R File: Sample02\Sample02_6.wav
+3R Rating: 2.0
+3R Comment: Aliasing, the whole thing
+---------------------------------------
+
+ABX Results:

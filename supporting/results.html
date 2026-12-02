@@ -1,0 +1,176 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html><head>
+    <meta content="text/html; charset=iso-8859-1" http-equiv="content-type">
+    <title>Results of the public AAC listening test @ 96 kbps (July 2011)</title>
+  </head>
+  <body>
+    <h1>Results of the public AAC listening test @ 96 kbps (July 2011)</h1>
+    <hr>
+    <p>These are the summary results of the <a href="index.htm">AAC listening test @ 96 kbps</a>.</p>
+    <p>You can <a href="./miscellaneous/results.zip">download a ZIP file containing all results for all samples</a>.</p>
+    <p>
+      <b>How to interpret the plots:</b> Each plot is drawn with 5 codecs on the X axis and the rating given (1.0 to 5.0) on the Y axis.
+      The 95% confidence intervals are given on each plot.
+      The mean rating given to each codec is indicated by the middle point of each vertical line segment.
+      Each vertical line segment represents the 95% confidence interval (using ANOVA analysis) for each codec. This analysis is identical to the one used in previous listening tests.
+    </p>
+    <p>One codec can be said to be better than another with greater than 95% confidence if the bottom of its segment is at or above the top of the competing codec's line segment. Note that this is an <em>approximate analysis with some assumptions, notably that the listener gradings are normally distributed. A more reliable, almost assumption-free analysis (bootstrap) is below.</em></p>
+    <p><b>Important note:</b> These plots represent group preferences (for the particular group of people who participated in the test). Individual preferences vary somewhat. The best codec for a person is dependent on his own preferences and the type of music he prefers.</p>
+    <hr>
+    <h3>Plot of the complete result (20 samples, 280 results):</h3>
+    <p align="center"><a href="nonblocked_means_all.png"><img alt="Full plot" width="800" height="600" src="nonblocked_means_all.png"></a></p>
+    <h3>Closeup of the interesting results (20 samples, 280 results):</h3>
+    <p align="center"><a href="nonblocked_means.png"><img alt="Zoomed plot" width="800" height="600" src="nonblocked_means.png"></a></p>
+    <h3>Per-sample results</h3>
+    <p>A page with graphics for each sample individually <a href="samples.html">is here.</a></p>      <h3>Bitrate table</h3>
+    <p>The codecs and settings were calibrated to provide ~96kbps on a large variety of music.</p>
+    <p><img alt="Codec bitrates" src="http://s2.ipicture.ru/uploads/20110707/P1gi45j4.png"></p>
+    <p>These are the bitrates used by the codes for the samples in the test:</p>
+    <p></p><pre>	Sample   Length[s]  nero     QT CVBR  QT TVBR  FhG      CT CBR   Anchor
+	--------------------------------------------------------------------------
+	01       30         109      108      119      120      100      102
+	02        9          75       94       67       77      100       76
+	03       13          93      112      102       97      100      101
+	04       28         102       99       98      113      100      103
+	05       30          95       97       95       99      100       98
+	06       20          81       98       84       90      100      105
+	07       22         109      107      107      125      100      103
+	08       28          94      105       82       95      100       97
+	09        9          96       98       95      106      100      104
+	10       30          98      106      106      101      100       99
+	11       20          96       97       87      104      100      100
+	12       15         100      110      101      100      100      100
+	13       10         101      101      101       95      100       99
+	14       10          89       97       97      105      100      104
+	15       19         105      109      113      117      100      101
+	16       28          90       96       84       91      100      101
+	17       20         104       97       90      105      100      104
+	18       18          65       93       67       84      100      102
+	19       16         106       98       91      101      100       96
+	20       30          90       96       83       83      100       97
+	--------------------------------------------------------------------------
+	Mean     20.3        95-96   101       93-94   100-101  100      100    
+    </pre><p></p>
+    <h3><a href="http://www.sjeng.org/bootstrap.html">Bootstrap</a> analysis:</h3>
+    <p>
+    </p><pre>	bootstrap.py v1.0 2011-02-03
+	Copyright (C) 2011 Gian-Carlo Pascutto <gcp@sjeng.org>
+	License Affero GPL version 3 or later <http: www.gnu.org="" licenses="" agpl.html="">
+
+	Reading from: results_AAC_2011.txt
+	Read 6 treatments, 280 samples =&gt; 15 comparisons
+	Means:
+	    Nero      CVBR      TVBR       FhG        CT  low_anchor
+	   3.698     4.391     4.342     4.253     4.039     1.545
+
+	Unadjusted p-values:
+		  CVBR      TVBR      FhG       CT        low_anchor
+	Nero      0.000*    0.000*    0.000*    0.000*    0.000*
+	CVBR      -         0.128     0.002*    0.000*    0.000*
+	TVBR      -         -         0.059     0.000*    0.000*
+	FhG       -         -         -         0.000*    0.000*
+	CT        -         -         -         -         0.000*
+
+	CVBR is better than Nero (p=0.000)
+	TVBR is better than Nero (p=0.000)
+	FhG is better than Nero (p=0.000)
+	FhG is worse than CVBR (p=0.002)
+	CT is better than Nero (p=0.000)
+	CT is worse than CVBR (p=0.000)
+	CT is worse than TVBR (p=0.000)
+	CT is worse than FhG (p=0.000)
+	low_anchor is worse than Nero (p=0.000)
+	low_anchor is worse than CVBR (p=0.000)
+	low_anchor is worse than TVBR (p=0.000)
+	low_anchor is worse than FhG (p=0.000)
+	low_anchor is worse than CT (p=0.000)
+
+	p-values adjusted for multiple comparison:
+		  CVBR      TVBR      FhG       CT        low_anchor
+	Nero      0.000*    0.000*    0.000*    0.000*    0.000*
+	CVBR      -         0.130     0.005*    0.000*    0.000*
+	TVBR      -         -         0.107     0.000*    0.000*
+	FhG       -         -         -         0.000*    0.000*
+	CT        -         -         -         -         0.000*
+
+	CVBR is better than Nero (p=0.000)
+	TVBR is better than Nero (p=0.000)
+	FhG is better than Nero (p=0.000)
+	FhG is worse than CVBR (p=0.005)
+	CT is better than Nero (p=0.000)
+	CT is worse than CVBR (p=0.000)
+	CT is worse than TVBR (p=0.000)
+	CT is worse than FhG (p=0.000)
+	low_anchor is worse than Nero (p=0.000)
+	low_anchor is worse than CVBR (p=0.000)
+	low_anchor is worse than TVBR (p=0.000)
+	low_anchor is worse than FhG (p=0.000)
+	low_anchor is worse than CT (p=0.000)
+    </http:></gcp@sjeng.org></pre>
+    <p></p>
+    <h3><a href="http://ff123.net/friedman/stats.html">ANOVA</a> analysis:</h3>
+    <p>
+    </p><pre>	FRIEDMAN version 1.24 (Jan 17, 2002) http://ff123.net/
+	Blocked ANOVA analysis
+
+	Number of listeners: 280
+	Critical significance:  0.05
+	Significance of data: 0.00E+00 (highly significant)
+	---------------------------------------------------------------
+	ANOVA Table for Randomized Block Designs Using Ratings
+
+	Source of         Degrees     Sum of    Mean
+	variation         of Freedom  squares   Square    F      p
+
+	Total             1679        3200.32
+	Testers (blocks)   279        1020.15
+	Codecs eval'd        5        1666.66  333.33   905.53  0.00E+00
+	Error             1395         513.51    0.37
+	---------------------------------------------------------------
+	Fisher's protected LSD for ANOVA:   0.101
+
+	Means:
+
+	CVBR     TVBR     FhG      CT       Nero     low_anch 
+	  4.39     4.34     4.25     4.04     3.70     1.55   
+
+	---------------------------- p-value Matrix ---------------------------
+
+		 TVBR     FhG      CT       Nero     low_anch 
+	CVBR     0.333    0.007*   0.000*   0.000*   0.000*   
+	TVBR              0.084    0.000*   0.000*   0.000*   
+	FhG                        0.000*   0.000*   0.000*   
+	CT                                  0.000*   0.000*   
+	Nero                                         0.000*   
+	-----------------------------------------------------------------------
+
+	CVBR is better than FhG, CT, Nero, low_anchor
+	TVBR is better than CT, Nero, low_anchor
+	FhG is better than CT, Nero, low_anchor
+	CT is better than Nero, low_anchor
+	Nero is better than low_anchor
+    </pre>
+    <h3>Notes:</h3>
+<p>
+The graphs are a simple ANOVA analysis over all submitted and valid
+results. This is compatible with the graphs of previous listening tests,
+but should only be considered as a visual support for the real analysis.
+</p><p>
+For a correct calculation of the statistical probability, and to see if
+one can safely make any conclusions, one has to refer to the bootstrap
+output. 
+</p>
+<h3>Post-screening:</h3>
+<p>
+Invalid results were discarded according to the following criteria, which were made public at the beginning of the test:
+</p><ul>
+<li>If the listener ranked the reference worse than 4.5 on a sample, the listener's results for that sample were discarded.</li>
+<li>If the listener ranked the low anchor at 5.0 on a sample, the listener's results for that sample were discarded.</li>
+<li>If the listener ranked the reference below 5.0 on 3 or more samples, all of that listener's results were discarded.</li>
+</ul>
+<p></p>
+<h3>Contact</h3>
+<p>IgorC: <a href="mailto:igoruso@gmail.com">igoruso@gmail.com</a></p>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;f94f8736e57c4aeaa6c05aac5cce8408&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+</body></html>

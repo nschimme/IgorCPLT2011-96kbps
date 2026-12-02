@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1L = Sample08\Sample08_4.wav
+2L = Sample08\Sample08_5.wav
+3L = Sample08\Sample08_6.wav
+4L = Sample08\Sample08_3.wav
+5L = Sample08\Sample08_1.wav
+6L = Sample08\Sample08_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+3L File: Sample08\Sample08_6.wav
+3L Rating: 3.6
+3L Comment: Aliasing at 17.06
+---------------------------------------
+
+ABX Results:

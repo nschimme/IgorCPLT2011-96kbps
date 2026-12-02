@@ -1,0 +1,104 @@
+ABC/HR for Java, Version 0.53a, 21 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample14\Sample14_1.wav
+2R = Sample14\Sample14_3.wav
+3L = Sample14\Sample14_4.wav
+4R = Sample14\Sample14_5.wav
+5L = Sample14\Sample14_6.wav
+6R = Sample14\Sample14_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Nice to have a sample I can pick out!
+
+It seems to be the "blatting" that is confusing the encoders
+---------------------------------------
+1L File: Sample14\Sample14_1.wav
+1L Rating: 3.8
+1L Comment: abx 5/5 on low notes
+---------------------------------------
+2R File: Sample14\Sample14_3.wav
+2R Rating: 3.8
+2R Comment: abx 5/5
+
+no worse than sample 1 really
+---------------------------------------
+3L File: Sample14\Sample14_4.wav
+3L Rating: 4.1
+3L Comment: abx 4/5 only so gave a better score than 1 and 2
+---------------------------------------
+4R File: Sample14\Sample14_5.wav
+4R Rating: 3.7
+4R Comment: abx 5/5
+
+more annoying than others to me
+---------------------------------------
+5L File: Sample14\Sample14_6.wav
+5L Rating: 1.2
+5L Comment: 
+---------------------------------------
+6R File: Sample14\Sample14_2.wav
+6R Rating: 3.8
+6R Comment: abx 5/5
+
+buzzing
+---------------------------------------
+
+ABX Results:
+Original vs Sample14\Sample14_2.wav
+    5 out of 5, pval = 0.031
+Original vs Sample14\Sample14_5.wav
+    5 out of 5, pval = 0.031
+Original vs Sample14\Sample14_4.wav
+    4 out of 5, pval = 0.187
+Original vs Sample14\Sample14_3.wav
+    5 out of 5, pval = 0.031
+Original vs Sample14\Sample14_1.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs Sample14\Sample14_2.wav
+Playback Range: 01.517 to 02.453
+    3:02:15 PM p 1/1 pval = 0.5
+    3:02:27 PM p 2/2 pval = 0.25
+    3:02:31 PM p 3/3 pval = 0.125
+    3:02:36 PM p 4/4 pval = 0.062
+    3:02:41 PM p 5/5 pval = 0.031
+
+Original vs Sample14\Sample14_5.wav
+Playback Range: 01.517 to 02.453
+    3:04:59 PM p 1/1 pval = 0.5
+    3:05:06 PM p 2/2 pval = 0.25
+    3:05:10 PM p 3/3 pval = 0.125
+    3:05:16 PM p 4/4 pval = 0.062
+    3:05:19 PM p 5/5 pval = 0.031
+
+Original vs Sample14\Sample14_4.wav
+Playback Range: 04.694 to 06.879
+    2:55:16 PM p 1/1 pval = 0.5
+    2:55:40 PM p 2/2 pval = 0.25
+    2:56:04 PM p 3/3 pval = 0.125
+    2:56:27 PM p 4/4 pval = 0.062
+    2:56:35 PM f 4/5 pval = 0.187
+
+Original vs Sample14\Sample14_3.wav
+Playback Range: 01.361 to 02.538
+    2:51:59 PM p 1/1 pval = 0.5
+    2:52:20 PM p 2/2 pval = 0.25
+    2:52:29 PM p 3/3 pval = 0.125
+    2:52:41 PM p 4/4 pval = 0.062
+    2:52:52 PM p 5/5 pval = 0.031
+
+Original vs Sample14\Sample14_1.wav
+Playback Range: 01.361 to 02.538
+    2:48:09 PM p 1/1 pval = 0.5
+    2:48:19 PM p 2/2 pval = 0.25
+    2:48:31 PM p 3/3 pval = 0.125
+    2:48:39 PM p 4/4 pval = 0.062
+    2:48:55 PM p 5/5 pval = 0.031
+

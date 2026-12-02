@@ -1,0 +1,197 @@
+ABC/HR for Java, Version 0.53a, 21 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1R = Sample03\Sample03_4.wav
+2L = Sample03\Sample03_3.wav
+3R = Sample03\Sample03_6.wav
+4L = Sample03\Sample03_5.wav
+5L = Sample03\Sample03_2.wav
+6R = Sample03\Sample03_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Wow, I didn't expect such distortions (noise) when I first listened this sample. Nice catch :)
+
+None of these encodings are good to my ears. Sound quality is strongly corrupted by the encoding process. It's also hard for me to make a distinction between them ; I guess it's possible but it would take too much energy. I rather give them the same grade. The 6th competitor is nevertheless weeker: more noise during the intro, and obvious lowpass on the second part.
+
+After ABXing, I had to change my mind. #6 is not weaker than #1. I was unable to get a positive score while training and quickly gave up. #2 appeared to be a better reference. Now I can ABX this encoding against #1, #4 & #6, but difference is too tiny to get a significant score while ABXing #2 vs #5.
+
+Last attempt on ABX module: I can finally notice a quite clear difference between #1 and #6. And I prefer the sound quality of  #6. There's additional noise on the high-pitched instrument. I'm sure that #6 has less HF content, but on #1 these high frequencies are not pleasant at all.
+
+#4 sounds like #2.
+---------------------------------------
+1R File: Sample03\Sample03_4.wav
+1R Rating: 1.5
+1R Comment: 
+---------------------------------------
+2L File: Sample03\Sample03_3.wav
+2L Rating: 2.5
+2L Comment: 
+---------------------------------------
+3R File: Sample03\Sample03_6.wav
+3R Rating: 1.0
+3R Comment: 
+---------------------------------------
+4L File: Sample03\Sample03_5.wav
+4L Rating: 1.5
+4L Comment: 
+---------------------------------------
+5L File: Sample03\Sample03_2.wav
+5L Rating: 2.5
+5L Comment: 
+---------------------------------------
+6R File: Sample03\Sample03_1.wav
+6R Rating: 1.8
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample03\Sample03_3.wav
+    8 out of 8, pval = 0.0030
+Sample03\Sample03_3.wav vs Sample03\Sample03_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample03\Sample03_4.wav
+    8 out of 8, pval = 0.0030
+Sample03\Sample03_3.wav vs Sample03\Sample03_5.wav
+    10 out of 10, pval < 0.001
+Sample03\Sample03_4.wav vs Sample03\Sample03_3.wav
+    7 out of 8, pval = 0.035
+Original vs Sample03\Sample03_6.wav
+    2 out of 2, pval = 0.25
+Sample03\Sample03_3.wav vs Sample03\Sample03_2.wav
+    7 out of 10, pval = 0.171
+Sample03\Sample03_4.wav vs Sample03\Sample03_1.wav
+    9 out of 10, pval = 0.01
+Original vs Sample03\Sample03_5.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample03\Sample03_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample03\Sample03_2.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample03\Sample03_3.wav
+Playback Range: 00.000 to 12.072
+    9:48:29 AM p 1/1 pval = 0.5
+    9:48:31 AM p 2/2 pval = 0.25
+    9:48:33 AM p 3/3 pval = 0.125
+    9:48:35 AM p 4/4 pval = 0.062
+    9:48:36 AM p 5/5 pval = 0.031
+    9:48:38 AM p 6/6 pval = 0.015
+    9:48:40 AM p 7/7 pval = 0.0070
+    9:48:43 AM p 8/8 pval = 0.0030
+
+Sample03\Sample03_3.wav vs Sample03\Sample03_1.wav
+Playback Range: 08.604 to 10.328
+    9:56:58 AM p 1/1 pval = 0.5
+    9:57:01 AM p 2/2 pval = 0.25
+    9:57:08 AM p 3/3 pval = 0.125
+    9:57:13 AM p 4/4 pval = 0.062
+    9:57:18 AM p 5/5 pval = 0.031
+    9:57:22 AM p 6/6 pval = 0.015
+    9:57:27 AM p 7/7 pval = 0.0070
+    9:57:32 AM p 8/8 pval = 0.0030
+
+Original vs Sample03\Sample03_4.wav
+Playback Range: 00.000 to 12.072
+    9:48:02 AM p 1/1 pval = 0.5
+    9:48:05 AM p 2/2 pval = 0.25
+    9:48:07 AM p 3/3 pval = 0.125
+    9:48:09 AM p 4/4 pval = 0.062
+    9:48:11 AM p 5/5 pval = 0.031
+    9:48:13 AM p 6/6 pval = 0.015
+    9:48:15 AM p 7/7 pval = 0.0070
+    9:48:17 AM p 8/8 pval = 0.0030
+
+Sample03\Sample03_3.wav vs Sample03\Sample03_5.wav
+Playback Range: 08.604 to 10.328
+    9:59:45 AM p 1/1 pval = 0.5
+    9:59:49 AM p 2/2 pval = 0.25
+    9:59:56 AM p 3/3 pval = 0.125
+    10:00:00 AM p 4/4 pval = 0.062
+    10:00:22 AM p 5/5 pval = 0.031
+    10:00:33 AM p 6/6 pval = 0.015
+    10:00:38 AM p 7/7 pval = 0.0070
+    10:00:45 AM p 8/8 pval = 0.0030
+    10:00:49 AM p 9/9 pval = 0.0010
+    10:00:52 AM p 10/10 pval < 0.001
+
+Sample03\Sample03_4.wav vs Sample03\Sample03_3.wav
+Playback Range: 08.604 to 10.328
+    9:58:36 AM p 1/1 pval = 0.5
+    9:58:43 AM p 2/2 pval = 0.25
+    9:58:47 AM p 3/3 pval = 0.125
+    9:58:51 AM p 4/4 pval = 0.062
+    9:58:56 AM f 4/5 pval = 0.187
+    9:58:59 AM p 5/6 pval = 0.109
+    9:59:03 AM p 6/7 pval = 0.062
+    9:59:06 AM p 7/8 pval = 0.035
+
+Original vs Sample03\Sample03_6.wav
+Playback Range: 00.000 to 12.072
+    9:48:50 AM p 1/1 pval = 0.5
+    9:48:53 AM p 2/2 pval = 0.25
+
+Sample03\Sample03_3.wav vs Sample03\Sample03_2.wav
+Playback Range: 09.605 to 10.792
+    10:02:13 AM p 1/1 pval = 0.5
+    10:02:18 AM p 2/2 pval = 0.25
+    10:02:22 AM p 3/3 pval = 0.125
+    10:02:27 AM p 4/4 pval = 0.062
+    10:02:32 AM f 4/5 pval = 0.187
+    10:02:42 AM f 4/6 pval = 0.343
+    10:02:46 AM p 5/7 pval = 0.226
+    10:02:50 AM p 6/8 pval = 0.144
+    10:02:55 AM p 7/9 pval = 0.089
+    10:02:59 AM f 7/10 pval = 0.171
+
+Sample03\Sample03_4.wav vs Sample03\Sample03_1.wav
+Playback Range: 09.605 to 10.792
+    10:06:37 AM p 1/1 pval = 0.5
+    10:06:40 AM p 2/2 pval = 0.25
+    10:06:43 AM p 3/3 pval = 0.125
+    10:06:45 AM p 4/4 pval = 0.062
+    10:06:47 AM p 5/5 pval = 0.031
+    10:06:58 AM p 6/6 pval = 0.015
+    10:07:01 AM p 7/7 pval = 0.0070
+    10:07:03 AM f 7/8 pval = 0.035
+    10:07:06 AM p 8/9 pval = 0.019
+    10:07:08 AM p 9/10 pval = 0.01
+
+Original vs Sample03\Sample03_5.wav
+Playback Range: 00.000 to 12.072
+    9:49:06 AM p 1/1 pval = 0.5
+    9:49:08 AM p 2/2 pval = 0.25
+    9:49:10 AM p 3/3 pval = 0.125
+    9:49:12 AM p 4/4 pval = 0.062
+    9:49:14 AM p 5/5 pval = 0.031
+    9:49:16 AM p 6/6 pval = 0.015
+    9:49:17 AM p 7/7 pval = 0.0070
+    9:49:19 AM p 8/8 pval = 0.0030
+
+Original vs Sample03\Sample03_1.wav
+Playback Range: 00.000 to 12.072
+    9:49:46 AM p 1/1 pval = 0.5
+    9:49:48 AM p 2/2 pval = 0.25
+    9:49:50 AM p 3/3 pval = 0.125
+    9:49:52 AM p 4/4 pval = 0.062
+    9:49:54 AM p 5/5 pval = 0.031
+    9:49:56 AM p 6/6 pval = 0.015
+    9:49:57 AM p 7/7 pval = 0.0070
+    9:49:59 AM p 8/8 pval = 0.0030
+
+Original vs Sample03\Sample03_2.wav
+Playback Range: 00.000 to 12.072
+    9:49:25 AM p 1/1 pval = 0.5
+    9:49:27 AM p 2/2 pval = 0.25
+    9:49:29 AM p 3/3 pval = 0.125
+    9:49:31 AM p 4/4 pval = 0.062
+    9:49:32 AM p 5/5 pval = 0.031
+    9:49:34 AM p 6/6 pval = 0.015
+    9:49:36 AM p 7/7 pval = 0.0070
+    9:49:37 AM p 8/8 pval = 0.0030
+

@@ -1,0 +1,124 @@
+ABC/HR for Java, Version 0.53a, 23 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1R = Sample19\Sample19_1.wav
+2R = Sample19\Sample19_6.wav
+3L = Sample19\Sample19_2.wav
+4R = Sample19\Sample19_4.wav
+5R = Sample19\Sample19_3.wav
+6L = Sample19\Sample19_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: First listening:
+#1, #2 (anchor) and #5 are definitely worse.
+#3 is rather close to transparency and worries me a bit on cymbals. It's followed by #6 and by #4 (which is clearly less satisfying on cymbals).
+
+After ABX.
+Nothing comes close to transparency after all. #3 is much easier to ABX than what I thought. All encodings suffers on cymbals, and I can perceive lowpass on the best encodings (#3 & #4) on this instrument. Cycmbals produces a kind of distortion which is unpleasant on each encoding.
+---------------------------------------
+1R File: Sample19\Sample19_1.wav
+1R Rating: 2.0
+1R Comment: stronger lowpass than competitors. Artifacts are also strong.
+---------------------------------------
+2R File: Sample19\Sample19_6.wav
+2R Rating: 1.0
+2R Comment: 
+---------------------------------------
+3L File: Sample19\Sample19_2.wav
+3L Rating: 3.5
+3L Comment: Cymbals are not satisfying; otherwise it's artifact-free.
+---------------------------------------
+4R File: Sample19\Sample19_4.wav
+4R Rating: 3.0
+4R Comment: Obviously lowpassed cymbals. Slightly distorted too. I found the sound quality rather good on first listening. But after ABX I'm less enthousiast.
+---------------------------------------
+5R File: Sample19\Sample19_3.wav
+5R Rating: 1.5
+5R Comment: Cymbals are highly distorted. This disturbs me much more than #1 and its lowpass+artifacts.
+---------------------------------------
+6L File: Sample19\Sample19_5.wav
+6L Rating: 2.5
+6L Comment: not excellent, but listenable. Unsharp drums, cymbals are clearly noisier, but it's not unatural (unlike #5 & #1).
+---------------------------------------
+
+ABX Results:
+Original vs Sample19\Sample19_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample19\Sample19_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample19\Sample19_5.wav
+    12 out of 12, pval < 0.001
+Original vs Sample19\Sample19_2.wav
+    11 out of 12, pval = 0.0030
+Original vs Sample19\Sample19_1.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample19\Sample19_4.wav
+Playback Range: 07.006 to 09.038
+    10:57:09 AM p 1/1 pval = 0.5
+    10:57:11 AM p 2/2 pval = 0.25
+    10:57:14 AM p 3/3 pval = 0.125
+    10:57:16 AM p 4/4 pval = 0.062
+    10:57:18 AM p 5/5 pval = 0.031
+    10:57:20 AM p 6/6 pval = 0.015
+    10:57:22 AM p 7/7 pval = 0.0070
+    10:57:24 AM p 8/8 pval = 0.0030
+
+Original vs Sample19\Sample19_3.wav
+Playback Range: 07.006 to 09.038
+    10:51:57 AM p 1/1 pval = 0.5
+    10:51:59 AM p 2/2 pval = 0.25
+    10:52:01 AM p 3/3 pval = 0.125
+    10:52:03 AM p 4/4 pval = 0.062
+    10:52:06 AM p 5/5 pval = 0.031
+    10:52:08 AM p 6/6 pval = 0.015
+    10:52:10 AM p 7/7 pval = 0.0070
+    10:52:12 AM p 8/8 pval = 0.0030
+
+Original vs Sample19\Sample19_5.wav
+Playback Range: 07.006 to 09.038
+    10:52:32 AM p 1/1 pval = 0.5
+    10:52:35 AM p 2/2 pval = 0.25
+    10:52:43 AM p 3/3 pval = 0.125
+    10:52:52 AM p 4/4 pval = 0.062
+    10:53:29 AM p 5/5 pval = 0.031
+    10:53:32 AM p 6/6 pval = 0.015
+    10:53:34 AM p 7/7 pval = 0.0070
+    10:53:37 AM p 8/8 pval = 0.0030
+    10:53:40 AM p 9/9 pval = 0.0010
+    10:53:43 AM p 10/10 pval < 0.001
+    10:53:45 AM p 11/11 pval < 0.001
+    10:53:47 AM p 12/12 pval < 0.001
+
+Original vs Sample19\Sample19_2.wav
+Playback Range: 07.006 to 09.038
+    11:00:11 AM p 1/1 pval = 0.5
+    11:00:13 AM p 2/2 pval = 0.25
+    11:00:16 AM p 3/3 pval = 0.125
+    11:00:22 AM p 4/4 pval = 0.062
+    11:00:24 AM p 5/5 pval = 0.031
+    11:00:27 AM p 6/6 pval = 0.015
+    11:00:33 AM p 7/7 pval = 0.0070
+    11:00:36 AM p 8/8 pval = 0.0030
+    11:00:38 AM f 8/9 pval = 0.019
+    11:00:44 AM p 9/10 pval = 0.01
+    11:00:57 AM p 10/11 pval = 0.0050
+    11:01:00 AM p 11/12 pval = 0.0030
+
+Original vs Sample19\Sample19_1.wav
+Playback Range: 07.006 to 09.038
+    10:50:55 AM p 1/1 pval = 0.5
+    10:50:57 AM p 2/2 pval = 0.25
+    10:50:59 AM p 3/3 pval = 0.125
+    10:51:01 AM p 4/4 pval = 0.062
+    10:51:04 AM p 5/5 pval = 0.031
+    10:51:05 AM p 6/6 pval = 0.015
+    10:51:08 AM p 7/7 pval = 0.0070
+    10:51:10 AM p 8/8 pval = 0.0030
+

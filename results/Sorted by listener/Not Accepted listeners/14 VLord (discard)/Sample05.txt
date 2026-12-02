@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1R = Sample05\Sample05_2.wav
+2L = Sample05\Sample05_3.wav
+3R = Sample05\Sample05_6.wav
+4L = Sample05\Sample05_5.wav
+5R = Sample05\Sample05_4.wav
+6R = Sample05\Sample05_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+3R File: Sample05\Sample05_6.wav
+3R Rating: 4.6
+3R Comment: Slight aliasing in the chimes. I think. I might be going mad.
+---------------------------------------
+
+ABX Results:

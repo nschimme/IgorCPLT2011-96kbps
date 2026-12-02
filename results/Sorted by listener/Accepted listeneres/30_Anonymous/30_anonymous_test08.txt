@@ -1,0 +1,87 @@
+ABC/HR for Java, Version 0.53a, 03 ?????? 2011
+Testname: 
+
+Tester: 
+
+1L = Sample08\Sample08_2.wav
+2L = Sample08\Sample08_6.wav
+3R = Sample08\Sample08_3.wav
+4L = Sample08\Sample08_5.wav
+5L = Sample08\Sample08_1.wav
+6R = Sample08\Sample08_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+2L File: Sample08\Sample08_6.wav
+2L Rating: 1.0
+2L Comment: 
+---------------------------------------
+4L File: Sample08\Sample08_5.wav
+4L Rating: 3.5
+4L Comment: 
+---------------------------------------
+5L File: Sample08\Sample08_1.wav
+5L Rating: 4.0
+5L Comment: 
+---------------------------------------
+6R File: Sample08\Sample08_4.wav
+6R Rating: 4.3
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample08\Sample08_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample08\Sample08_6.wav
+    5 out of 5, pval = 0.031
+Original vs Sample08\Sample08_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample08\Sample08_5.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample08\Sample08_1.wav
+Playback Range: 03.846 to 06.410
+    4:04:29 PM p 1/1 pval = 0.5
+    4:04:33 PM p 2/2 pval = 0.25
+    4:04:36 PM p 3/3 pval = 0.125
+    4:04:44 PM p 4/4 pval = 0.062
+    4:04:47 PM p 5/5 pval = 0.031
+    4:04:51 PM p 6/6 pval = 0.015
+    4:04:54 PM p 7/7 pval = 0.0070
+    4:04:58 PM p 8/8 pval = 0.0030
+
+Original vs Sample08\Sample08_6.wav
+Playback Range: 00.000 to 26.678
+    6:34:21 AM p 1/1 pval = 0.5
+    6:34:23 AM p 2/2 pval = 0.25
+    6:34:25 AM p 3/3 pval = 0.125
+    6:34:28 AM p 4/4 pval = 0.062
+    6:34:30 AM p 5/5 pval = 0.031
+
+Original vs Sample08\Sample08_4.wav
+Playback Range: 03.846 to 06.410
+    4:06:35 PM p 1/1 pval = 0.5
+    4:06:41 PM p 2/2 pval = 0.25
+    4:06:52 PM p 3/3 pval = 0.125
+    4:06:55 PM p 4/4 pval = 0.062
+    4:07:04 PM p 5/5 pval = 0.031
+    4:07:13 PM p 6/6 pval = 0.015
+    4:07:16 PM p 7/7 pval = 0.0070
+    4:07:25 PM p 8/8 pval = 0.0030
+
+Original vs Sample08\Sample08_5.wav
+Playback Range: 03.846 to 06.410
+    4:03:13 PM p 1/1 pval = 0.5
+    4:03:17 PM p 2/2 pval = 0.25
+    4:03:20 PM p 3/3 pval = 0.125
+    4:03:23 PM p 4/4 pval = 0.062
+    4:03:26 PM p 5/5 pval = 0.031
+    4:03:33 PM p 6/6 pval = 0.015
+    4:03:36 PM p 7/7 pval = 0.0070
+    4:03:39 PM p 8/8 pval = 0.0030
+

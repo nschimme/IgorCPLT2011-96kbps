@@ -1,0 +1,41 @@
+ABC/HR for Java, Version 0.53a, 21 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample13\Sample13_6.wav
+2R = Sample13\Sample13_2.wav
+3L = Sample13\Sample13_5.wav
+4L = Sample13\Sample13_4.wav
+5L = Sample13\Sample13_3.wav
+6R = Sample13\Sample13_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: spent over 1 hour.
+
+low anchor is only really easy one for me.
+---------------------------------------
+1L File: Sample13\Sample13_6.wav
+1L Rating: 2.1
+1L Comment: 
+---------------------------------------
+2R File: Sample13\Sample13_2.wav
+2R Rating: 4.7
+2R Comment: 
+---------------------------------------
+3L File: Sample13\Sample13_5.wav
+3L Rating: 4.3
+3L Comment: 
+---------------------------------------
+4L File: Sample13\Sample13_4.wav
+4L Rating: 4.6
+4L Comment: 
+---------------------------------------
+6R File: Sample13\Sample13_1.wav
+6R Rating: 4.7
+6R Comment: 
+---------------------------------------
+
+ABX Results:

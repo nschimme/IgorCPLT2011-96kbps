@@ -1,0 +1,58 @@
+ABC/HR for Java, Version 0.53a, 30 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1R = Sample15\Sample15_4.wav
+2R = Sample15\Sample15_6.wav
+3R = Sample15\Sample15_2.wav
+4L = Sample15\Sample15_1.wav
+5L = Sample15\Sample15_5.wav
+6R = Sample15\Sample15_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Mostly the hi-hat "tchick" becomes "shtchog". Somewhat difficult to grade since various different effects can be witnessed in various combinations.
+---------------------------------------
+1R File: Sample15\Sample15_4.wav
+1R Rating: 3.3
+1R Comment: lowpass, smearing and some warble after snare.
+---------------------------------------
+2R File: Sample15\Sample15_6.wav
+2R Rating: 1.0
+2R Comment: low anchor being himself
+---------------------------------------
+3R File: Sample15\Sample15_2.wav
+3R Rating: 3.3
+3R Comment: lowpass and smearing of hi-hats. seems to be less warble affected but maybe it's my imagination.
+---------------------------------------
+4L File: Sample15\Sample15_1.wav
+4L Rating: 2.0
+4L Comment: noticeable lowpass and pretty ugly smearing of hi-hats and snare. warble comparable to sample 5.
+---------------------------------------
+5L File: Sample15\Sample15_5.wav
+5L Rating: 2.6
+5L Comment: lowpass and ugly warble in the highs in the parts between cymbal hits (simliar to low anchor but less bad).
+---------------------------------------
+6R File: Sample15\Sample15_3.wav
+6R Rating: 3.7
+6R Comment: lowpass and slight smearing. this seems to be the best of the bunch. however after ABXing, one becomes more aware of the artifacts.
+---------------------------------------
+
+ABX Results:
+Original vs Sample15\Sample15_3.wav
+    7 out of 7, pval = 0.0070
+
+
+---- Detailed ABX results ----
+Original vs Sample15\Sample15_3.wav
+Playback Range: 10.835 to 13.862
+    3:10:42 PM p 1/1 pval = 0.5
+    3:10:46 PM p 2/2 pval = 0.25
+    3:10:52 PM p 3/3 pval = 0.125
+    3:10:55 PM p 4/4 pval = 0.062
+    3:10:59 PM p 5/5 pval = 0.031
+    3:11:07 PM p 6/6 pval = 0.015
+    3:11:18 PM p 7/7 pval = 0.0070
+

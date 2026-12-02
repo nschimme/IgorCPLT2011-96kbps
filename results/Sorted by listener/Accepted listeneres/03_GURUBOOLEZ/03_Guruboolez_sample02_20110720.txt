@@ -1,0 +1,112 @@
+ABC/HR for Java, Version 0.53a, 20 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1R = Sample02\Sample02_1.wav
+2L = Sample02\Sample02_3.wav
+3R = Sample02\Sample02_4.wav
+4R = Sample02\Sample02_6.wav
+5R = Sample02\Sample02_2.wav
+6R = Sample02\Sample02_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: This time, two encodings are really poor, and there are now three encodings that are considerably better. Among this group, I'm unable to differenciate for sure #3 & #5. #3 sounds a bit better, but I can't ABX the difference.
+---------------------------------------
+1R File: Sample02\Sample02_1.wav
+1R Rating: 1.3
+1R Comment: Everything is smeared: the guitar, and the castanets. The worse competitor
+---------------------------------------
+2L File: Sample02\Sample02_3.wav
+2L Rating: 3.0
+2L Comment: this one is not bad. Artefacts reach the lowest level but I'm annoying by the general tone of this encoding. Consequence of a stronger lowpass?
+---------------------------------------
+3R File: Sample02\Sample02_4.wav
+3R Rating: 3.5
+3R Comment: 
+---------------------------------------
+4R File: Sample02\Sample02_6.wav
+4R Rating: 1.0
+4R Comment: 
+---------------------------------------
+5R File: Sample02\Sample02_2.wav
+5R Rating: 3.5
+5R Comment: 
+---------------------------------------
+6R File: Sample02\Sample02_5.wav
+6R Rating: 1.5
+6R Comment: the first guitar note is much sharper than #1. Castanets too (less "shhhh" noise) but distortions ("piou-piou" sound) is as high.
+It's better than #1, but still ugly.
+---------------------------------------
+
+ABX Results:
+Original vs Sample02\Sample02_2.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample02\Sample02_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample02\Sample02_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample02\Sample02_5.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample02\Sample02_4.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample02\Sample02_2.wav
+Playback Range: 00.000 to 08.195
+    2:56:31 PM p 1/1 pval = 0.5
+    2:56:35 PM p 2/2 pval = 0.25
+    2:56:39 PM p 3/3 pval = 0.125
+    2:56:44 PM p 4/4 pval = 0.062
+    2:56:47 PM p 5/5 pval = 0.031
+    2:56:51 PM p 6/6 pval = 0.015
+    2:56:55 PM p 7/7 pval = 0.0070
+    2:57:00 PM p 8/8 pval = 0.0030
+
+Original vs Sample02\Sample02_3.wav
+Playback Range: 00.000 to 08.195
+    2:54:20 PM p 1/1 pval = 0.5
+    2:54:25 PM p 2/2 pval = 0.25
+    2:54:31 PM p 3/3 pval = 0.125
+    2:54:36 PM p 4/4 pval = 0.062
+    2:54:40 PM p 5/5 pval = 0.031
+    2:54:45 PM p 6/6 pval = 0.015
+    2:54:49 PM p 7/7 pval = 0.0070
+    2:54:54 PM p 8/8 pval = 0.0030
+
+Original vs Sample02\Sample02_1.wav
+Playback Range: 00.000 to 08.195
+    2:53:27 PM p 1/1 pval = 0.5
+    2:53:33 PM p 2/2 pval = 0.25
+    2:53:38 PM p 3/3 pval = 0.125
+    2:53:45 PM p 4/4 pval = 0.062
+    2:53:51 PM p 5/5 pval = 0.031
+    2:53:57 PM p 6/6 pval = 0.015
+    2:54:01 PM p 7/7 pval = 0.0070
+    2:54:05 PM p 8/8 pval = 0.0030
+
+Original vs Sample02\Sample02_5.wav
+Playback Range: 00.000 to 08.195
+    2:57:20 PM p 1/1 pval = 0.5
+    2:57:24 PM p 2/2 pval = 0.25
+    2:57:28 PM p 3/3 pval = 0.125
+    2:57:35 PM p 4/4 pval = 0.062
+    2:57:39 PM p 5/5 pval = 0.031
+    2:57:48 PM p 6/6 pval = 0.015
+    2:57:53 PM p 7/7 pval = 0.0070
+    2:57:58 PM p 8/8 pval = 0.0030
+
+Original vs Sample02\Sample02_4.wav
+Playback Range: 00.000 to 08.195
+    2:55:27 PM p 1/1 pval = 0.5
+    2:55:32 PM p 2/2 pval = 0.25
+    2:55:38 PM p 3/3 pval = 0.125
+    2:55:42 PM p 4/4 pval = 0.062
+    2:55:46 PM p 5/5 pval = 0.031
+    2:55:51 PM p 6/6 pval = 0.015
+    2:55:55 PM p 7/7 pval = 0.0070
+    2:55:59 PM p 8/8 pval = 0.0030
+

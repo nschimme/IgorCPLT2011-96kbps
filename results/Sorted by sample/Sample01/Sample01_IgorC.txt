@@ -1,0 +1,75 @@
+ABC/HR for Java, Version 0.53a, 18 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = Sample01\Sample01_3.wav
+2R = Sample01\Sample01_6.wav
+3L = Sample01\Sample01_2.wav
+4L = Sample01\Sample01_1.wav
+5L = Sample01\Sample01_4.wav
+6L = Sample01\Sample01_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+2R File: Sample01\Sample01_6.wav
+2R Rating: 1.0
+2R Comment: 
+---------------------------------------
+3L File: Sample01\Sample01_2.wav
+3L Rating: 3.5
+3L Comment: It started well but something has happened to piano later.
+---------------------------------------
+4L File: Sample01\Sample01_1.wav
+4L Rating: 2.7
+4L Comment: Metalic Smearing.
+---------------------------------------
+5L File: Sample01\Sample01_4.wav
+5L Rating: 3.0
+5L Comment: some displacement of stereo + some noise on piano
+---------------------------------------
+6L File: Sample01\Sample01_5.wav
+6L Rating: 2.5
+6L Comment: Crispy sound + smearing
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_3.wav
+    4 out of 5, pval = 0.187
+Original vs Sample01\Sample01_2.wav
+    5 out of 5, pval = 0.031
+Original vs Sample01\Sample01_4.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_3.wav
+Playback Range: 06.323 to 12.214
+    7:38:52 PM p 1/1 pval = 0.5
+Playback Range: 15.735 to 18.027
+    7:45:00 PM p 2/2 pval = 0.25
+    7:45:05 PM p 3/3 pval = 0.125
+    7:45:07 PM f 3/4 pval = 0.312
+    7:45:09 PM p 4/5 pval = 0.187
+
+Original vs Sample01\Sample01_2.wav
+Playback Range: 00.000 to 28.976
+    7:18:29 PM p 1/1 pval = 0.5
+    7:18:53 PM p 2/2 pval = 0.25
+Playback Range: 16.448 to 28.874
+    7:20:48 PM p 3/3 pval = 0.125
+Playback Range: 04.786 to 11.050
+    7:21:36 PM p 4/4 pval = 0.062
+    7:21:40 PM p 5/5 pval = 0.031
+
+Original vs Sample01\Sample01_4.wav
+Playback Range: 00.000 to 04.547
+    7:13:54 PM p 1/1 pval = 0.5
+    7:13:57 PM p 2/2 pval = 0.25
+    7:14:01 PM p 3/3 pval = 0.125
+    7:14:04 PM p 4/4 pval = 0.062
+    7:14:07 PM p 5/5 pval = 0.031
+

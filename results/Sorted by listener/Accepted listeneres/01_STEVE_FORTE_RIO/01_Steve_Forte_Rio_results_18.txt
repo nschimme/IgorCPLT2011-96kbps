@@ -1,0 +1,74 @@
+ABC/HR for Java, Version 0.53a, 25 ???? 2011
+Testname: 
+
+Tester: Steve Forte Rio
+
+1L = Sample18\Sample18_6.wav
+2R = Sample18\Sample18_5.wav
+3L = Sample18\Sample18_3.wav
+4L = Sample18\Sample18_4.wav
+5R = Sample18\Sample18_1.wav
+6R = Sample18\Sample18_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample18\Sample18_6.wav
+1L Rating: 1.4
+1L Comment: 
+---------------------------------------
+5R File: Sample18\Sample18_1.wav
+5R Rating: 3.8
+5R Comment: 
+---------------------------------------
+6R File: Sample18\Sample18_2.wav
+6R Rating: 4.5
+6R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample18\Sample18_3.wav
+    5 out of 8, pval = 0.363
+Original vs Sample18\Sample18_5.wav
+    4 out of 7, pval = 0.5
+Original vs Sample18\Sample18_2.wav
+    8 out of 9, pval = 0.019
+
+
+---- Detailed ABX results ----
+Original vs Sample18\Sample18_3.wav
+Playback Range: 06.821 to 09.859
+    11:15:05 AM p 1/1 pval = 0.5
+    11:15:08 AM p 2/2 pval = 0.25
+    11:15:11 AM p 3/3 pval = 0.125
+    11:15:22 AM f 3/4 pval = 0.312
+    11:15:33 AM p 4/5 pval = 0.187
+    11:15:36 AM f 4/6 pval = 0.343
+    11:15:38 AM f 4/7 pval = 0.5
+    11:15:41 AM p 5/8 pval = 0.363
+
+Original vs Sample18\Sample18_5.wav
+Playback Range: 01.668 to 04.944
+    11:17:41 AM p 1/1 pval = 0.5
+    11:17:49 AM p 2/2 pval = 0.25
+    11:17:52 AM p 3/3 pval = 0.125
+    11:17:59 AM f 3/4 pval = 0.312
+    11:18:02 AM f 3/5 pval = 0.5
+    11:18:06 AM p 4/6 pval = 0.343
+    11:18:10 AM f 4/7 pval = 0.5
+
+Original vs Sample18\Sample18_2.wav
+Playback Range: 00.000 to 16.949
+    11:11:16 AM p 1/1 pval = 0.5
+Playback Range: 06.731 to 10.187
+    11:11:45 AM p 2/2 pval = 0.25
+    11:11:48 AM p 3/3 pval = 0.125
+    11:11:52 AM p 4/4 pval = 0.062
+    11:11:55 AM p 5/5 pval = 0.031
+    11:11:59 AM f 5/6 pval = 0.109
+    11:12:02 AM p 6/7 pval = 0.062
+    11:12:07 AM p 7/8 pval = 0.035
+    11:12:10 AM p 8/9 pval = 0.019
+

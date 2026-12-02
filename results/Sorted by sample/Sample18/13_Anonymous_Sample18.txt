@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 Juli 2011
+Testname: 
+
+Tester: 
+
+1R = Sample18\Sample18_1.wav
+2L = Sample18\Sample18_3.wav
+3L = Sample18\Sample18_4.wav
+4L = Sample18\Sample18_2.wav
+5L = Sample18\Sample18_5.wav
+6R = Sample18\Sample18_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+6R File: Sample18\Sample18_6.wav
+6R Rating: 3.0
+6R Comment: 
+---------------------------------------
+
+ABX Results:

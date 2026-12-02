@@ -1,0 +1,135 @@
+ABC/HR for Java, Version 0.53a, 14 August 2011
+Testname: 
+
+Tester: /mnt
+
+1R = Sample01\Sample01_2.wav
+2R = Sample01\Sample01_6.wav
+3R = Sample01\Sample01_4.wav
+4L = Sample01\Sample01_5.wav
+5L = Sample01\Sample01_3.wav
+6R = Sample01\Sample01_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: All samples have tonility noise artifacts during the piano on the left channel at 0:04 - 0:10.
+---------------------------------------
+1R File: Sample01\Sample01_2.wav
+1R Rating: 3.0
+1R Comment: 
+---------------------------------------
+2R File: Sample01\Sample01_6.wav
+2R Rating: 1.0
+2R Comment: 
+---------------------------------------
+3R File: Sample01\Sample01_4.wav
+3R Rating: 3.5
+3R Comment: 
+---------------------------------------
+4L File: Sample01\Sample01_5.wav
+4L Rating: 3.0
+4L Comment: 
+---------------------------------------
+5L File: Sample01\Sample01_3.wav
+5L Rating: 4.0
+5L Comment: 
+---------------------------------------
+6R File: Sample01\Sample01_1.wav
+6R Rating: 2.0
+6R Comment: Horrid flanging disortion on right channel.
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_1.wav
+    10 out of 10, pval < 0.001
+Original vs Sample01\Sample01_6.wav
+    10 out of 10, pval < 0.001
+Original vs Sample01\Sample01_2.wav
+    9 out of 10, pval = 0.01
+Original vs Sample01\Sample01_3.wav
+    9 out of 10, pval = 0.01
+Original vs Sample01\Sample01_5.wav
+    10 out of 10, pval < 0.001
+Original vs Sample01\Sample01_4.wav
+    9 out of 9, pval = 0.0010
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_1.wav
+Playback Range: 04.786 to 10.694
+    6:51:51 PM p 1/1 pval = 0.5
+    6:51:54 PM p 2/2 pval = 0.25
+    6:51:58 PM p 3/3 pval = 0.125
+    6:52:01 PM p 4/4 pval = 0.062
+    6:52:06 PM p 5/5 pval = 0.031
+    6:52:08 PM p 6/6 pval = 0.015
+    6:52:13 PM p 7/7 pval = 0.0070
+    6:52:15 PM p 8/8 pval = 0.0030
+    6:52:18 PM p 9/9 pval = 0.0010
+    6:52:20 PM p 10/10 pval < 0.001
+
+Original vs Sample01\Sample01_6.wav
+Playback Range: 04.786 to 10.694
+    6:43:53 PM p 1/1 pval = 0.5
+    6:43:56 PM p 2/2 pval = 0.25
+    6:43:58 PM p 3/3 pval = 0.125
+    6:44:01 PM p 4/4 pval = 0.062
+    6:44:04 PM p 5/5 pval = 0.031
+    6:44:06 PM p 6/6 pval = 0.015
+    6:44:08 PM p 7/7 pval = 0.0070
+    6:44:10 PM p 8/8 pval = 0.0030
+    6:44:13 PM p 9/9 pval = 0.0010
+    6:44:15 PM p 10/10 pval < 0.001
+
+Original vs Sample01\Sample01_2.wav
+Playback Range: 04.786 to 10.694
+    6:43:03 PM p 1/1 pval = 0.5
+    6:43:06 PM f 1/2 pval = 0.75
+    6:43:12 PM p 2/3 pval = 0.5
+    6:43:16 PM p 3/4 pval = 0.312
+    6:43:18 PM p 4/5 pval = 0.187
+    6:43:25 PM p 5/6 pval = 0.109
+    6:43:28 PM p 6/7 pval = 0.062
+    6:43:31 PM p 7/8 pval = 0.035
+    6:43:34 PM p 8/9 pval = 0.019
+    6:43:38 PM p 9/10 pval = 0.01
+
+Original vs Sample01\Sample01_3.wav
+Playback Range: 04.786 to 10.694
+    6:49:37 PM p 1/1 pval = 0.5
+    6:49:41 PM p 2/2 pval = 0.25
+    6:49:45 PM p 3/3 pval = 0.125
+    6:49:49 PM p 4/4 pval = 0.062
+    6:49:55 PM p 5/5 pval = 0.031
+    6:49:59 PM f 5/6 pval = 0.109
+    6:50:02 PM p 6/7 pval = 0.062
+    6:50:05 PM p 7/8 pval = 0.035
+    6:50:11 PM p 8/9 pval = 0.019
+    6:50:22 PM p 9/10 pval = 0.01
+
+Original vs Sample01\Sample01_5.wav
+Playback Range: 04.786 to 10.694
+    6:47:19 PM p 1/1 pval = 0.5
+    6:47:23 PM p 2/2 pval = 0.25
+    6:47:29 PM p 3/3 pval = 0.125
+    6:47:33 PM p 4/4 pval = 0.062
+    6:47:36 PM p 5/5 pval = 0.031
+    6:47:39 PM p 6/6 pval = 0.015
+    6:47:45 PM p 7/7 pval = 0.0070
+    6:47:50 PM p 8/8 pval = 0.0030
+    6:47:53 PM p 9/9 pval = 0.0010
+    6:47:59 PM p 10/10 pval < 0.001
+
+Original vs Sample01\Sample01_4.wav
+Playback Range: 04.786 to 10.694
+    6:45:39 PM p 1/1 pval = 0.5
+    6:45:45 PM p 2/2 pval = 0.25
+    6:46:15 PM p 3/3 pval = 0.125
+    6:46:18 PM p 4/4 pval = 0.062
+    6:46:26 PM p 5/5 pval = 0.031
+    6:46:30 PM p 6/6 pval = 0.015
+    6:46:33 PM p 7/7 pval = 0.0070
+    6:46:38 PM p 8/8 pval = 0.0030
+    6:46:43 PM p 9/9 pval = 0.0010
+

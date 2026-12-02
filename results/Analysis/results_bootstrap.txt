@@ -1,0 +1,54 @@
+python bootstrap.py --blocked --compare-all -p 100000 -s 100000 results_AAC_2011.txt
+bootstrap.py v1.0 2011-02-03
+Copyright (C) 2011 Gian-Carlo Pascutto <gcp@sjeng.org>
+License Affero GPL version 3 or later <http://www.gnu.org/licenses/agpl.html>
+
+Reading from: results_AAC_2011.txt
+Read 6 treatments, 280 samples => 15 comparisons
+Means:
+    Nero      CVBR      TVBR       FhG        CT  low_anchor
+   3.698     4.391     4.342     4.253     4.039     1.545
+
+Unadjusted p-values:
+          CVBR      TVBR      FhG       CT        low_anchor
+Nero      0.000*    0.000*    0.000*    0.000*    0.000*
+CVBR      -         0.128     0.002*    0.000*    0.000*
+TVBR      -         -         0.059     0.000*    0.000*
+FhG       -         -         -         0.000*    0.000*
+CT        -         -         -         -         0.000*
+
+CVBR is better than Nero (p=0.000)
+TVBR is better than Nero (p=0.000)
+FhG is better than Nero (p=0.000)
+FhG is worse than CVBR (p=0.002)
+CT is better than Nero (p=0.000)
+CT is worse than CVBR (p=0.000)
+CT is worse than TVBR (p=0.000)
+CT is worse than FhG (p=0.000)
+low_anchor is worse than Nero (p=0.000)
+low_anchor is worse than CVBR (p=0.000)
+low_anchor is worse than TVBR (p=0.000)
+low_anchor is worse than FhG (p=0.000)
+low_anchor is worse than CT (p=0.000)
+
+p-values adjusted for multiple comparison:
+          CVBR      TVBR      FhG       CT        low_anchor
+Nero      0.000*    0.000*    0.000*    0.000*    0.000*
+CVBR      -         0.130     0.005*    0.000*    0.000*
+TVBR      -         -         0.107     0.000*    0.000*
+FhG       -         -         -         0.000*    0.000*
+CT        -         -         -         -         0.000*
+
+CVBR is better than Nero (p=0.000)
+TVBR is better than Nero (p=0.000)
+FhG is better than Nero (p=0.000)
+FhG is worse than CVBR (p=0.005)
+CT is better than Nero (p=0.000)
+CT is worse than CVBR (p=0.000)
+CT is worse than TVBR (p=0.000)
+CT is worse than FhG (p=0.000)
+low_anchor is worse than Nero (p=0.000)
+low_anchor is worse than CVBR (p=0.000)
+low_anchor is worse than TVBR (p=0.000)
+low_anchor is worse than FhG (p=0.000)
+low_anchor is worse than CT (p=0.000)

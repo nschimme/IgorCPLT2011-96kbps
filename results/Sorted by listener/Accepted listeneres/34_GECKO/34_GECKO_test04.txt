@@ -1,0 +1,128 @@
+ABC/HR for Java, Version 0.53a, 31 Juli 2011
+Testname: 
+
+Tester: Gecko
+
+1L = Sample04\Sample04_1.wav
+2L = Sample04\Sample04_5.wav
+3L = Sample04\Sample04_4.wav
+4R = Sample04\Sample04_6.wav
+5L = Sample04\Sample04_3.wav
+6R = Sample04\Sample04_2.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: the snare especially at 13.2s gives them all away, probably due to lowpassing.
+---------------------------------------
+1L File: Sample04\Sample04_1.wav
+1L Rating: 2.5
+1L Comment: bad smearing of snares and slight warble in the lead.
+---------------------------------------
+2L File: Sample04\Sample04_5.wav
+2L Rating: 3.0
+2L Comment: the hi-hats seem to move to the center a bit. i have been on the lookout for stereo imaging problems but this is one of the rare occasions i could spot one.
+---------------------------------------
+3L File: Sample04\Sample04_4.wav
+3L Rating: 3.5
+3L Comment: this one seems to do better on the stereo imaging.
+---------------------------------------
+4R File: Sample04\Sample04_6.wav
+4R Rating: 1.0
+4R Comment: low anchor? he's done worse.
+---------------------------------------
+5L File: Sample04\Sample04_3.wav
+5L Rating: 3.0
+5L Comment: the hi-hats seem to move to the center a bit.
+---------------------------------------
+6R File: Sample04\Sample04_2.wav
+6R Rating: 3.0
+6R Comment: the hi-hats seem to move to the center a bit
+---------------------------------------
+
+ABX Results:
+Original vs Sample04\Sample04_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample04\Sample04_2.wav
+    13 out of 13, pval < 0.001
+Original vs Sample04\Sample04_4.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample04\Sample04_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample04\Sample04_5.wav
+    20 out of 20, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample04\Sample04_1.wav
+Playback Range: 13.212 to 13.905
+    11:58:46 AM p 1/1 pval = 0.5
+    11:58:48 AM p 2/2 pval = 0.25
+    11:58:49 AM p 3/3 pval = 0.125
+    11:58:51 AM p 4/4 pval = 0.062
+    11:58:53 AM p 5/5 pval = 0.031
+    11:58:55 AM p 6/6 pval = 0.015
+    11:58:57 AM p 7/7 pval = 0.0070
+    11:58:59 AM p 8/8 pval = 0.0030
+
+Original vs Sample04\Sample04_2.wav
+Playback Range: 13.212 to 13.905
+    12:01:52 PM p 1/1 pval = 0.5
+    12:01:57 PM p 2/2 pval = 0.25
+    12:02:00 PM p 3/3 pval = 0.125
+    12:02:01 PM p 4/4 pval = 0.062
+    12:02:04 PM p 5/5 pval = 0.031
+    12:02:10 PM p 6/6 pval = 0.015
+    12:02:14 PM p 7/7 pval = 0.0070
+    12:02:18 PM p 8/8 pval = 0.0030
+    12:02:20 PM p 9/9 pval = 0.0010
+    12:02:23 PM p 10/10 pval < 0.001
+    12:02:25 PM p 11/11 pval < 0.001
+    12:02:28 PM p 12/12 pval < 0.001
+    12:02:33 PM p 13/13 pval < 0.001
+
+Original vs Sample04\Sample04_4.wav
+Playback Range: 13.212 to 13.905
+    12:00:23 PM p 1/1 pval = 0.5
+    12:00:35 PM p 2/2 pval = 0.25
+    12:00:38 PM p 3/3 pval = 0.125
+    12:00:41 PM p 4/4 pval = 0.062
+    12:00:44 PM p 5/5 pval = 0.031
+    12:00:48 PM p 6/6 pval = 0.015
+    12:00:57 PM p 7/7 pval = 0.0070
+    12:01:00 PM p 8/8 pval = 0.0030
+
+Original vs Sample04\Sample04_3.wav
+Playback Range: 13.212 to 13.905
+    12:01:18 PM p 1/1 pval = 0.5
+    12:01:23 PM p 2/2 pval = 0.25
+    12:01:26 PM p 3/3 pval = 0.125
+    12:01:29 PM p 4/4 pval = 0.062
+    12:01:32 PM p 5/5 pval = 0.031
+    12:01:34 PM p 6/6 pval = 0.015
+    12:01:38 PM p 7/7 pval = 0.0070
+    12:01:41 PM p 8/8 pval = 0.0030
+
+Original vs Sample04\Sample04_5.wav
+Playback Range: 13.212 to 13.905
+    11:59:09 AM p 1/1 pval = 0.5
+    11:59:12 AM p 2/2 pval = 0.25
+    11:59:16 AM p 3/3 pval = 0.125
+    11:59:18 AM p 4/4 pval = 0.062
+    11:59:20 AM p 5/5 pval = 0.031
+    11:59:21 AM p 6/6 pval = 0.015
+    11:59:23 AM p 7/7 pval = 0.0070
+    11:59:25 AM p 8/8 pval = 0.0030
+    11:59:26 AM p 9/9 pval = 0.0010
+    11:59:28 AM p 10/10 pval < 0.001
+    11:59:31 AM p 11/11 pval < 0.001
+    11:59:33 AM p 12/12 pval < 0.001
+    11:59:35 AM p 13/13 pval < 0.001
+    11:59:39 AM p 14/14 pval < 0.001
+    11:59:42 AM p 15/15 pval < 0.001
+    11:59:44 AM p 16/16 pval < 0.001
+    11:59:47 AM p 17/17 pval < 0.001
+    11:59:53 AM p 18/18 pval < 0.001
+    11:59:55 AM p 19/19 pval < 0.001
+    11:59:58 AM p 20/20 pval < 0.001
+

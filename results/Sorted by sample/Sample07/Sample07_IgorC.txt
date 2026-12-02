@@ -1,0 +1,43 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: IgorC
+
+1R = ..\ABC-HR_bin\Sample07\Sample07_1.wav
+2L = ..\ABC-HR_bin\Sample07\Sample07_4.wav
+3R = ..\ABC-HR_bin\Sample07\Sample07_6.wav
+4R = ..\ABC-HR_bin\Sample07\Sample07_3.wav
+5R = ..\ABC-HR_bin\Sample07\Sample07_2.wav
+6R = ..\ABC-HR_bin\Sample07\Sample07_5.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1R File: ..\ABC-HR_bin\Sample07\Sample07_1.wav
+1R Rating: 3.0
+1R Comment: colored noise in left channel
+---------------------------------------
+2L File: ..\ABC-HR_bin\Sample07\Sample07_4.wav
+2L Rating: 4.0
+2L Comment: 
+---------------------------------------
+3R File: ..\ABC-HR_bin\Sample07\Sample07_6.wav
+3R Rating: 1.0
+3R Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample07\Sample07_3.wav
+4R Rating: 3.5
+4R Comment: 
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample07\Sample07_2.wav
+5R Rating: 3.8
+5R Comment: flanging
+---------------------------------------
+6R File: ..\ABC-HR_bin\Sample07\Sample07_5.wav
+6R Rating: 2.5
+6R Comment: strong wavt artifacts.
+---------------------------------------
+
+ABX Results:

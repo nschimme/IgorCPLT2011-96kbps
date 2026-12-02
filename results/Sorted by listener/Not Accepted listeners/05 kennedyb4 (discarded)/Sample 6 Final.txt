@@ -1,0 +1,27 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1L = Sample06\Sample06_5.wav
+2R = Sample06\Sample06_2.wav
+3R = Sample06\Sample06_1.wav
+4R = Sample06\Sample06_4.wav
+5L = Sample06\Sample06_6.wav
+6R = Sample06\Sample06_3.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Low anchor bombs but others difficult.I focused on sibilance and echo decay initially
+
+cannot even hear lowpass
+
+total of 1 hour spent
+---------------------------------------
+5L File: Sample06\Sample06_6.wav
+5L Rating: 1.0
+5L Comment: 
+---------------------------------------
+
+ABX Results:

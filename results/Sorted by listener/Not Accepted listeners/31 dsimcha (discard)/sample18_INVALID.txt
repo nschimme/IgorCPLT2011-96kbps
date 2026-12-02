@@ -1,0 +1,35 @@
+ABC/HR for Java, Version 0.53a, 03 August 2011
+Testname: 
+
+Tester: dsimcha
+
+1R = Sample18\Sample18_5.wav
+2L = Sample18\Sample18_4.wav
+3L = Sample18\Sample18_1.wav
+4R = Sample18\Sample18_3.wav
+5L = Sample18\Sample18_2.wav
+6R = Sample18\Sample18_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+1L File: Sample18\Sample18.wav
+1L Rating: 4.5
+1L Comment: A little HF distortion?
+---------------------------------------
+3L File: Sample18\Sample18_1.wav
+3L Rating: 2.5
+3L Comment: Severe lacking of high frequency.
+---------------------------------------
+4L File: Sample18\Sample18.wav
+4L Rating: 3.8
+4L Comment: Lacking HF.
+---------------------------------------
+6R File: Sample18\Sample18_6.wav
+6R Rating: 1.5
+6R Comment: Warbling, severe HF distortion.
+---------------------------------------
+
+ABX Results:

@@ -1,0 +1,23 @@
+ABC/HR for Java, Version 0.53a, 25 juillet 2011
+Testname: 
+
+Tester: VLord
+
+1L = Sample20\Sample20_5.wav
+2L = Sample20\Sample20_2.wav
+3L = Sample20\Sample20_4.wav
+4R = Sample20\Sample20_1.wav
+5R = Sample20\Sample20_3.wav
+6L = Sample20\Sample20_6.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: 
+---------------------------------------
+6L File: Sample20\Sample20_6.wav
+6L Rating: 1.1
+6L Comment: Aliasing on hihats all over town
+---------------------------------------
+
+ABX Results:

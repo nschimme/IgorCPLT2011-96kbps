@@ -1,0 +1,39 @@
+ABC/HR for Java, Version 0.53a, 20 July 2011
+Testname: 
+
+Tester: kennedyb4
+
+1R = Sample08\Sample08_5.wav
+2L = Sample08\Sample08_3.wav
+3R = Sample08\Sample08_6.wav
+4R = Sample08\Sample08_4.wav
+5L = Sample08\Sample08_2.wav
+6R = Sample08\Sample08_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Low anchor not as bad as earlier samples.
+
+Overall hard to pick out
+
+Guessing mostly
+---------------------------------------
+1R File: Sample08\Sample08_5.wav
+1R Rating: 4.6
+1R Comment: 
+---------------------------------------
+2R File: Sample08\Sample08.wav
+2R Rating: 4.8
+2R Comment: 
+---------------------------------------
+3R File: Sample08\Sample08_6.wav
+3R Rating: 2.6
+3R Comment: 
+---------------------------------------
+5R File: Sample08\Sample08.wav
+5R Rating: 4.7
+5R Comment: 
+---------------------------------------
+
+ABX Results:

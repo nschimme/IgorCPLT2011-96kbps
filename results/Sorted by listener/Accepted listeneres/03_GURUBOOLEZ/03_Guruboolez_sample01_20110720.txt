@@ -1,0 +1,151 @@
+ABC/HR for Java, Version 0.53a, 20 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1L = Sample01\Sample01_5.wav
+2R = Sample01\Sample01_1.wav
+3L = Sample01\Sample01_2.wav
+4L = Sample01\Sample01_3.wav
+5L = Sample01\Sample01_6.wav
+6R = Sample01\Sample01_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: Soundcard : basic NVidia "HD" chip
+Headphone : audio-technica ATH-A900
+___________
+20/07/2011. My first listening test since several years  oO
+
+I'll take my time.
+I start the listening at 4.45 (the reference sound sounds weird before)
+
+After 30 minutes, the test is over for this sample. Some thoughts : 
+
+1. there are too much competitors. Rating and ABXing them independently is not an issue (I can do this with 100 competitors in a single row). But rating each one according the the results of all other competitors is a nightmare. Fortunately, this sample is probably a discriminatory one (it's at least a difficult sample for encoders). 
+
+2. Two groups appeared: (#1, #2 & #3) and (#4 & #6). The first one offers a disappointing quality (I except something better from AAC in 2011) and I would say that #2 is the worst for this group. The second group is much more convincing. #4 & #6 are still not transparent, but quality is more than decent. #4 sounds slightly better than #6, and outperforms all other competitors.
+
+3. Low anchor is really low. I didn't bother ABX this one.
+
+4. Finally it wasn't so hard to perform a comparison again. I feared I lost all my skills. I probably unable to perform and succeed at high bitrate ABX tests but 96 kbps is defintely not a problem, at least with such nice and rich samples. 
+
+Thanks IgorC :-)
+---------------------------------------
+1L File: Sample01\Sample01_5.wav
+1L Rating: 2.0
+1L Comment: So this is my first prey since years... 
+Well, it doesn't sound good. Cymbals are badly distorted, and have the typical « lossy » sound that was already present since early MP3 days. Same kind of poor quality on Youtube.
+Disapointed quality. I hope to hear better competitors.
+---------------------------------------
+2R File: Sample01\Sample01_1.wav
+2R Rating: 1.5
+2R Comment: better than previous encoding, but far from transparency. Pre-echo is audible, and disturbing (it ruins preceived quality).
+
+Ater a second listening (and all ABX tests performed), this one sounds worse than the first encoding)
+---------------------------------------
+3L File: Sample01\Sample01_2.wav
+3L Rating: 2.0
+3L Comment: sounds a bit like sample 1, slightly less agressive distortions. But still ugly
+
+After a careful comparison, I change my mind. I can't really distinguish this one from the first sample. Same kind and/or level of distortion
+---------------------------------------
+4L File: Sample01\Sample01_3.wav
+4L Rating: 4.0
+4L Comment: Wow, this is much, much more acceptable. Not transparent, but rather correct for this bitrate.
+---------------------------------------
+5L File: Sample01\Sample01_6.wav
+5L Rating: 1.0
+5L Comment: low anchor. Below zero quality.
+---------------------------------------
+6R File: Sample01\Sample01_4.wav
+6R Rating: 3.8
+6R Comment: Sounds immediately as the second best encoding of this group. It's very similar to the 4th encoding.
+I succeed in ABX (8/10) which surprises me a bit. This one has some additional smearing on cymbals (tested against #4 on 10.63 - 12.86 segment).
+---------------------------------------
+
+ABX Results:
+Original vs Sample01\Sample01_4.wav
+    8 out of 8, pval = 0.0030
+Sample01\Sample01_3.wav vs Sample01\Sample01_4.wav
+    8 out of 10, pval = 0.054
+Original vs Sample01\Sample01_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample01\Sample01_2.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample01\Sample01_3.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample01\Sample01_5.wav
+    8 out of 8, pval = 0.0030
+
+
+---- Detailed ABX results ----
+Original vs Sample01\Sample01_4.wav
+Playback Range: 04.450 to 28.976
+    1:24:55 PM p 1/1 pval = 0.5
+    1:24:59 PM p 2/2 pval = 0.25
+    1:25:03 PM p 3/3 pval = 0.125
+    1:25:07 PM p 4/4 pval = 0.062
+    1:25:10 PM p 5/5 pval = 0.031
+    1:25:47 PM p 6/6 pval = 0.015
+    1:25:51 PM p 7/7 pval = 0.0070
+    1:25:54 PM p 8/8 pval = 0.0030
+
+Sample01\Sample01_3.wav vs Sample01\Sample01_4.wav
+Playback Range: 10.632 to 12.868
+    1:34:16 PM p 1/1 pval = 0.5
+    1:34:59 PM p 2/2 pval = 0.25
+    1:35:03 PM p 3/3 pval = 0.125
+    1:35:06 PM f 3/4 pval = 0.312
+    1:35:09 PM p 4/5 pval = 0.187
+    1:35:12 PM p 5/6 pval = 0.109
+    1:35:16 PM f 5/7 pval = 0.226
+    1:35:28 PM p 6/8 pval = 0.144
+    1:35:32 PM p 7/9 pval = 0.089
+    1:35:35 PM p 8/10 pval = 0.054
+
+Original vs Sample01\Sample01_1.wav
+Playback Range: 04.450 to 28.976
+    1:19:55 PM p 1/1 pval = 0.5
+    1:19:59 PM p 2/2 pval = 0.25
+    1:20:02 PM p 3/3 pval = 0.125
+    1:20:04 PM p 4/4 pval = 0.062
+    1:20:07 PM p 5/5 pval = 0.031
+    1:20:09 PM p 6/6 pval = 0.015
+    1:20:12 PM p 7/7 pval = 0.0070
+    1:20:14 PM p 8/8 pval = 0.0030
+
+Original vs Sample01\Sample01_2.wav
+Playback Range: 04.450 to 28.976
+    1:20:37 PM p 1/1 pval = 0.5
+    1:21:05 PM p 2/2 pval = 0.25
+    1:21:08 PM p 3/3 pval = 0.125
+    1:21:11 PM p 4/4 pval = 0.062
+    1:21:14 PM p 5/5 pval = 0.031
+    1:21:17 PM p 6/6 pval = 0.015
+    1:21:19 PM p 7/7 pval = 0.0070
+    1:21:21 PM p 8/8 pval = 0.0030
+
+Original vs Sample01\Sample01_3.wav
+Playback Range: 04.450 to 28.976
+    1:21:51 PM p 1/1 pval = 0.5
+    1:22:00 PM p 2/2 pval = 0.25
+    1:22:14 PM p 3/3 pval = 0.125
+    1:22:18 PM p 4/4 pval = 0.062
+    1:22:31 PM p 5/5 pval = 0.031
+    1:22:35 PM p 6/6 pval = 0.015
+    1:22:56 PM p 7/7 pval = 0.0070
+    1:23:00 PM p 8/8 pval = 0.0030
+
+Original vs Sample01\Sample01_5.wav
+Playback Range: 04.450 to 28.976
+    1:18:57 PM p 1/1 pval = 0.5
+    1:19:03 PM p 2/2 pval = 0.25
+    1:19:10 PM p 3/3 pval = 0.125
+    1:19:16 PM p 4/4 pval = 0.062
+    1:19:19 PM p 5/5 pval = 0.031
+    1:19:24 PM p 6/6 pval = 0.015
+    1:19:29 PM p 7/7 pval = 0.0070
+    1:19:32 PM p 8/8 pval = 0.0030
+

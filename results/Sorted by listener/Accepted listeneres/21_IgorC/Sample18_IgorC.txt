@@ -1,0 +1,76 @@
+ABC/HR for Java, Version 0.53a, 26 July 2011
+Testname: 
+
+Tester: IgorC
+
+1L = ..\ABC-HR_bin\Sample18\Sample18_6.wav
+2R = ..\ABC-HR_bin\Sample18\Sample18_5.wav
+3L = ..\ABC-HR_bin\Sample18\Sample18_2.wav
+4R = ..\ABC-HR_bin\Sample18\Sample18_1.wav
+5R = ..\ABC-HR_bin\Sample18\Sample18_3.wav
+6R = ..\ABC-HR_bin\Sample18\Sample18_4.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: I didn't bother much to ABX 2º.3º and 6º. Anyway the scores will be too high 4.8-4.9 (?) 
+Most important was to spot much more obvious artifcats of samples 4º and 5º.
+
+Some modern AAC encoders are good with speech at 96 kbps.
+---------------------------------------
+1L File: ..\ABC-HR_bin\Sample18\Sample18_6.wav
+1L Rating: 1.0
+1L Comment: 
+---------------------------------------
+4R File: ..\ABC-HR_bin\Sample18\Sample18_1.wav
+4R Rating: 3.5
+4R Comment: 
+---------------------------------------
+5R File: ..\ABC-HR_bin\Sample18\Sample18_3.wav
+5R Rating: 4.2
+5R Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs ..\ABC-HR_bin\Sample18\Sample18_2.wav
+    4 out of 5, pval = 0.187
+Original vs ..\ABC-HR_bin\Sample18\Sample18_1.wav
+    5 out of 5, pval = 0.031
+Original vs ..\ABC-HR_bin\Sample18\Sample18_4.wav
+    2 out of 3, pval = 0.5
+Original vs ..\ABC-HR_bin\Sample18\Sample18_3.wav
+    5 out of 5, pval = 0.031
+
+
+---- Detailed ABX results ----
+Original vs ..\ABC-HR_bin\Sample18\Sample18_2.wav
+Playback Range: 00.000 to 01.578
+    10:15:39 AM p 1/1 pval = 0.5
+    10:15:41 AM p 2/2 pval = 0.25
+    10:15:44 AM p 3/3 pval = 0.125
+Playback Range: 00.000 to 09.770
+    10:16:14 AM p 4/4 pval = 0.062
+    10:16:18 AM f 4/5 pval = 0.187
+
+Original vs ..\ABC-HR_bin\Sample18\Sample18_1.wav
+Playback Range: 13.940 to 16.949
+    10:03:21 AM p 1/1 pval = 0.5
+    10:03:24 AM p 2/2 pval = 0.25
+    10:03:57 AM p 3/3 pval = 0.125
+    10:04:00 AM p 4/4 pval = 0.062
+    10:04:02 AM p 5/5 pval = 0.031
+
+Original vs ..\ABC-HR_bin\Sample18\Sample18_4.wav
+Playback Range: 00.000 to 02.502
+    10:13:39 AM p 1/1 pval = 0.5
+    10:13:42 AM f 1/2 pval = 0.75
+    10:13:46 AM p 2/3 pval = 0.5
+
+Original vs ..\ABC-HR_bin\Sample18\Sample18_3.wav
+Playback Range: 13.940 to 16.949
+    10:05:51 AM p 1/1 pval = 0.5
+    10:05:55 AM p 2/2 pval = 0.25
+    10:05:58 AM p 3/3 pval = 0.125
+    10:06:05 AM p 4/4 pval = 0.062
+    10:06:37 AM p 5/5 pval = 0.031
+

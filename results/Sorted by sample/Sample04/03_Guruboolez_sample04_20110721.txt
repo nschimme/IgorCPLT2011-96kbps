@@ -1,0 +1,172 @@
+ABC/HR for Java, Version 0.53a, 21 juillet 2011
+Testname: 
+
+Tester: Francis (guruboolez)
+
+1L = Sample04\Sample04_5.wav
+2L = Sample04\Sample04_4.wav
+3R = Sample04\Sample04_6.wav
+4R = Sample04\Sample04_3.wav
+5R = Sample04\Sample04_2.wav
+6L = Sample04\Sample04_1.wav
+
+Ratings on a scale from 1.0 to 5.0
+
+---------------------------------------
+General Comments: first listening: it seems that there are two low anchors. One competitors totally fails on this sample. #6 is slightly better than #3 ; both are unlistenable.
+
+ABX tests: this sample, listened so many time, is really exhausting. Three encodings were rather hard to ABX. One (#5) was slightly easier. As one competitor failed, I can't be sure which one correspond to the low anchor. Therefore I ABXed all samples.
+
+Rather good performance for 96 kbps (1:15 reduction compared to the original).
+---------------------------------------
+1L File: Sample04\Sample04_5.wav
+1L Rating: 3.5
+1L Comment: I focused on something wrong during the beginning of the ABX test. I noticed my mistake after some trials ; that's why I extended the test up to 32 trials.
+---------------------------------------
+2L File: Sample04\Sample04_4.wav
+2L Rating: 4.0
+2L Comment: I have serious issues to keep concentrate during the ABX test. In this case, the result isn't good (but the distortions are still obvious). I must calm myself.
+---------------------------------------
+3R File: Sample04\Sample04_6.wav
+3R Rating: 1.0
+3R Comment: 
+---------------------------------------
+4R File: Sample04\Sample04_3.wav
+4R Rating: 4.0
+4R Comment: 
+---------------------------------------
+5R File: Sample04\Sample04_2.wav
+5R Rating: 3.0
+5R Comment: 
+---------------------------------------
+6L File: Sample04\Sample04_1.wav
+6L Rating: 1.3
+6L Comment: 
+---------------------------------------
+
+ABX Results:
+Original vs Sample04\Sample04_2.wav
+    16 out of 16, pval < 0.001
+Original vs Sample04\Sample04_4.wav
+    9 out of 12, pval = 0.072
+Original vs Sample04\Sample04_1.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample04\Sample04_3.wav
+    13 out of 16, pval = 0.01
+Original vs Sample04\Sample04_6.wav
+    8 out of 8, pval = 0.0030
+Original vs Sample04\Sample04_5.wav
+    28 out of 32, pval < 0.001
+
+
+---- Detailed ABX results ----
+Original vs Sample04\Sample04_2.wav
+Playback Range: 00.000 to 27.281
+    4:43:34 PM p 1/1 pval = 0.5
+    4:43:38 PM p 2/2 pval = 0.25
+    4:43:46 PM p 3/3 pval = 0.125
+    4:44:00 PM p 4/4 pval = 0.062
+    4:44:03 PM p 5/5 pval = 0.031
+    4:44:06 PM p 6/6 pval = 0.015
+    4:44:09 PM p 7/7 pval = 0.0070
+    4:44:12 PM p 8/8 pval = 0.0030
+    4:44:15 PM p 9/9 pval = 0.0010
+    4:44:18 PM p 10/10 pval < 0.001
+    4:44:21 PM p 11/11 pval < 0.001
+    4:44:24 PM p 12/12 pval < 0.001
+    4:44:37 PM p 13/13 pval < 0.001
+    4:44:48 PM p 14/14 pval < 0.001
+    4:44:54 PM p 15/15 pval < 0.001
+    4:44:57 PM p 16/16 pval < 0.001
+
+Original vs Sample04\Sample04_4.wav
+Playback Range: 00.000 to 27.281
+    4:36:57 PM p 1/1 pval = 0.5
+    4:37:21 PM f 1/2 pval = 0.75
+    4:37:26 PM p 2/3 pval = 0.5
+    4:37:30 PM p 3/4 pval = 0.312
+    4:37:35 PM p 4/5 pval = 0.187
+    4:37:41 PM p 5/6 pval = 0.109
+    4:37:45 PM f 5/7 pval = 0.226
+    4:37:50 PM p 6/8 pval = 0.144
+    4:37:54 PM p 7/9 pval = 0.089
+    4:37:59 PM p 8/10 pval = 0.054
+    4:38:03 PM f 8/11 pval = 0.113
+    4:38:06 PM p 9/12 pval = 0.072
+
+Original vs Sample04\Sample04_1.wav
+Playback Range: 00.000 to 27.281
+    4:45:06 PM p 1/1 pval = 0.5
+    4:45:09 PM p 2/2 pval = 0.25
+    4:45:11 PM p 3/3 pval = 0.125
+    4:45:12 PM p 4/4 pval = 0.062
+    4:45:14 PM p 5/5 pval = 0.031
+    4:45:16 PM p 6/6 pval = 0.015
+    4:45:18 PM p 7/7 pval = 0.0070
+    4:45:20 PM p 8/8 pval = 0.0030
+
+Original vs Sample04\Sample04_3.wav
+Playback Range: 00.000 to 27.281
+    4:39:47 PM p 1/1 pval = 0.5
+    4:40:05 PM p 2/2 pval = 0.25
+    4:40:27 PM p 3/3 pval = 0.125
+    4:40:30 PM p 4/4 pval = 0.062
+    4:41:20 PM f 4/5 pval = 0.187
+    4:41:49 PM p 5/6 pval = 0.109
+    4:41:53 PM p 6/7 pval = 0.062
+    4:42:29 PM f 6/8 pval = 0.144
+    4:42:33 PM p 7/9 pval = 0.089
+    4:42:36 PM p 8/10 pval = 0.054
+    4:42:49 PM p 9/11 pval = 0.032
+    4:42:53 PM p 10/12 pval = 0.019
+    4:42:58 PM f 10/13 pval = 0.046
+    4:43:01 PM p 11/14 pval = 0.028
+    4:43:04 PM p 12/15 pval = 0.017
+    4:43:08 PM p 13/16 pval = 0.01
+
+Original vs Sample04\Sample04_6.wav
+Playback Range: 00.000 to 27.281
+    4:45:27 PM p 1/1 pval = 0.5
+    4:45:29 PM p 2/2 pval = 0.25
+    4:45:31 PM p 3/3 pval = 0.125
+    4:45:32 PM p 4/4 pval = 0.062
+    4:45:34 PM p 5/5 pval = 0.031
+    4:45:35 PM p 6/6 pval = 0.015
+    4:45:37 PM p 7/7 pval = 0.0070
+    4:45:39 PM p 8/8 pval = 0.0030
+
+Original vs Sample04\Sample04_5.wav
+Playback Range: 00.000 to 27.281
+    4:30:48 PM p 1/1 pval = 0.5
+    4:30:51 PM p 2/2 pval = 0.25
+    4:30:55 PM p 3/3 pval = 0.125
+    4:30:57 PM p 4/4 pval = 0.062
+    4:31:23 PM f 4/5 pval = 0.187
+    4:31:44 PM p 5/6 pval = 0.109
+    4:32:12 PM f 5/7 pval = 0.226
+    4:32:15 PM p 6/8 pval = 0.144
+    4:32:21 PM f 6/9 pval = 0.253
+    4:32:34 PM p 7/10 pval = 0.171
+    4:32:37 PM p 8/11 pval = 0.113
+    4:32:42 PM p 9/12 pval = 0.072
+    4:32:45 PM p 10/13 pval = 0.046
+    4:32:49 PM p 11/14 pval = 0.028
+    4:32:53 PM p 12/15 pval = 0.017
+    4:32:56 PM p 13/16 pval = 0.01
+    4:33:01 PM p 14/17 pval = 0.0060
+    4:33:10 PM p 15/18 pval = 0.0030
+    4:33:19 PM p 16/19 pval = 0.0020
+    4:33:22 PM p 17/20 pval = 0.0010
+    4:33:25 PM p 18/21 pval < 0.001
+    4:33:31 PM p 19/22 pval < 0.001
+    4:33:34 PM f 19/23 pval = 0.0010
+    4:33:36 PM p 20/24 pval < 0.001
+    4:33:39 PM p 21/25 pval < 0.001
+    4:33:49 PM p 22/26 pval < 0.001
+    4:33:52 PM p 23/27 pval < 0.001
+    4:33:55 PM p 24/28 pval < 0.001
+    4:33:58 PM p 25/29 pval < 0.001
+    4:34:01 PM p 26/30 pval < 0.001
+    4:34:04 PM p 27/31 pval < 0.001
+    4:34:07 PM p 28/32 pval < 0.001
+
